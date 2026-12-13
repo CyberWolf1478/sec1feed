@@ -3,11 +3,92 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://JMB787.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-12 07:52 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-13 02:57 UTC.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 07:52:56 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 02:57:50 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://JMB787.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[!] EVE Online data breach exposes players' real-world identities</title>
+<link>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</link>
+<guid isPermaLink="false">d39a5d4bbfae4ef8ab9de39ff8431e9339d5da97</guid>
+<pubDate>Sat, 12 Dec 2026 17:50:56 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/">BleepingComputer</source>
+<description>[BleepingComputer] Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]</description>
+</item>
+<item>
+<title>Pwned as intended: weaponizing documentation at scale</title>
+<link>https://portswigger.net/research/pwned-as-intended</link>
+<guid isPermaLink="false">d3a1b00828000823524d5673f8dfd32cde7fbe31</guid>
+<pubDate>Sat, 12 Dec 2026 17:00:00 +0000</pubDate>
+<category>Red Team &amp; Offensive</category>
+<source url="https://portswigger.net/research/pwned-as-intended">PortSwigger Research</source>
+<description>[PortSwigger Research] TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-</description>
+</item>
+<item>
+<title>AI-powered cyberattacks can be disrupted by Tetris, Breakout</title>
+<link>https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/</link>
+<guid isPermaLink="false">eb2a7f886e20d335f035465dd770b4992603ff66</guid>
+<pubDate>Sat, 12 Dec 2026 15:16:54 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/">BleepingComputer</source>
+<description>[BleepingComputer] AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]</description>
+</item>
+<item>
+<title>Mobile Apps Are on the Front Line of Financial Cybercrime</title>
+<link>https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/</link>
+<guid isPermaLink="false">45b7d51f5c3cf2f8e8c7911e5e4438e0f6c38b55</guid>
+<pubDate>Sat, 12 Dec 2026 14:10:19 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/">BleepingComputer</source>
+<description>[BleepingComputer] AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]</description>
+</item>
+<item>
+<title>Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps</title>
+<link>https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html</link>
+<guid isPermaLink="false">eb9f99f2e292be02958b8208b61e98ab9269dab7</guid>
+<pubDate>Sat, 12 Dec 2026 11:48:35 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html">The Hacker News</source>
+<description>[The Hacker News] A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their</description>
+</item>
+<item>
+<title>HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline</title>
+<link>https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html</link>
+<guid isPermaLink="false">9fa4544099130afd168710ed3c2be51dcabfa2a2</guid>
+<pubDate>Sat, 12 Dec 2026 10:53:27 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html">The Hacker News</source>
+<description>[The Hacker News] A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for</description>
+</item>
+<item>
+<title>NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access</title>
+<link>https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html</link>
+<guid isPermaLink="false">a998381d83f78eed8bc15f0ea7a99199fafcb83c</guid>
+<pubDate>Sat, 12 Dec 2026 10:10:06 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html">The Hacker News</source>
+<description>[The Hacker News] Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the</description>
+</item>
+<item>
+<title>AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</title>
+<link>https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/</link>
+<guid isPermaLink="false">a86935852ea594203cf1b06a1d355572005fd69d</guid>
+<pubDate>Sat, 12 Dec 2026 10:06:50 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/">SecurityWeek</source>
+<description>[SecurityWeek] The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory</title>
+<link>https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html</link>
+<guid isPermaLink="false">d304b035c868e58df4680c615280a594ef42a51f</guid>
+<pubDate>Sat, 12 Dec 2026 09:44:28 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html">The Hacker News</source>
+<description>[The Hacker News] Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat</description>
+</item>
 <item>
 <title>Beyond patching: Protecting your business against AI-enabled attacks like ARTEX</title>
 <link>https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/</link>
@@ -1276,87 +1357,6 @@
 <category>Threat Intel &amp; Research</category>
 <source url="https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/">Unit 42</source>
 <description>[Unit 42] Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .</description>
-</item>
-<item>
-<title>Fortra Confirms Cobalt Strike Disruption Was a Cyberattack</title>
-<link>https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack</link>
-<guid isPermaLink="false">06df7ce7ac790ff3aaf3f55f29019075c385fe83</guid>
-<pubDate>Wed, 09 Dec 2026 21:14:07 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack">Dark Reading</source>
-<description>[Dark Reading] The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.</description>
-</item>
-<item>
-<title>CMMC Change Control: Block Attacks Without Delay | Huntress</title>
-<link>https://www.huntress.com/blog/cmmc-change-control</link>
-<guid isPermaLink="false">462b438f487bb07db66c4ee41d4659973ae735ac</guid>
-<pubDate>Wed, 09 Dec 2026 19:30:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://www.huntress.com/blog/cmmc-change-control">Huntress Blog</source>
-<description>[Huntress Blog] CMMC change control requires approval for system changes. Learn how pre-approving security-improving changes lets you block attackers faster.</description>
-</item>
-<item>
-<title>[!] NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)</title>
-<link>https://isc.sans.edu/diary/rss/33592</link>
-<guid isPermaLink="false">f968ecd8c70f6289434ecbd2968c171752106084</guid>
-<pubDate>Wed, 09 Dec 2026 18:20:17 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://isc.sans.edu/diary/rss/33592">SANS Internet Storm Center</source>
-<description>[SANS Internet Storm Center] EDIT: since the full RCE exploit is out, and this can be easily made wormable, we are raising Infocon to YELLOW.</description>
-</item>
-<item>
-<title>Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)</title>
-<link>https://isc.sans.edu/diary/rss/33594</link>
-<guid isPermaLink="false">f3923ece83c85e9f0b379b05ddfc341e6bc07fad</guid>
-<pubDate>Wed, 09 Dec 2026 18:12:08 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://isc.sans.edu/diary/rss/33594">SANS Internet Storm Center</source>
-<description>[SANS Internet Storm Center] How can you know if you are being targeted with attacks like NemesIIS if you have a CloudFlare Web Application Firewall (WAF)?</description>
-</item>
-<item>
-<title>How Agentic AI Is Changing the Healthcare Cyberthreat Landscape</title>
-<link>https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/</link>
-<guid isPermaLink="false">a7c20a96314c82d4edfb8710e62b0bdafc380060</guid>
-<pubDate>Wed, 09 Dec 2026 17:40:58 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/">Unit 42</source>
-<description>[Unit 42] Adversaries use agentic AI to target healthcare at machine speed. Learn how to defend clinical AI, protect patient data and close the defensive window. The post How Agentic AI Is Changing the Healthcare Cyberthreat Landscape appeared first on Unit 42 .</description>
-</item>
-<item>
-<title>Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign</title>
-<link>https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html</link>
-<guid isPermaLink="false">9bb4bb039a5deb8e0addc6f8da85a0a9c501e9d6</guid>
-<pubDate>Wed, 09 Dec 2026 17:28:54 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html">The Hacker News</source>
-<description>[The Hacker News] Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven, is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye.</description>
-</item>
-<item>
-<title>'Dolos' AI Attack Hides Malicious Instructions Inside Images</title>
-<link>https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images</link>
-<guid isPermaLink="false">c80671ee59ea1f705df3eab152db996eb1393cd5</guid>
-<pubDate>Wed, 09 Dec 2026 16:58:35 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images">Dark Reading</source>
-<description>[Dark Reading] The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.</description>
-</item>
-<item>
-<title>Linux Bug Enables Sandbox Escape in Claude Cowork</title>
-<link>https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork</link>
-<guid isPermaLink="false">39a3bbac228d4b949b505e1c95aa719c93cf4977</guid>
-<pubDate>Wed, 09 Dec 2026 15:41:45 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork">Dark Reading</source>
-<description>[Dark Reading] Your AI agent can be just as useful to attackers as it is to you, allowing them to quietly run code on your machine while you're not looking.</description>
-</item>
-<item>
-<title>Drupal Webshell Attack Builds a Microsoft 365 Phishing Page</title>
-<link>https://www.huntress.com/blog/drupal-webshell-attack</link>
-<guid isPermaLink="false">44ffd08233971fa981122f4db679a07221557160</guid>
-<pubDate>Wed, 09 Dec 2026 14:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://www.huntress.com/blog/drupal-webshell-attack">Huntress Blog</source>
-<description>[Huntress Blog] Drupal admin login led to a fake module, a webshell, and a Microsoft 365 AiTM phishing page on the victim's own site. See the chain and how to stop it.</description>
 </item>
 </channel>
 </rss>
