@@ -1496,5 +1496,41 @@
   "summary": "TLDR This research uncovers a series of common infrastructure misconfigurations that lead to severe security vulnerabilities: authentication bypass through Akamai Pragma variable disclosure, platform-",
   "source": "PortSwigger Research",
   "category": "Red Team & Offensive"
+ },
+ "ee9febba20f1564cecdce628007f412494f3db9f": {
+  "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+  "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+  "guid": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+  "date": "2026-12-13T15:26:13+00:00",
+  "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "56a924eb7a65c88e33e1ce330e4c8f9a46d4987e": {
+  "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+  "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+  "guid": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+  "date": "2026-12-13T06:14:43+00:00",
+  "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
+ },
+ "12d89a5bb6f319a72b0fa13c9fafd93c01f05e30": {
+  "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
+  "link": "https://isc.sans.edu/diary/rss/33620",
+  "guid": "https://isc.sans.edu/diary/rss/33620",
+  "date": "2026-12-14T02:00:02+00:00",
+  "summary": "",
+  "source": "SANS Internet Storm Center",
+  "category": "Threat Intel & Research"
+ },
+ "32293f17b78a95783d8a3ef07c262c8bf9f0fced": {
+  "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
+  "link": "https://isc.sans.edu/diary/rss/33618",
+  "guid": "https://isc.sans.edu/diary/rss/33618",
+  "date": "2026-12-13T15:02:32+00:00",
+  "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
+  "source": "SANS Internet Storm Center",
+  "category": "Threat Intel & Research"
  }
 }

@@ -3,11 +3,47 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://JMB787.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-13 06:06 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-14 02:30 UTC.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 06:06:36 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 02:30:03 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://JMB787.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)</title>
+<link>https://isc.sans.edu/diary/rss/33620</link>
+<guid isPermaLink="false">12d89a5bb6f319a72b0fa13c9fafd93c01f05e30</guid>
+<pubDate>Mon, 14 Dec 2026 02:00:02 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://isc.sans.edu/diary/rss/33620">SANS Internet Storm Center</source>
+<description>[SANS Internet Storm Center] </description>
+</item>
+<item>
+<title>Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2</title>
+<link>https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/</link>
+<guid isPermaLink="false">ee9febba20f1564cecdce628007f412494f3db9f</guid>
+<pubDate>Sun, 13 Dec 2026 15:26:13 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/">BleepingComputer</source>
+<description>[BleepingComputer] Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]</description>
+</item>
+<item>
+<title>ArtexPot: Defensive Deception, (Sun, Dec 13th)</title>
+<link>https://isc.sans.edu/diary/rss/33618</link>
+<guid isPermaLink="false">32293f17b78a95783d8a3ef07c262c8bf9f0fced</guid>
+<pubDate>Sun, 13 Dec 2026 15:02:32 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://isc.sans.edu/diary/rss/33618">SANS Internet Storm Center</source>
+<description>[SANS Internet Storm Center] ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.</description>
+</item>
+<item>
+<title>China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200</title>
+<link>https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html</link>
+<guid isPermaLink="false">56a924eb7a65c88e33e1ce330e4c8f9a46d4987e</guid>
+<pubDate>Sun, 13 Dec 2026 06:14:43 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html">The Hacker News</source>
+<description>[The Hacker News] A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,</description>
+</item>
 <item>
 <title>[!] EVE Online data breach exposes players' real-world identities</title>
 <link>https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/</link>
@@ -1321,42 +1357,6 @@
 <category>Vulnerabilities &amp; Advisories</category>
 <source url="https://nvd.nist.gov/vuln/detail/CVE-2026-147577">CISA Known Exploited Vulnerabilities</source>
 <description>[CISA Known Exploited Vulnerabilities] Fortinet FortiAnalyzer and FortiManager: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability. Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes).…</description>
-</item>
-<item>
-<title>[!] CISA KEV adds CVE-2026-0342: Palo Alto Networks PAN-OS</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-0342</link>
-<guid isPermaLink="false">b26c44007a0914233afa2b314587e6cabf35a7b8</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-0342">CISA Known Exploited Vulnerabilities</source>
-<description>[CISA Known Exploited Vulnerabilities] Palo Alto Networks PAN-OS: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability. Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics…</description>
-</item>
-<item>
-<title>HashiCorp confirms Terraform cloud breach, suspends services</title>
-<link>https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/</link>
-<guid isPermaLink="false">022dcbb71982346018c9a8ab461eec100271a69a</guid>
-<pubDate>Wed, 09 Dec 2026 23:05:10 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/">BleepingComputer</source>
-<description>[BleepingComputer] IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]</description>
-</item>
-<item>
-<title>[!] Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation</title>
-<link>https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation</link>
-<guid isPermaLink="false">050ac2fef7a304d10bba6d49ec6cb1c2c8164019</guid>
-<pubDate>Wed, 09 Dec 2026 22:52:05 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation">Dark Reading</source>
-<description>[Dark Reading] CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.</description>
-</item>
-<item>
-<title>[!] NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited</title>
-<link>https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/</link>
-<guid isPermaLink="false">e9b46971eb1e8e91004c622613f8d62d5bc72b27</guid>
-<pubDate>Wed, 09 Dec 2026 22:30:29 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/">Unit 42</source>
-<description>[Unit 42] Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .</description>
 </item>
 </channel>
 </rss>
