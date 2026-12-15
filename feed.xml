@@ -3,11 +3,407 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://JMB787.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-14 05:55 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-15 08:41 UTC.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 05:55:42 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 08:41:31 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://JMB787.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel</title>
+<link>https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/</link>
+<guid isPermaLink="false">16c4773db254438870fe0d2f6e84948d6acf37c9</guid>
+<pubDate>Tue, 15 Dec 2026 07:56:38 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/">SecurityWeek</source>
+<description>[SecurityWeek] Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>[!] Barnes &amp; Noble discloses data breach exposing customer info</title>
+<link>https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/</link>
+<guid isPermaLink="false">4941ee6ec4763a8e1e31bebfb007b8eba6d36469</guid>
+<pubDate>Tue, 15 Dec 2026 07:29:12 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/">BleepingComputer</source>
+<description>[BleepingComputer] US retail bookstore chain giant Barnes &amp; Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]</description>
+</item>
+<item>
+<title>ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)</title>
+<link>https://isc.sans.edu/diary/rss/33624</link>
+<guid isPermaLink="false">0719894727bc67938903a84e898f1b012d360305</guid>
+<pubDate>Tue, 15 Dec 2026 02:00:03 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://isc.sans.edu/diary/rss/33624">SANS Internet Storm Center</source>
+<description>[SANS Internet Storm Center] </description>
+</item>
+<item>
+<title>Booba Project: A New Extortion Group Targeting Healthcare</title>
+<link>https://unit42.paloaltonetworks.com/booba-project-extortion/</link>
+<guid isPermaLink="false">1cacaf781675c36425ca04c7d89ca3ac351c125c</guid>
+<pubDate>Mon, 14 Dec 2026 23:00:26 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://unit42.paloaltonetworks.com/booba-project-extortion/">Unit 42</source>
+<description>[Unit 42] Unit 42 analyzes a rising extortion threat hitting medical groups. Discover why reactive recovery fails and how to protect patient data. The post Booba Project: A New Extortion Group Targeting Healthcare appeared first on Unit 42 .</description>
+</item>
+<item>
+<title>US Government Agencies Hit by AI-Driven NemesIIS Attacks</title>
+<link>https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks</link>
+<guid isPermaLink="false">01529c92313317c7fdc0a4f51c77dd6177517311</guid>
+<pubDate>Mon, 14 Dec 2026 22:32:08 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks">Dark Reading</source>
+<description>[Dark Reading] The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.</description>
+</item>
+<item>
+<title>[!] Hackers poison Popup Maker plugin feed to backdoor WordPress websites</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/</link>
+<guid isPermaLink="false">a0ba47e25fe0a8bff8789e211dd5355c507b7e3e</guid>
+<pubDate>Mon, 14 Dec 2026 21:56:54 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/">BleepingComputer</source>
+<description>[BleepingComputer] Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]</description>
+</item>
+<item>
+<title>[!] Official Windows Mailbird installer compromised to push malware</title>
+<link>https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/</link>
+<guid isPermaLink="false">8b4c150c767e6708cd07f17ef92528ac27a19782</guid>
+<pubDate>Mon, 14 Dec 2026 20:59:49 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/">BleepingComputer</source>
+<description>[BleepingComputer] An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]</description>
+</item>
+<item>
+<title>StormBamboo Uses Nepali Disaster to Phish Tibetans</title>
+<link>https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans</link>
+<guid isPermaLink="false">f3c1d6a9e2d948593fd320b176cefd75b1cf87cd</guid>
+<pubDate>Mon, 14 Dec 2026 20:49:59 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans">Dark Reading</source>
+<description>[Dark Reading] The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.</description>
+</item>
+<item>
+<title>Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure</title>
+<link>https://therecord.media/ransomware-kazu-morocco-arrest</link>
+<guid isPermaLink="false">ff6e448e6386d31e63b4eb8b5875824f741a8705</guid>
+<pubDate>Mon, 14 Dec 2026 20:00:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/ransomware-kazu-morocco-arrest">The Record</source>
+<description>[The Record] An alleged key operator behind the Kazu ransomware gang was arrested in Morocco after several law enforcement agencies partnered to dismantle the group’s operation this weekend.</description>
+</item>
+<item>
+<title>[!] Critical Python fastcore flaw unpatched 5 months after disclosure</title>
+<link>https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/</link>
+<guid isPermaLink="false">0d092bdeb2f413ba05f18186a70708f92e15d4d9</guid>
+<pubDate>Mon, 14 Dec 2026 19:32:22 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/">BleepingComputer</source>
+<description>[BleepingComputer] A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]</description>
+</item>
+<item>
+<title>[!] Agentic offensive framework used in software supply chain attack affecting hundreds</title>
+<link>https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/</link>
+<guid isPermaLink="false">3881fdfa1516d770b96d1bab6ad336f3bbd45b9d</guid>
+<pubDate>Mon, 14 Dec 2026 18:45:07 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/">Microsoft Security Blog</source>
+<description>[Microsoft Security Blog] Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offensive framework used in software supply chain attack affecting hundreds appeared first on Microsoft Security Blog .</description>
+</item>
+<item>
+<title>Upcoming Speaking Engagements</title>
+<link>https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html</link>
+<guid isPermaLink="false">c6ee6dd8961768112d4e6da12d9e5070cb579df7</guid>
+<pubDate>Mon, 14 Dec 2026 17:09:37 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html">Schneier on Security</source>
+<description>[Schneier on Security] This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page .</description>
+</item>
+<item>
+<title>International law enforcement maneuver takes down Akira ransomware gang</title>
+<link>https://therecord.media/akira-ransomware-takedown</link>
+<guid isPermaLink="false">6be4848a93396b8313cfc0486ca4fa7ff8f16d6c</guid>
+<pubDate>Mon, 14 Dec 2026 17:09:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/akira-ransomware-takedown">The Record</source>
+<description>[The Record] A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.</description>
+</item>
+<item>
+<title>Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication</title>
+<link>https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html</link>
+<guid isPermaLink="false">9fcdb2188011bf2fff2dc147c7c504caebcf63f6</guid>
+<pubDate>Mon, 14 Dec 2026 17:01:55 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html">The Hacker News</source>
+<description>[The Hacker News] Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of</description>
+</item>
+<item>
+<title>Mac Endpoint Security: How It Works &amp; Its Limits</title>
+<link>https://www.huntress.com/blog/endpoint-security-in-a-macos-world</link>
+<guid isPermaLink="false">5dfaf1c9dbf39c652de56318499a5dbf61a64477</guid>
+<pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://www.huntress.com/blog/endpoint-security-in-a-macos-world">Huntress Blog</source>
+<description>[Huntress Blog] Learn about Mac Endpoint Security from Gatekeeper and XProtect to Apple’s Endpoint Security API, how it works, and what business Macs need beyond built-in defenses.</description>
+</item>
+<item>
+<title>NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks</title>
+<link>https://www.rapid7.com/blog/post/pt-nic-inventory-model-vulnerability-data-keeps-pace-with-changing-networks</link>
+<guid isPermaLink="false">cb3ea6c1b4406834ec74b8a47093f1c954df791d</guid>
+<pubDate>Mon, 14 Dec 2026 16:57:52 +0000</pubDate>
+<category>Red Team &amp; Offensive</category>
+<source url="https://www.rapid7.com/blog/post/pt-nic-inventory-model-vulnerability-data-keeps-pace-with-changing-networks">Rapid7 Blog</source>
+<description>[Rapid7 Blog] Networks don’t stand still. Operating systems rename interfaces, laptops move between docking stations, and network adapters get replaced. Each change can leave a vulnerability finding attached to an interface that no longer exists: an orphaned vulnerability. With the 8.64 release, Rapid7 vulnerability management introduces the NIC Inventory Model. On every authenticated scan, it refreshes each asset’s inventory of network interfaces, recognizes when an interface is gone, and closes the…</description>
+</item>
+<item>
+<title>Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown</title>
+<link>https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html</link>
+<guid isPermaLink="false">1f785d3760824dba2b5bd682f6d37595b2015a1e</guid>
+<pubDate>Mon, 14 Dec 2026 16:52:05 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html">The Hacker News</source>
+<description>[The Hacker News] An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a</description>
+</item>
+<item>
+<title>Akira ransomware disrupted in global takedown of 300 servers, domains</title>
+<link>https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/</link>
+<guid isPermaLink="false">898ba13ce58d7a3c9aafa482cb6f5d251961df9e</guid>
+<pubDate>Mon, 14 Dec 2026 16:36:17 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/">BleepingComputer</source>
+<description>[BleepingComputer] An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [...]</description>
+</item>
+<item>
+<title>⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More</title>
+<link>https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html</link>
+<guid isPermaLink="false">3992292084d6774e553072b03ec51bd4a9cb4ea1</guid>
+<pubDate>Mon, 14 Dec 2026 15:37:39 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html">The Hacker News</source>
+<description>[The Hacker News] A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to</description>
+</item>
+<item>
+<title>Shai-Hulud Returns, This Time Targeting AI Agents</title>
+<link>https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents</link>
+<guid isPermaLink="false">dfc31c910864cb04966ac6e8eda25318eedf1417</guid>
+<pubDate>Mon, 14 Dec 2026 15:33:19 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents">Dark Reading</source>
+<description>[Dark Reading] A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.</description>
+</item>
+<item>
+<title>[!] Backup is now a security control: Building the 2027 MSP stack</title>
+<link>https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/</link>
+<guid isPermaLink="false">147f053cda64f0a92432816dac698766586a0b52</guid>
+<pubDate>Mon, 14 Dec 2026 15:01:11 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/">BleepingComputer</source>
+<description>[BleepingComputer] Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]</description>
+</item>
+<item>
+<title>[!] Aurora Ransomware: From VPN Access to Encryption</title>
+<link>https://www.huntress.com/blog/aurora-ransomware</link>
+<guid isPermaLink="false">c551552963e3dce980c83f017ca4790346d50d75</guid>
+<pubDate>Mon, 14 Dec 2026 15:00:00 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://www.huntress.com/blog/aurora-ransomware">Huntress Blog</source>
+<description>[Huntress Blog] Huntress traces an Aurora ransomware attack from VPN access to encrypted network shares and explains what defenders can do to reduce their risk.</description>
+</item>
+<item>
+<title>Moscow film school suspends instructor after hackers expose sexual harassment allegations</title>
+<link>https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment</link>
+<guid isPermaLink="false">56c1b8662fd7cc56a18aaf498abec465c82a776d</guid>
+<pubDate>Mon, 14 Dec 2026 14:45:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment">The Record</source>
+<description>[The Record] The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate photographs and sending them explicit images of himself.</description>
+</item>
+<item>
+<title>EU sanctions Iranian cyber unit over fridge sabotage attacks in France</title>
+<link>https://therecord.media/iran-cyberattacks-france-eu</link>
+<guid isPermaLink="false">f205f8addb90f2c676efcaf5fc0b6ab4dad6f8b3</guid>
+<pubDate>Mon, 14 Dec 2026 14:30:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/iran-cyberattacks-france-eu">The Record</source>
+<description>[The Record] The European Union sanctioned a military cyber unit of Iran’s Islamic Revolutionary Guard Corps and three of its officers over attacks that disrupted refrigeration systems at about 700 French supermarkets.</description>
+</item>
+<item>
+<title>Suspected Kazu Ransomware Operator Arrested in Morocco</title>
+<link>https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/</link>
+<guid isPermaLink="false">10f61fa514c8d706be8fa426a7b496c11d72e702</guid>
+<pubDate>Mon, 14 Dec 2026 14:27:10 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/">SecurityWeek</source>
+<description>[SecurityWeek] Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Social Security Administration cuts links to state systems</title>
+<link>https://therecord.media/social-security-cuts-links-to-state-systems-unemployment</link>
+<guid isPermaLink="false">d696ab801f36e4499927896b97d7ed6621448070</guid>
+<pubDate>Mon, 14 Dec 2026 14:24:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/social-security-cuts-links-to-state-systems-unemployment">The Record</source>
+<description>[The Record] The SSA said it was “temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination.”</description>
+</item>
+<item>
+<title>Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents</title>
+<link>https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/</link>
+<guid isPermaLink="false">f84b2b73db21c14f5d32f49e04a8179693304c50</guid>
+<pubDate>Mon, 14 Dec 2026 14:20:20 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/">SecurityWeek</source>
+<description>[SecurityWeek] The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails</title>
+<link>https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/</link>
+<guid isPermaLink="false">866887b8bf38059e126f187957c259ae8adc14a8</guid>
+<pubDate>Mon, 14 Dec 2026 14:04:56 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/">BleepingComputer</source>
+<description>[BleepingComputer] Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]</description>
+</item>
+<item>
+<title>Hostile Harbor Phishing Kit: Scripted Account Takeover | Huntress</title>
+<link>https://www.huntress.com/blog/hostile-harbor-phishing-kit</link>
+<guid isPermaLink="false">56fcdf57b731cf0ed0dbe8012bb4d4c7e948955b</guid>
+<pubDate>Mon, 14 Dec 2026 14:00:00 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://www.huntress.com/blog/hostile-harbor-phishing-kit">Huntress Blog</source>
+<description>[Huntress Blog] Huntress is tracking an AiTM phishing kit that relays MFA and enrolls its own authenticator within seconds. See how it works and how to defend against it.</description>
+</item>
+<item>
+<title>[!] Critical Vite Vulnerability Exploited Before CVE Publication</title>
+<link>https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/</link>
+<guid isPermaLink="false">f23cf118ca6f711db645392413b5cb9015ab2612</guid>
+<pubDate>Mon, 14 Dec 2026 13:30:05 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/">SecurityWeek</source>
+<description>[SecurityWeek] Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>[!] Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks</title>
+<link>https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html</link>
+<guid isPermaLink="false">2e4e0e7733c5d12ff30b504dae5d56e2bd015207</guid>
+<pubDate>Mon, 14 Dec 2026 13:16:33 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html">The Hacker News</source>
+<description>[The Hacker News] Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of</description>
+</item>
+<item>
+<title>Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS</title>
+<link>https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html</link>
+<guid isPermaLink="false">44d4ce5377d12013f6a0c3213cbad08d1c324809</guid>
+<pubDate>Mon, 14 Dec 2026 13:16:08 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html">The Hacker News</source>
+<description>[The Hacker News] Threat actors compromised "zotero-mcp-server," a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. "Zotero-mcp-server" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research</description>
+</item>
+<item>
+<title>Microsoft: Windows Server 2016 reaches end of support next month</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/</link>
+<guid isPermaLink="false">2c60047e90684b905837ee5e090843cdd35aad97</guid>
+<pubDate>Mon, 14 Dec 2026 12:53:26 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/">BleepingComputer</source>
+<description>[BleepingComputer] Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]</description>
+</item>
+<item>
+<title>Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks</title>
+<link>https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/</link>
+<guid isPermaLink="false">824b277c6a2031e6b6d7a7431f3a3b105d668da0</guid>
+<pubDate>Mon, 14 Dec 2026 12:53:15 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/">SecurityWeek</source>
+<description>[SecurityWeek] The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>[!] MedCom Solutions Data Breach Affects 500,000 People</title>
+<link>https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/</link>
+<guid isPermaLink="false">0ad3d700c46f956e59e882dff91582acff922b0a</guid>
+<pubDate>Mon, 14 Dec 2026 12:19:01 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/">SecurityWeek</source>
+<description>[SecurityWeek] Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>[!] Deloitte Notifies US Employees of Payroll Data Breach</title>
+<link>https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/</link>
+<guid isPermaLink="false">e61334b12a5826bdb3b50c1ab6a829e8eb1bdc79</guid>
+<pubDate>Mon, 14 Dec 2026 12:06:52 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/">SecurityWeek</source>
+<description>[SecurityWeek] In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>AI Solves J.O. Mauborgone’s 1915 Cipher</title>
+<link>https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html</link>
+<guid isPermaLink="false">98fbb239a305e9450c9543172c3d93429ae75fb7</guid>
+<pubDate>Mon, 14 Dec 2026 12:04:40 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html">Schneier on Security</source>
+<description>[Schneier on Security] Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known. Where: The original sheet is lost. Louis Kruh found it among Army Signal School papers in the…</description>
+</item>
+<item>
+<title>G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities</title>
+<link>https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises</link>
+<guid isPermaLink="false">b516c82ac689089966b1b384d0c420898168bdb5</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises">CISA Advisories</source>
+<description>[CISA Advisories] This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resilience. SMEs face increasing cyber threats while navigating resource constraints, limited…</description>
+</item>
+<item>
+<title>Your CI/CD Pipeline Has Production Access. Who Controls It?</title>
+<link>https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</link>
+<guid isPermaLink="false">7c671f72088225d3f3de23ead30b7d8899a297e6</guid>
+<pubDate>Mon, 14 Dec 2026 11:40:03 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html">The Hacker News</source>
+<description>[The Hacker News] CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component</description>
+</item>
+<item>
+<title>US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks</title>
+<link>https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/</link>
+<guid isPermaLink="false">611f7b7e5c7c48f28d4180106df1d4576b26a6b6</guid>
+<pubDate>Mon, 14 Dec 2026 11:03:06 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/">SecurityWeek</source>
+<description>[SecurityWeek] A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows</title>
+<link>https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html</link>
+<guid isPermaLink="false">e79eb756a4d3f885888954c8769c352edbc3f046</guid>
+<pubDate>Mon, 14 Dec 2026 10:59:08 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html">The Hacker News</source>
+<description>[The Hacker News] Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so</description>
+</item>
+<item>
+<title>Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers</title>
+<link>https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</link>
+<guid isPermaLink="false">e783a32bf3059e9fca093d27258b962d09df722e</guid>
+<pubDate>Mon, 14 Dec 2026 10:03:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html">The Hacker News</source>
+<description>[The Hacker News] Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. "In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)</description>
+</item>
+<item>
+<title>The cloud’s External layer: how pentesters cross the first trust boundary</title>
+<link>https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/</link>
+<guid isPermaLink="false">672858918b1d3457004600202752f584e29f0096</guid>
+<pubDate>Mon, 14 Dec 2026 10:00:49 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/">Securelist (Kaspersky)</source>
+<description>[Securelist (Kaspersky)] A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.</description>
+</item>
+<item>
+<title>Multiple Stages Phishing with Lure Stored in an HTML &lt;div&gt;, (Mon, Dec 14th)</title>
+<link>https://isc.sans.edu/diary/rss/33622</link>
+<guid isPermaLink="false">06a85b7f21924239eeb1e103d70cdc17f8888b6c</guid>
+<pubDate>Mon, 14 Dec 2026 06:30:32 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://isc.sans.edu/diary/rss/33622">SANS Internet Storm Center</source>
+<description>[SANS Internet Storm Center] Here is an interesting phishing email that I received a couple of days ago. The mail was themed "December Salaris Bonus" with an attached HTML file that contained no malware binary but a nice credential stealin kit.</description>
+</item>
 <item>
 <title>ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)</title>
 <link>https://isc.sans.edu/diary/rss/33620</link>
@@ -961,402 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/">SecurityWeek</source>
 <description>[SecurityWeek] The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Character.ai Wants to Sell Its Personal Data</title>
-<link>https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html</link>
-<guid isPermaLink="false">6d92f43d91fa943c69adcf1b2f1bd8d0d3f93fb5</guid>
-<pubDate>Thu, 10 Dec 2026 12:03:43 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html">Schneier on Security</source>
-<description>[Schneier on Security] The company Character.ai, now in bankruptcy proceedings, wants to sell millions of chat transcripts. A coalition of state attorneys general are suing to block the sale. This is not the first time we’ve seen data as a valuable asset in a bankruptcy proceeding.</description>
-</item>
-<item>
-<title>[!] CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
-<guid isPermaLink="false">124797dc926207dc8819ab62385455fdb006ccb0</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA Advisories</source>
-<description>[CISA Advisories] CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolution of Path Equivalence Vulnerability CVE-2026-136858 JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability CVE-2026-147577 Fortinet FortiAnalyzer and FortiManager Improper Authentication…</description>
-</item>
-<item>
-<title>Systerel S2OPC</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06</link>
-<guid isPermaLink="false">8b57f1ce461d33420cde7cefd9981791614d2e73</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC &gt;=1.0.0|&lt;1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Authentication for Critical Function Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Transportation Systems Countries/Areas Deployed: Europe, North America Company Headquarters Location: France…</description>
-</item>
-<item>
-<title>Sunhillo Sureline</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05</link>
-<guid isPermaLink="false">00f96c2594457a1dba01a2f39c7a0fff7f2df987</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline &lt;9.1.5 (CVE-2026-105819, CVE-2026-112350, CVE-2026-112351, CVE-2026-112352, CVE-2026-119676, CVE-2026-91031) CVSS Vendor Equipment v3 9.8 Sunhillo Sureline 5 Vulnerabilities Use of Hard-coded Credentials, Improper Limitation of a Pathname to a…</description>
-</item>
-<item>
-<title>Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01</link>
-<guid isPermaLink="false">ff82e5f1fc8ac0d30db58f1b7c42e5ef5703f03b</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / DynamoDB) &gt;=4.0.17|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4 (CVE-2026-129747, CVE-2026-134908, CVE-2026-129747, CVE-2026-134908) Azure Injector (IoT Hub / IoT Central / IoT Edge Hub / Event Hub) &gt;=4.0.17|&lt;=4.0.36, &gt;=5.0.0|&lt;=5.0.4…</description>
-</item>
-<item>
-<title>Dynon SkyView HDX EFIS</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03</link>
-<guid isPermaLink="false">4bc8c936eed349488d013548058a66ec416ce4fe</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView HDX SV-HDX1100 &lt;=16.7.2.12073 (CVE-2026-126927, CVE-2026-126928, CVE-2026-126929, CVE-2026-126930) SkyView HDX SV-HDX800 &lt;=16.7.2.12073 (CVE-2026-126927, CVE-2026-126928, CVE-2026-126929, CVE-2026-126930) CVSS Vendor…</description>
-</item>
-<item>
-<title>Sungrow Logger1000A</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04</link>
-<guid isPermaLink="false">5f971e85c09157956ad18addbd273aff4af1187c</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVSS Vendor Equipment v3 9.9 Sungrow Logger1000A 4 Vulnerabilities Use of Hard-coded Credentials, Hidden Functionality, Improper Verification of Cryptographic Signature, Use of Hard-coded Cryptographic Key Background…</description>
-</item>
-<item>
-<title>CyberPower Systems PowerPanel Business Edition (PPBE)</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02</link>
-<guid isPermaLink="false">e889214f22f5004c7d9a1531847aa34e26da3194</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123004) CVSS Vendor Equipment v3 9.1 CyberPower PowerPanel Business 2 Vulnerabilities Unrestricted Upload of File with Dangerous Type, Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')…</description>
-</item>
-<item>
-<title>Mindray TE5, TE7, TE7 Max Ultrasound Machines</title>
-<link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01</link>
-<guid isPermaLink="false">f9b94580a764af0ae779575f5f5d4ef063737a71</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: TE7 Max &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE5 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827, CVE-2026-130825, CVE-2026-130826) TE7 &lt;=5.9.0, &gt;=5.0.0|&lt;=5.9.0 (CVE-2026-130827,…</description>
-</item>
-<item>
-<title>Fortinet Warns of Exploited FortiManager Vulnerability</title>
-<link>https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/</link>
-<guid isPermaLink="false">013a295f2d3ee3f56ffcc04e3bbd6a970296dc10</guid>
-<pubDate>Thu, 10 Dec 2026 11:32:54 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/">SecurityWeek</source>
-<description>[SecurityWeek] Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Glucose Monitor Bugs Could Open Door to Fatal Overdoses</title>
-<link>https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses</link>
-<guid isPermaLink="false">4d0f115b6452cdf0f4e9f226a3209fcc2da420ba</guid>
-<pubDate>Thu, 10 Dec 2026 11:20:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses">Dark Reading</source>
-<description>[Dark Reading] Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.</description>
-</item>
-<item>
-<title>The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It</title>
-<link>https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html</link>
-<guid isPermaLink="false">11f6e9ca51d759691e639f505d258da96f5f8a5d</guid>
-<pubDate>Thu, 10 Dec 2026 11:19:29 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html">The Hacker News</source>
-<description>[The Hacker News] Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday</description>
-</item>
-<item>
-<title>2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control</title>
-<link>https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/</link>
-<guid isPermaLink="false">09f9aa1c1b3f56b271fd2cae7f622d9e9bfc3f46</guid>
-<pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/">SecurityWeek</source>
-<description>[SecurityWeek] Organizations will increasingly recognize that maximizing autonomy without establishing appropriate safeguards introduces a level of risk that can outweigh the anticipated productivity gains. The post 2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Microsoft fixes printing issues triggered by security updates</title>
-<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/</link>
-<guid isPermaLink="false">6decf2022111c41ecc88df318fcfa14f25f72e2b</guid>
-<pubDate>Thu, 10 Dec 2026 10:52:26 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/">BleepingComputer</source>
-<description>[BleepingComputer] Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]</description>
-</item>
-<item>
-<title>[!] F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities</title>
-<link>https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/</link>
-<guid isPermaLink="false">d237048a09cd683790df8bb8ef1417fcaf4cd23e</guid>
-<pubDate>Thu, 10 Dec 2026 10:47:11 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/">SecurityWeek</source>
-<description>[SecurityWeek] The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs</title>
-<link>https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html</link>
-<guid isPermaLink="false">9c30a7e47502a9e3258b66341bcaf29ada2324d3</guid>
-<pubDate>Thu, 10 Dec 2026 10:45:54 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html">The Hacker News</source>
-<description>[The Hacker News] Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent. "The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box," the tech giant said. "The command downloads an installer that adds a malicious PDF</description>
-</item>
-<item>
-<title>ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)</title>
-<link>https://isc.sans.edu/diary/rss/33598</link>
-<guid isPermaLink="false">79399f7df1e66bc0898ba8651dfee0e4bcb3e8ff</guid>
-<pubDate>Thu, 10 Dec 2026 10:35:11 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://isc.sans.edu/diary/rss/33598">SANS Internet Storm Center</source>
-<description>[SANS Internet Storm Center] </description>
-</item>
-<item>
-<title>Xage Security Raises $65 Million to Expand Zero Trust Platform</title>
-<link>https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/</link>
-<guid isPermaLink="false">924f8c42cfc4d8f4aab16e61832dc33c5087e427</guid>
-<pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/">SecurityWeek</source>
-<description>[SecurityWeek] The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>[!] Cisco warns of new Secure Email Gateway zero-day exploited in attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/</link>
-<guid isPermaLink="false">c7bf1a67ef6eb7716d93d7fd8e35e1b5de94340b</guid>
-<pubDate>Thu, 10 Dec 2026 09:44:22 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/">BleepingComputer</source>
-<description>[BleepingComputer] Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]</description>
-</item>
-<item>
-<title>Microsoft confirms Bluetooth issues after December Windows updates</title>
-<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/</link>
-<guid isPermaLink="false">f42e019d3dca2558f4cf424f68b2758fcaf92db7</guid>
-<pubDate>Thu, 10 Dec 2026 08:40:20 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/">BleepingComputer</source>
-<description>[BleepingComputer] Microsoft has confirmed that this month's Windows 11 KB5135566 security update is causing Bluetooth issues that prevent users from making calls using hands-free devices. [...]</description>
-</item>
-<item>
-<title>Texas, Maryland confirm cyber incidents as unemployment sites go dark</title>
-<link>https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/</link>
-<guid isPermaLink="false">081b0cf5ae6e8a5a8dc91dbbc955bd9d4d8ebe5a</guid>
-<pubDate>Thu, 10 Dec 2026 08:01:11 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/">BleepingComputer</source>
-<description>[BleepingComputer] The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]</description>
-</item>
-<item>
-<title>Testing ubiquitous binary formats, Part 1: zlib(s)</title>
-<link>https://projectzero.google/2026/12/ubiquitous-binary-zlib.html</link>
-<guid isPermaLink="false">da481758d94e20dd4eac0f79c03a9f620626b210</guid>
-<pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://projectzero.google/2026/12/ubiquitous-binary-zlib.html">Google Project Zero</source>
-<description>[Google Project Zero] Some of the most ubiquitous attack surfaces are in complex low-level binary parsers - like compression libraries and media decoders - that are tedious to manually audit and test. Over the past few years, I have spent a lot of time manually auditing and using LLMs to audit these codebases. With both of these methods, I noticed that verifying assumptions I had about the codebase (by writing tests or proofs of concept) took an unreasonable amount of time and oftentimes in deep code paths LLMs…</description>
-</item>
-<item>
-<title>Critical NemesIIS Microsoft flaw now widely exploited in attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/</link>
-<guid isPermaLink="false">e25416299ef791a7a0061f9ecbf3d8da11b2f5d2</guid>
-<pubDate>Thu, 10 Dec 2026 07:35:31 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/">BleepingComputer</source>
-<description>[BleepingComputer] Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]</description>
-</item>
-<item>
-<title>[!] Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups</title>
-<link>https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html</link>
-<guid isPermaLink="false">921bc8301b099a2be7f50f195d757d803f8e74b2</guid>
-<pubDate>Thu, 10 Dec 2026 07:27:01 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html">The Hacker News</source>
-<description>[The Hacker News] A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw. The Apache Software Foundation</description>
-</item>
-<item>
-<title>[!] Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw</title>
-<link>https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html</link>
-<guid isPermaLink="false">5023c3acf983c4e7122a4f1401871a0870cbc0a6</guid>
-<pubDate>Thu, 10 Dec 2026 06:41:22 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html">The Hacker News</source>
-<description>[The Hacker News] Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET</description>
-</item>
-<item>
-<title>[!] F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability</title>
-<link>https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html</link>
-<guid isPermaLink="false">d9556e38583ac45e5b8009d05cab794f3dd51eb3</guid>
-<pubDate>Thu, 10 Dec 2026 06:25:53 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html">The Hacker News</source>
-<description>[The Hacker News] Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team. "When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set</description>
-</item>
-<item>
-<title>Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access</title>
-<link>https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html</link>
-<guid isPermaLink="false">226662514f447c081629debc99d5aa67c05108cc</guid>
-<pubDate>Thu, 10 Dec 2026 06:20:08 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html">The Hacker News</source>
-<description>[The Hacker News] Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to</description>
-</item>
-<item>
-<title>[!] ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1250/</link>
-<guid isPermaLink="false">600e23ba1805467d92ece80eb1cfaaad5093aa3c</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1250/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2. The following CVEs are assigned: CVE-2026-136817.</description>
-</item>
-<item>
-<title>[!] ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1249/</link>
-<guid isPermaLink="false">217aa5bdca1729de13f0e6863bf079c4f6a40b73</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1249/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140208.</description>
-</item>
-<item>
-<title>[!] ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1248/</link>
-<guid isPermaLink="false">f42c22aad7d8f69f5924d06d10de885a3548f3c7</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1248/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140198.</description>
-</item>
-<item>
-<title>[!] ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1247/</link>
-<guid isPermaLink="false">684e401a6d8debb3fc8a2d4b62f077940a09a89a</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1247/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140195.</description>
-</item>
-<item>
-<title>ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1246/</link>
-<guid isPermaLink="false">0d5f9b5952e02ee929edfebcfda49b4b64d834a7</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1246/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140192.</description>
-</item>
-<item>
-<title>[!] ZDI-26-1266: MariaDB CONNECT Storage Engine Stack-based Buffer Overflow Remote Code Execution Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1266/</link>
-<guid isPermaLink="false">93fb7a5b7223c1d327411806b770544d4426fb96</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1266/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of MariaDB. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-149741.</description>
-</item>
-<item>
-<title>ZDI-26-1265: (Pwn2Own) Philips Hue Bridge Pro Race Condition Local Privilege Escalation Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1265/</link>
-<guid isPermaLink="false">dd5cdddcdca63d6f435eba69b1fcee825d0ddab8</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1265/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code on the target system, even if only within a container, in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149734.</description>
-</item>
-<item>
-<title>ZDI-26-1264: (Pwn2Own) Philips Hue Bridge Pro Improper Handling of Exceptional Conditions Denial-of-Service Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1264/</link>
-<guid isPermaLink="false">9f01b524bc489443103de47b08b6d2ee167c7870</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1264/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 3.5. The following CVEs are assigned: CVE-2026-149733.</description>
-</item>
-<item>
-<title>ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1263/</link>
-<guid isPermaLink="false">dc716db2325b3356a1b74236f3f694e7f20d27fe</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1263/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149731.</description>
-</item>
-<item>
-<title>ZDI-26-1262: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher External Control of File Path Arbitrary File Deletion Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1262/</link>
-<guid isPermaLink="false">d719e2543243e6aa66bc20cf82ee1fdd6786abd1</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1262/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows local attackers to delete arbitrary files on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.3. The following CVEs are assigned: CVE-2026-149730.</description>
-</item>
-<item>
-<title>[!] ZDI-26-1261: (Pwn2Own) Philips Hue Bridge Pro 050_load_container_image Unchecked Return Value Remote Code Execution Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1261/</link>
-<guid isPermaLink="false">377eab758be69ebc5e1fe774677a48d432bde03c</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1261/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 3.9. The following CVEs are assigned: CVE-2026-149729.</description>
-</item>
-<item>
-<title>[!] ZDI-26-1260: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Incorrect Behaviour Order Remote Code Execution Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1260/</link>
-<guid isPermaLink="false">8b521885decf6fb0e7f7aa94334bdd83c3264ad8</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1260/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Signify Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The ZDI has assigned a CVSS rating of 3.9. The following CVEs are assigned: CVE-2026-149728.</description>
-</item>
-<item>
-<title>ZDI-26-1259: (Pwn2Own) Philips Hue Bridge Pro Firmware Upload Race Condition Authentication Bypass Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1259/</link>
-<guid isPermaLink="false">5028c5044d70967adde4a1d3cb714fbd50ed8799</guid>
-<pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1259/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.5. The following CVEs are assigned: CVE-2026-149727.</description>
-</item>
-<item>
-<title>Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET</title>
-<link>https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet</link>
-<guid isPermaLink="false">d97f6b975dc6d32a44d7902aed128b9235cc48b3</guid>
-<pubDate>Thu, 10 Dec 2026 04:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet">Huntress Blog</source>
-<description>[Huntress Blog] Huntress is seeing exploitation of NemesIIS (CVE-2026-142748) on IIS servers. Here is what we observed, how to hunt for it, and what to patch.</description>
-</item>
-<item>
-<title>[!] CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)</title>
-<link>https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/</link>
-<guid isPermaLink="false">b1977dcffe3d66ac2681d1f42ad792ecfb6fdcb4</guid>
-<pubDate>Thu, 10 Dec 2026 00:22:19 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/">Cisco Talos</source>
-<description>[Cisco Talos] Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8 th 2026. CVE-2026-142748 , dubbed “NemesIIS” is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET Framework, and CVE-2026-145705 dubbed “</description>
-</item>
-<item>
-<title>[!] CISA KEV adds CVE-2026-136858: JetBrains TeamCity</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-136858</link>
-<guid isPermaLink="false">8cb9ddb258198016c094b3c60d6ffd66d20aacf8</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-136858">CISA Known Exploited Vulnerabilities</source>
-<description>[CISA Known Exploited Vulnerabilities] JetBrains TeamCity: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability. JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04…</description>
-</item>
-<item>
-<title>[!] CISA KEV adds CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-147577</link>
-<guid isPermaLink="false">8dfce43316c46288e6692da78a11162b02d09cf9</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-147577">CISA Known Exploited Vulnerabilities</source>
-<description>[CISA Known Exploited Vulnerabilities] Fortinet FortiAnalyzer and FortiManager: Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability. Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes).…</description>
 </item>
 </channel>
 </rss>
