@@ -1928,5 +1928,113 @@
   "summary": "Networks don\u2019t stand still. Operating systems rename interfaces, laptops move between docking stations, and network adapters get replaced. Each change can leave a vulnerability finding attached to an interface that no longer exists: an orphaned vulnerability. With the 8.64 release, Rapid7 vulnerability management introduces the NIC Inventory Model. On every authenticated scan, it refreshes each asset\u2019s inventory of network interfaces, recognizes when an interface is gone, and closes the\u2026",
   "source": "Rapid7 Blog",
   "category": "Red Team & Offensive"
+ },
+ "c6540ec126c0392831de2909dfbb85127667710c": {
+  "title": "Woolworths reports $180 million sales loss after cyberattacks",
+  "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+  "guid": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+  "date": "2026-12-15T11:14:19+00:00",
+  "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "8a136bc71d88d9840ffa354ba012c4751aaa38c3": {
+  "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+  "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+  "date": "2026-12-15T09:54:27+00:00",
+  "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "25c4a64832dec183888d1bcb8283f7fe73bbb5a9": {
+  "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+  "guid": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+  "date": "2026-12-15T08:55:30+00:00",
+  "summary": "New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "b45df9eb988083a7b5f6e7f90991aa2f30dae1d2": {
+  "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+  "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+  "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+  "date": "2026-12-15T08:47:51+00:00",
+  "summary": "Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "62a49de440a9f865e5123c37f39015442ed54889": {
+  "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+  "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+  "guid": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+  "date": "2026-12-15T11:00:00+00:00",
+  "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
+ },
+ "97523fa24044ab8c981b2b961c046cbd88dbebf1": {
+  "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+  "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+  "guid": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+  "date": "2026-12-15T09:27:30+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover,",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
+ },
+ "c3ab90fb3a92f57c2c090c3f3b5cdcd8d20ddc35": {
+  "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+  "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+  "guid": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+  "date": "2026-12-15T08:46:42+00:00",
+  "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
+ },
+ "71f21eb4eef0c3ff6a0147318c8f029bd14c96d5": {
+  "title": "Webinar Today: Testing and Verifying AI Agents",
+  "link": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
+  "guid": "https://www.securityweek.com/?p=51482",
+  "date": "2026-12-15T12:00:00+00:00",
+  "summary": "From Policy to Proof: Inside Legora\u2019s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
+  "source": "SecurityWeek",
+  "category": "Breaking News & Breaches"
+ },
+ "45bd09442bc39667390aa5031fa90912c4e539c2": {
+  "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+  "link": "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/",
+  "guid": "https://www.securityweek.com/?p=51494",
+  "date": "2026-12-15T11:37:57+00:00",
+  "summary": "Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .",
+  "source": "SecurityWeek",
+  "category": "Breaking News & Breaches"
+ },
+ "ea1d88637000eee9fee82636eeda71e0182e36fe": {
+  "title": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+  "link": "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+  "guid": "https://www.securityweek.com/?p=51492",
+  "date": "2026-12-15T11:29:22+00:00",
+  "summary": "Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .",
+  "source": "SecurityWeek",
+  "category": "Breaking News & Breaches"
+ },
+ "607702767d9d4b80ab34ff4890e3e30dbd13e273": {
+  "title": "AI Recovers Typing from Audio",
+  "link": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+  "guid": "https://www.schneier.com/?p=73153",
+  "date": "2026-12-15T12:03:49+00:00",
+  "summary": "Here\u2019s someone who asked GPT Astra 6.3 to recover typing from a video. This isn\u2019t new\u2014we already know this is possible\u2014but now it is easy and available to everyone.",
+  "source": "Schneier on Security",
+  "category": "Breaking News & Breaches"
+ },
+ "5e370e73f650bdee39df76a0415d47a78b6b5785": {
+  "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+  "link": "https://securelist.com/tr/valleyrat-targets-belarus/122281/",
+  "guid": "https://kasperskycontenthub.com/securelist/?post_type=threat_response&p=122281",
+  "date": "2026-12-15T08:48:06+00:00",
+  "summary": "We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.",
+  "source": "Securelist (Kaspersky)",
+  "category": "Threat Intel & Research"
  }
 }

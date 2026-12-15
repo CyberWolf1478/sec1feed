@@ -3,11 +3,119 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://JMB787.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-15 08:41 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-15 12:13 UTC.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 08:41:31 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 12:13:45 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://JMB787.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>AI Recovers Typing from Audio</title>
+<link>https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html</link>
+<guid isPermaLink="false">607702767d9d4b80ab34ff4890e3e30dbd13e273</guid>
+<pubDate>Tue, 15 Dec 2026 12:03:49 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html">Schneier on Security</source>
+<description>[Schneier on Security] Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone.</description>
+</item>
+<item>
+<title>Webinar Today: Testing and Verifying AI Agents</title>
+<link>https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/</link>
+<guid isPermaLink="false">71f21eb4eef0c3ff6a0147318c8f029bd14c96d5</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/">SecurityWeek</source>
+<description>[SecurityWeek] From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>[!] US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days</title>
+<link>https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/</link>
+<guid isPermaLink="false">45bd09442bc39667390aa5031fa90912c4e539c2</guid>
+<pubDate>Tue, 15 Dec 2026 11:37:57 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/">SecurityWeek</source>
+<description>[SecurityWeek] Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested</title>
+<link>https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/</link>
+<guid isPermaLink="false">ea1d88637000eee9fee82636eeda71e0182e36fe</guid>
+<pubDate>Tue, 15 Dec 2026 11:29:22 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/">SecurityWeek</source>
+<description>[SecurityWeek] Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Woolworths reports $180 million sales loss after cyberattacks</title>
+<link>https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/</link>
+<guid isPermaLink="false">c6540ec126c0392831de2909dfbb85127667710c</guid>
+<pubDate>Tue, 15 Dec 2026 11:14:19 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/">BleepingComputer</source>
+<description>[BleepingComputer] Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]</description>
+</item>
+<item>
+<title>Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands</title>
+<link>https://thehackernews.com/2026/12/citizen-developer-security-why-every.html</link>
+<guid isPermaLink="false">62a49de440a9f865e5123c37f39015442ed54889</guid>
+<pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/citizen-developer-security-why-every.html">The Hacker News</source>
+<description>[The Hacker News] TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from</description>
+</item>
+<item>
+<title>Microsoft warns of freezes, performance issues on PCs without TPM</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/</link>
+<guid isPermaLink="false">8a136bc71d88d9840ffa354ba012c4751aaa38c3</guid>
+<pubDate>Tue, 15 Dec 2026 09:54:27 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/">BleepingComputer</source>
+<description>[BleepingComputer] Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]</description>
+</item>
+<item>
+<title>[!] Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers</title>
+<link>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</link>
+<guid isPermaLink="false">97523fa24044ab8c981b2b961c046cbd88dbebf1</guid>
+<pubDate>Tue, 15 Dec 2026 09:27:30 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html">The Hacker News</source>
+<description>[The Hacker News] Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. "Named NemesIIS Autohunt by its authors, the worm is designed to discover,</description>
+</item>
+<item>
+<title>Hackers automate NemesIIS exploitation with self-spreading malware</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/</link>
+<guid isPermaLink="false">25c4a64832dec183888d1bcb8283f7fe73bbb5a9</guid>
+<pubDate>Tue, 15 Dec 2026 08:55:30 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/">BleepingComputer</source>
+<description>[BleepingComputer] New attacks are using self-spreading malware to scan for and exploit Microsoft IIS and ASP.NET systems vulnerable to the critical NemesIIS vulnerability tracked as CVE-2026-142748. [...]</description>
+</item>
+<item>
+<title>Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT</title>
+<link>https://securelist.com/tr/valleyrat-targets-belarus/122281/</link>
+<guid isPermaLink="false">5e370e73f650bdee39df76a0415d47a78b6b5785</guid>
+<pubDate>Tue, 15 Dec 2026 08:48:06 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://securelist.com/tr/valleyrat-targets-belarus/122281/">Securelist (Kaspersky)</source>
+<description>[Securelist (Kaspersky)] We break down a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group.</description>
+</item>
+<item>
+<title>Microsoft pushes emergency hotpatch for Windows startup issues</title>
+<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/</link>
+<guid isPermaLink="false">b45df9eb988083a7b5f6e7f90991aa2f30dae1d2</guid>
+<pubDate>Tue, 15 Dec 2026 08:47:51 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/">BleepingComputer</source>
+<description>[BleepingComputer] Microsoft is rolling out emergency hotpatch updates to address Windows startup failures on devices with KB5135659, KB5143587, or KB5143900 December 2026 hotpatch updates installed. [...]</description>
+</item>
+<item>
+<title>19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes</title>
+<link>https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html</link>
+<guid isPermaLink="false">c3ab90fb3a92f57c2c090c3f3b5cdcd8d20ddc35</guid>
+<pubDate>Tue, 15 Dec 2026 08:46:42 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html">The Hacker News</source>
+<description>[The Hacker News] Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking</description>
+</item>
 <item>
 <title>Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel</title>
 <link>https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/</link>
@@ -1249,114 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html">The Hacker News</source>
 <description>[The Hacker News] A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was</description>
-</item>
-<item>
-<title>[!] Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)</title>
-<link>https://securelist.com/tr/cve-2026-142748-nemesiis/122238/</link>
-<guid isPermaLink="false">1411cfd6eca2072f43b78fe860cca15ad0587857</guid>
-<pubDate>Thu, 10 Dec 2026 14:00:31 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://securelist.com/tr/cve-2026-142748-nemesiis/122238/">Securelist (Kaspersky)</source>
-<description>[Securelist (Kaspersky)] Analysis of the critical NemesIIS RCE vulnerability (CVE-2026-142748, CVSS 9.8) in .NET Framework-based ASP.NET: affected IIS and Windows Server versions, attack mechanics, and detection methods.</description>
-</item>
-<item>
-<title>Deepfake Awareness Training | Managed SAT Episode Generator for Employees</title>
-<link>https://www.huntress.com/blog/deepfake-awareness-training-episode-generator</link>
-<guid isPermaLink="false">81776d3bc65f30eff9f9ed9defd60fe95e5da8ea</guid>
-<pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://www.huntress.com/blog/deepfake-awareness-training-episode-generator">Huntress Blog</source>
-<description>[Huntress Blog] Deepfake awareness training lets employees safely practice spotting impersonation. See how Managed SAT’s Deepfake Episode Generator works.</description>
-</item>
-<item>
-<title>GTA VI Release Sparks a New Wave of Malware</title>
-<link>https://www.huntress.com/blog/gta-vi-malware</link>
-<guid isPermaLink="false">80445408dd7cb995c76f0a0712fd39d372445329</guid>
-<pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://www.huntress.com/blog/gta-vi-malware">Huntress Blog</source>
-<description>[Huntress Blog] GTA VI is out on console with no PC release date. Threat actors are filling the gap with fake PC installers and emulators on GitHub that deliver malware.</description>
-</item>
-<item>
-<title>Put Your Security Data to Work in the AI Tools You Choose</title>
-<link>https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools</link>
-<guid isPermaLink="false">1e6546d167f0a41be7430436e3a8d2991e0239f9</guid>
-<pubDate>Thu, 10 Dec 2026 14:00:00 +0000</pubDate>
-<category>Red Team &amp; Offensive</category>
-<source url="https://www.rapid7.com/blog/post/ai-make-your-security-data-work-for-ai-tools">Rapid7 Blog</source>
-<description>[Rapid7 Blog] Introducing Rapid7 MCP Gateway, bringing supported Rapid7 SIEM data into your team’s approved AI tools. Security teams face a steady stream of activity to investigate, often with limited time to determine what needs attention. A suspicious login could be harmless, or it could be the start of an account compromise. To tell the difference, an analyst needs to find the relevant records, check for related activity, and understand what the evidence shows before deciding what to do next. Model…</description>
-</item>
-<item>
-<title>GCHQ’s recruitment problem is getting worse, watchdog figures show</title>
-<link>https://therecord.media/gchq-recruitment-problem-getting-worse</link>
-<guid isPermaLink="false">e8a306d3c5fd790bac5fbd9bc496a9563366d1ed</guid>
-<pubDate>Thu, 10 Dec 2026 13:30:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/gchq-recruitment-problem-getting-worse">The Record</source>
-<description>[The Record] The data marks the third consecutive year GCHQ has lowered its recruitment target due to challenges, according to previous Intelligence and Security Committee of Parliament reports.</description>
-</item>
-<item>
-<title>German police dismantle Chaos ransomware network, four arrested in Ukraine</title>
-<link>https://therecord.media/germany-ransomware-blacksuit-chaos</link>
-<guid isPermaLink="false">f6bf0aa00d33e3920373a902d4ec1dd83b923b32</guid>
-<pubDate>Thu, 10 Dec 2026 13:30:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/germany-ransomware-blacksuit-chaos">The Record</source>
-<description>[The Record] Ukrainian cyber police arrested four suspected members of the notorious Chaos ransomware gang as part of an international operation that also saw German police take down the group's infrastructure.</description>
-</item>
-<item>
-<title>Nestle Confirms Hackers Accessed Employee and Consumer Data</title>
-<link>https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/</link>
-<guid isPermaLink="false">162dba4a660f2969874dba22ada9d9be9dec4b07</guid>
-<pubDate>Thu, 10 Dec 2026 13:25:16 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/">SecurityWeek</source>
-<description>[SecurityWeek] The food and beverage giant is notifying affected individuals and authorities after confirming unauthorized access to company data. The post Nestle Confirms Hackers Accessed Employee and Consumer Data appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>UK’s governing Labour Party hit by cyber incident</title>
-<link>https://therecord.media/uk-labour-party-cyberattack</link>
-<guid isPermaLink="false">52a2fa2e9e850b58fdcb97002604f0b097e6da47</guid>
-<pubDate>Thu, 10 Dec 2026 13:15:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/uk-labour-party-cyberattack">The Record</source>
-<description>[The Record] Britain’s governing Labour Party has taken its digital campaigning and membership tools offline following an unspecified cyber incident.</description>
-</item>
-<item>
-<title>[!] Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)</title>
-<link>https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3</link>
-<guid isPermaLink="false">559af4ffd732cfc5924d709703d75b2125b7922d</guid>
-<pubDate>Thu, 10 Dec 2026 13:13:46 +0000</pubDate>
-<category>Red Team &amp; Offensive</category>
-<source url="https://www.rapid7.com/blog/post/ve-zimbra-document-service-ssrf-and-rce-part-3">Rapid7 Blog</source>
-<description>[Rapid7 Blog] Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Today we are publishing Part 3 of our four-part blog series about the findings. Part 1 covered account compromise, email impersonation and unauthorized mailbox access. Part 2 covered calendar forgery, stored cross-site scripting (XSS) and persistent mailbox delegation. This third part examines four vulnerabilities in Zimbra's external-account and document-editing services. These…</description>
-</item>
-<item>
-<title>AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says</title>
-<link>https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/</link>
-<guid isPermaLink="false">bd3b6ba19cfecfb55f1873c8f60367699f61475a</guid>
-<pubDate>Thu, 10 Dec 2026 12:29:25 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/">SecurityWeek</source>
-<description>[SecurityWeek] The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix</title>
-<link>https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/</link>
-<guid isPermaLink="false">6f35db08a1d7117ce0fd8f303bc4f4cb0aa30f30</guid>
-<pubDate>Thu, 10 Dec 2026 12:15:11 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/">BleepingComputer</source>
-<description>[BleepingComputer] ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]</description>
-</item>
-<item>
-<title>10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs</title>
-<link>https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/</link>
-<guid isPermaLink="false">dffaf81534d13705fac6c8a84d8fd3c881323f5d</guid>
-<pubDate>Thu, 10 Dec 2026 12:14:25 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/">SecurityWeek</source>
-<description>[SecurityWeek] The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .</description>
 </item>
 </channel>
 </rss>
