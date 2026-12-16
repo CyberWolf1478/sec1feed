@@ -3,11 +3,38 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://JMB787.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-16 05:03 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-16 07:29 UTC.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 05:03:13 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 07:29:16 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://JMB787.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Insurance giant MetLife discloses breach of groups benefits portals</title>
+<link>https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</link>
+<guid isPermaLink="false">1a7483ef2441f01814e13e8a7d2c0553ff8256eb</guid>
+<pubDate>Wed, 16 Dec 2026 07:19:18 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/">BleepingComputer</source>
+<description>[BleepingComputer] MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]</description>
+</item>
+<item>
+<title>24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login</title>
+<link>https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html</link>
+<guid isPermaLink="false">14465fb702c69ef85287a0ac00c63cdcb6b57f8d</guid>
+<pubDate>Wed, 16 Dec 2026 06:26:32 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html">The Hacker News</source>
+<description>[The Hacker News] A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it "Oracle24Shell". It lives in XML DB, a built-in part of the database that handles web requests and</description>
+</item>
+<item>
+<title>[!] CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks</title>
+<link>https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html</link>
+<guid isPermaLink="false">7241a00f6fb491b0be2c3ec670c1aaa58924ade5</guid>
+<pubDate>Wed, 16 Dec 2026 05:46:48 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html">The Hacker News</source>
+<description>[The Hacker News] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's</description>
+</item>
 <item>
 <title>ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)</title>
 <link>https://isc.sans.edu/diary/rss/33630</link>
@@ -150,6 +177,15 @@
 <pubDate>Tue, 15 Dec 2026 16:18:25 +0000</pubDate>
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/">BleepingComputer</source>
+<description>[BleepingComputer] A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]</description>
+</item>
+<item>
+<title>Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/</link>
+<guid isPermaLink="false">1e485053084d87483b96948515e964afdbd45345</guid>
+<pubDate>Tue, 15 Dec 2026 16:18:25 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/">BleepingComputer</source>
 <description>[BleepingComputer] A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]</description>
 </item>
 <item>
@@ -1321,42 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html">Schneier on Security</source>
 <description>[Schneier on Security] One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You’ve lost the money. This scam is new to me. Imagine that your cryptocurrency wallet has a list of recent accounts you’ve given money to. If I can slip an account that looks almost identical to an account you’re used to paying, then you might accidentally pay that account instead of the account you intend to pay.…</description>
-</item>
-<item>
-<title>A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)</title>
-<link>https://isc.sans.edu/diary/rss/33608</link>
-<guid isPermaLink="false">bee9ab83ba403439d96f7ccc74958c502bffe954</guid>
-<pubDate>Fri, 11 Dec 2026 12:00:14 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://isc.sans.edu/diary/rss/33608">SANS Internet Storm Center</source>
-<description>[SANS Internet Storm Center] As many readers will have noticed from the various diaries posted since the start of December 2026, Dr. Johannes Ullrich will retire and step down as Director of the Internet Storm Center on December 31, 2026. It is my turn to be on duty today, and it is a privilege to share my reflections as an ISC Handler. This diary entry is not about vulnerabilities, phishing emails, or shenanigans on the Internet. It is a thank-you note, of sorts, to the person who shaped how I approach this craft, and by…</description>
-</item>
-<item>
-<title>[!] GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories</title>
-<link>https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html</link>
-<guid isPermaLink="false">b3ddc07874c3608954479f5ced8ae59146a69e6f</guid>
-<pubDate>Fri, 11 Dec 2026 12:00:03 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html">The Hacker News</source>
-<description>[The Hacker News] The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's</description>
-</item>
-<item>
-<title>[!] CISA Adds One Known Exploited Vulnerability to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</link>
-<guid isPermaLink="false">20ef2bc2d6b4aa2bca53cce75b6c12d119f1d41c</guid>
-<pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog">CISA Advisories</source>
-<description>[CISA Advisories] CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal…</description>
-</item>
-<item>
-<title>[!] Avant Data Breach Impacts Close to 11 Million People</title>
-<link>https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/</link>
-<guid isPermaLink="false">b78f94de05de69f28af94c25f06e90359404dd11</guid>
-<pubDate>Fri, 11 Dec 2026 11:54:55 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/">SecurityWeek</source>
-<description>[SecurityWeek] With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .</description>
 </item>
 </channel>
 </rss>

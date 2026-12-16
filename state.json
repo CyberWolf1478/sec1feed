@@ -83,33 +83,6 @@
   "source": "Zero Day Initiative",
   "category": "Vulnerabilities & Advisories"
  },
- "12a877ade80d1c4364133a76c263248ba4bf33bb": {
-  "title": "ZDI-26-1245: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability",
-  "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1245/",
-  "guid": "ZDI-CAN-33157",
-  "date": "2026-12-09T06:00:00+00:00",
-  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140188.",
-  "source": "Zero Day Initiative",
-  "category": "Vulnerabilities & Advisories"
- },
- "70018feecc242e23a1492a77b063b11f3fe3da00": {
-  "title": "ZDI-26-1244: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability",
-  "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1244/",
-  "guid": "ZDI-CAN-33155",
-  "date": "2026-12-09T06:00:00+00:00",
-  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140185.",
-  "source": "Zero Day Initiative",
-  "category": "Vulnerabilities & Advisories"
- },
- "c41ac5ff43b83b816a3be38a5d205d749c60785c": {
-  "title": "ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability",
-  "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1243/",
-  "guid": "ZDI-CAN-33246",
-  "date": "2026-12-09T06:00:00+00:00",
-  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140178.",
-  "source": "Zero Day Initiative",
-  "category": "Vulnerabilities & Advisories"
- },
  "fc8150cb31ac7f648da6ba5317a87865093f70e6": {
   "title": "Nestl\u00e9 confirms cyberattack impacting customer, partner data",
   "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
@@ -2416,5 +2389,41 @@
   "summary": "A fake Cloudflare check led to a signed-binary sideload, SYSTEM in under two hours, and stolen registry hives. Here is how the Huntress SOC contained it.",
   "source": "Huntress Blog",
   "category": "Threat Intel & Research"
+ },
+ "1a7483ef2441f01814e13e8a7d2c0553ff8256eb": {
+  "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+  "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+  "guid": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+  "date": "2026-12-16T07:19:18+00:00",
+  "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "1e485053084d87483b96948515e964afdbd45345": {
+  "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+  "guid": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+  "date": "2026-12-15T16:18:25+00:00",
+  "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "14465fb702c69ef85287a0ac00c63cdcb6b57f8d": {
+  "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+  "link": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+  "guid": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+  "date": "2026-12-16T06:26:32+00:00",
+  "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it \"Oracle24Shell\". It lives in XML DB, a built-in part of the database that handles web requests and",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
+ },
+ "7241a00f6fb491b0be2c3ec670c1aaa58924ade5": {
+  "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+  "link": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+  "guid": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+  "date": "2026-12-16T05:46:48+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
  }
 }
