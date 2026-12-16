@@ -344,15 +344,6 @@
   "source": "Dark Reading",
   "category": "Breaking News & Breaches"
  },
- "06df7ce7ac790ff3aaf3f55f29019075c385fe83": {
-  "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
-  "link": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-  "guid": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-  "date": "2026-12-09T21:14:07+00:00",
-  "summary": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack, with an AI-assisted component.",
-  "source": "Dark Reading",
-  "category": "Breaking News & Breaches"
- },
  "6d92f43d91fa943c69adcf1b2f1bd8d0d3f93fb5": {
   "title": "Character.ai Wants to Sell Its Personal Data",
   "link": "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
@@ -378,15 +369,6 @@
   "date": "2026-12-10T00:22:19+00:00",
   "summary": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8 th 2026. CVE-2026-142748 , dubbed \u201cNemesIIS\u201d is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET Framework, and CVE-2026-145705 dubbed \u201c",
   "source": "Cisco Talos",
-  "category": "Threat Intel & Research"
- },
- "e9b46971eb1e8e91004c622613f8d62d5bc72b27": {
-  "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
-  "link": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
-  "guid": "https://unit42.paloaltonetworks.com/?p=191085",
-  "date": "2026-12-09T22:30:29+00:00",
-  "summary": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .",
-  "source": "Unit 42",
   "category": "Threat Intel & Research"
  },
  "1411cfd6eca2072f43b78fe860cca15ad0587857": {
@@ -2757,5 +2739,95 @@
   "summary": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings. Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently,\u2026",
   "source": "Rapid7 Blog",
   "category": "Red Team & Offensive"
+ },
+ "fff2b4d3b834c7d8fd9645234b61a227ae3b5538": {
+  "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+  "guid": "/node/25971",
+  "date": "2026-12-16T12:00:00+00:00",
+  "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability\u2026",
+  "source": "CISA Advisories",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "fe64bcefc279755eebd7c32b28b562ba12870696": {
+  "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+  "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+  "guid": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+  "date": "2026-12-16T22:32:21+00:00",
+  "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "0e570f4b2e8a199a8c574632c0a63688fd132e48": {
+  "title": "Hostelworld data breach exposes guest bookings, contact details",
+  "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+  "guid": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+  "date": "2026-12-16T21:37:40+00:00",
+  "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "15568c30b1427a152ad7c646a30f5d28e3553b47": {
+  "title": "Resy dining reservation service taken offline after security incident",
+  "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+  "guid": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+  "date": "2026-12-16T20:46:03+00:00",
+  "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "05223b703a89e957e0a66eb6f5371de11d035249": {
+  "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+  "guid": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+  "date": "2026-12-16T20:42:34+00:00",
+  "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "404e8f36cebfb045fd764d6ba08ede302db901e4": {
+  "title": "Warner plans AI focus as Senate Intel Committee chair",
+  "link": "https://therecord.media/warner-senate-intelligence-ai",
+  "guid": "https://therecord.media/warner-senate-intelligence-ai",
+  "date": "2026-12-16T21:00:00+00:00",
+  "summary": "The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia.",
+  "source": "The Record",
+  "category": "Breaking News & Breaches"
+ },
+ "ab60c85c03ff18a40c9d88985304a33f69b19098": {
+  "title": "CISA, cyber researchers warn of ransomware gangs using \u2018NemesIIS\u2019 bug",
+  "link": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+  "guid": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+  "date": "2026-12-16T20:52:00+00:00",
+  "summary": "Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.",
+  "source": "The Record",
+  "category": "Breaking News & Breaches"
+ },
+ "341b9d0a6d95b099bcc5dee8825afda22980e30f": {
+  "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+  "link": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+  "guid": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+  "date": "2026-12-16T20:43:00+00:00",
+  "summary": "A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.",
+  "source": "The Record",
+  "category": "Breaking News & Breaches"
+ },
+ "0254b078945f915777a2f27157327aa5f9c2b201": {
+  "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+  "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+  "guid": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+  "date": "2026-12-16T22:23:17+00:00",
+  "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+  "source": "Dark Reading",
+  "category": "Breaking News & Breaches"
+ },
+ "548c8e1007f2fd37e843307076974ed431fb819d": {
+  "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+  "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+  "guid": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+  "date": "2026-12-16T20:38:20+00:00",
+  "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+  "source": "Dark Reading",
+  "category": "Breaking News & Breaches"
  }
 }

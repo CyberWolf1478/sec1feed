@@ -2,12 +2,93 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
 <title>Daily Cybersecurity Feed</title>
-<link>https://JMB787.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-16 20:19 UTC.</description>
+<link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-16 22:47 UTC.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 20:19:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 22:47:12 +0000</lastBuildDate>
 <ttl>720</ttl>
-<atom:link href="https://JMB787.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[!] Luxury watchmaker OMEGA discloses data breach impacting customers</title>
+<link>https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/</link>
+<guid isPermaLink="false">fe64bcefc279755eebd7c32b28b562ba12870696</guid>
+<pubDate>Wed, 16 Dec 2026 22:32:21 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/">BleepingComputer</source>
+<description>[BleepingComputer] Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]</description>
+</item>
+<item>
+<title>Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks</title>
+<link>https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks</link>
+<guid isPermaLink="false">0254b078945f915777a2f27157327aa5f9c2b201</guid>
+<pubDate>Wed, 16 Dec 2026 22:23:17 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks">Dark Reading</source>
+<description>[Dark Reading] Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.</description>
+</item>
+<item>
+<title>[!] Hostelworld data breach exposes guest bookings, contact details</title>
+<link>https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/</link>
+<guid isPermaLink="false">0e570f4b2e8a199a8c574632c0a63688fd132e48</guid>
+<pubDate>Wed, 16 Dec 2026 21:37:40 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/">BleepingComputer</source>
+<description>[BleepingComputer] Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]</description>
+</item>
+<item>
+<title>Warner plans AI focus as Senate Intel Committee chair</title>
+<link>https://therecord.media/warner-senate-intelligence-ai</link>
+<guid isPermaLink="false">404e8f36cebfb045fd764d6ba08ede302db901e4</guid>
+<pubDate>Wed, 16 Dec 2026 21:00:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/warner-senate-intelligence-ai">The Record</source>
+<description>[The Record] The incoming chair of the Senate Intelligence Committee is eyeing a broad agenda for next year centered on artificial intelligence, rejuvenating a beleaguered spy community and refocusing U.S. national security posture towards adversaries like Iran and Russia.</description>
+</item>
+<item>
+<title>CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug</title>
+<link>https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS</link>
+<guid isPermaLink="false">ab60c85c03ff18a40c9d88985304a33f69b19098</guid>
+<pubDate>Wed, 16 Dec 2026 20:52:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS">The Record</source>
+<description>[The Record] Cybersecurity researchers said they've found hacking groups that have been able to deploy ransomware within a minute of their initial intrusion by exploiting the NemesIIS bug.</description>
+</item>
+<item>
+<title>Resy dining reservation service taken offline after security incident</title>
+<link>https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/</link>
+<guid isPermaLink="false">15568c30b1427a152ad7c646a30f5d28e3553b47</guid>
+<pubDate>Wed, 16 Dec 2026 20:46:03 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/">BleepingComputer</source>
+<description>[BleepingComputer] Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]</description>
+</item>
+<item>
+<title>Australia grapples with dozens of cyberattacks as PM blames AI</title>
+<link>https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai</link>
+<guid isPermaLink="false">341b9d0a6d95b099bcc5dee8825afda22980e30f</guid>
+<pubDate>Wed, 16 Dec 2026 20:43:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai">The Record</source>
+<description>[The Record] A national cabinet meeting that will be convened next week will involve discussions about artificial intelligence and the recent cyber incidents, the prime minister said.</description>
+</item>
+<item>
+<title>Hackers exploit critical FortiWeb flaw to create rogue admin accounts</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/</link>
+<guid isPermaLink="false">05223b703a89e957e0a66eb6f5371de11d035249</guid>
+<pubDate>Wed, 16 Dec 2026 20:42:34 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/">BleepingComputer</source>
+<description>[BleepingComputer] Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]</description>
+</item>
+<item>
+<title>RandReaper UEFI Wiper Targets Israeli Security Ecosystem</title>
+<link>https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem</link>
+<guid isPermaLink="false">548c8e1007f2fd37e843307076974ed431fb819d</guid>
+<pubDate>Wed, 16 Dec 2026 20:38:20 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem">Dark Reading</source>
+<description>[Dark Reading] An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.</description>
+</item>
 <item>
 <title>New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions</title>
 <link>https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</link>
@@ -250,6 +331,15 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html">Schneier on Security</source>
 <description>[Schneier on Security] In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but really interesting. Don’t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers—attorneys and…</description>
+</item>
+<item>
+<title>[!] CISA Adds 22 Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">fff2b4d3b834c7d8fd9645234b61a227ae3b5538</guid>
+<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog">CISA Advisories</source>
+<description>[CISA Advisories] CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability…</description>
 </item>
 <item>
 <title>Rebuild the planet</title>
@@ -1267,96 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/">SecurityWeek</source>
 <description>[SecurityWeek] The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>[!] MedCom Solutions Data Breach Affects 500,000 People</title>
-<link>https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/</link>
-<guid isPermaLink="false">0ad3d700c46f956e59e882dff91582acff922b0a</guid>
-<pubDate>Mon, 14 Dec 2026 12:19:01 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/">SecurityWeek</source>
-<description>[SecurityWeek] Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>[!] Deloitte Notifies US Employees of Payroll Data Breach</title>
-<link>https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/</link>
-<guid isPermaLink="false">e61334b12a5826bdb3b50c1ab6a829e8eb1bdc79</guid>
-<pubDate>Mon, 14 Dec 2026 12:06:52 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/">SecurityWeek</source>
-<description>[SecurityWeek] In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>AI Solves J.O. Mauborgone’s 1915 Cipher</title>
-<link>https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html</link>
-<guid isPermaLink="false">98fbb239a305e9450c9543172c3d93429ae75fb7</guid>
-<pubDate>Mon, 14 Dec 2026 12:04:40 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html">Schneier on Security</source>
-<description>[Schneier on Security] Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated it on 13 December 1915. Two sealed envelopes, the plaintext and the method, were to be opened months later; neither is known. Where: The original sheet is lost. Louis Kruh found it among Army Signal School papers in the…</description>
-</item>
-<item>
-<title>G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities</title>
-<link>https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises</link>
-<guid isPermaLink="false">b516c82ac689089966b1b384d0c420898168bdb5</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises">CISA Advisories</source>
-<description>[CISA Advisories] This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resilience. SMEs face increasing cyber threats while navigating resource constraints, limited…</description>
-</item>
-<item>
-<title>Your CI/CD Pipeline Has Production Access. Who Controls It?</title>
-<link>https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html</link>
-<guid isPermaLink="false">7c671f72088225d3f3de23ead30b7d8899a297e6</guid>
-<pubDate>Mon, 14 Dec 2026 11:40:03 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html">The Hacker News</source>
-<description>[The Hacker News] CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might retrieve a cloud credential, publish a container image and update a production service. If a third-party component</description>
-</item>
-<item>
-<title>US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks</title>
-<link>https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/</link>
-<guid isPermaLink="false">611f7b7e5c7c48f28d4180106df1d4576b26a6b6</guid>
-<pubDate>Mon, 14 Dec 2026 11:03:06 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/">SecurityWeek</source>
-<description>[SecurityWeek] A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows</title>
-<link>https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html</link>
-<guid isPermaLink="false">e79eb756a4d3f885888954c8769c352edbc3f046</guid>
-<pubDate>Mon, 14 Dec 2026 10:59:08 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html">The Hacker News</source>
-<description>[The Hacker News] Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carried the same version number, 4.38.2, so</description>
-</item>
-<item>
-<title>Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers</title>
-<link>https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html</link>
-<guid isPermaLink="false">e783a32bf3059e9fca093d27258b962d09df722e</guid>
-<pubDate>Mon, 14 Dec 2026 10:03:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html">The Hacker News</source>
-<description>[The Hacker News] Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively. "In light of the recently disclosed NemesIIS vulnerability (CVE-2026-142748) and IIS2Bleed (CVE-2026-145705)</description>
-</item>
-<item>
-<title>The cloud’s External layer: how pentesters cross the first trust boundary</title>
-<link>https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/</link>
-<guid isPermaLink="false">672858918b1d3457004600202752f584e29f0096</guid>
-<pubDate>Mon, 14 Dec 2026 10:00:49 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/">Securelist (Kaspersky)</source>
-<description>[Securelist (Kaspersky)] A look at attack vectors against the cloud's External layer: OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and escaping from containers into provider resources.</description>
-</item>
-<item>
-<title>Multiple Stages Phishing with Lure Stored in an HTML &lt;div&gt;, (Mon, Dec 14th)</title>
-<link>https://isc.sans.edu/diary/rss/33622</link>
-<guid isPermaLink="false">06a85b7f21924239eeb1e103d70cdc17f8888b6c</guid>
-<pubDate>Mon, 14 Dec 2026 06:30:32 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://isc.sans.edu/diary/rss/33622">SANS Internet Storm Center</source>
-<description>[SANS Internet Storm Center] Here is an interesting phishing email that I received a couple of days ago. The mail was themed "December Salaris Bonus" with an attached HTML file that contained no malware binary but a nice credential stealin kit.</description>
 </item>
 </channel>
 </rss>
