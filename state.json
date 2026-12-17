@@ -179,15 +179,6 @@
   "source": "The Record",
   "category": "Breaking News & Breaches"
  },
- "fd233be8ebdc6e91a1832804e853cf3c669b3e81": {
-  "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
-  "link": "https://therecord.media/national-cyber-director-trump",
-  "guid": "https://therecord.media/national-cyber-director-trump",
-  "date": "2026-12-10T18:45:00+00:00",
-  "summary": "President Donald Trump\u2019s nominee to be the next White House cyber czar offered vague plans on how to address the rise of AI-enabled hacks and restore the hollowed-out federal cyber workforce.",
-  "source": "The Record",
-  "category": "Breaking News & Breaches"
- },
  "9ff6af61300c82ebbbc667010947dcceb3df7d92": {
   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
   "link": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
@@ -269,15 +260,6 @@
   "source": "Dark Reading",
   "category": "Breaking News & Breaches"
  },
- "ec1a682247b7542a8b4e85e896083861913a16a3": {
-  "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry",
-  "link": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-  "guid": "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-  "date": "2026-12-10T19:38:50+00:00",
-  "summary": "Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.",
-  "source": "Dark Reading",
-  "category": "Breaking News & Breaches"
- },
  "972b123bd31783a78b85924a1b53bf08b039e031": {
   "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
   "link": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
@@ -341,15 +323,6 @@
   "source": "Cisco Talos",
   "category": "Threat Intel & Research"
  },
- "6cb9a46f952533968c4a8c7891313c44f4d069b9": {
-  "title": "Planning for the holidays, and your next cybersecurity event",
-  "link": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-  "guid": "6b19a0a1e5db6d0001067315",
-  "date": "2026-12-10T19:00:00+00:00",
-  "summary": "Pierre offers tips on staying ahead of new security threats while making sure to acknowledge your team's hard work during this busy season.",
-  "source": "Cisco Talos",
-  "category": "Threat Intel & Research"
- },
  "774793c15f25a50088f927f54f98226a53a09687": {
   "title": "How we use ML tools to detect lateral movement",
   "link": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/",
@@ -374,15 +347,6 @@
   "guid": "bltcd4e15c5ca3462eb",
   "date": "2026-12-11T09:59:24+00:00",
   "summary": "The NSA\u2019s December 2, 2026 Cybersecurity Advisory, \u201cImmediate Actions to Push Toward Post-Quantum,\u201d has moved post-quantum cryptography (PQC) readiness higher up the agenda for security leaders. The advisory calls on owners, operators, and vendors of National Security Systems (NSS), as defined in NIST SP 800-59, to immediately accelerate their transition to PQC and begin identifying where current cryptographic dependencies create longer-term exposure. The guidance places particular emphasis on\u2026",
-  "source": "Rapid7 Blog",
-  "category": "Red Team & Offensive"
- },
- "c6d394862124d235b27e9e936e2c3010ac06e65f": {
-  "title": "SantAI Fraud: How Stolen Data and AI Make Christmas Scams Harder to Spot",
-  "link": "https://www.rapid7.com/blog/post/ai-fraud-stolen-data-strengthening-christmas-scams",
-  "guid": "blt9c5bc942c866bbd1",
-  "date": "2026-12-10T18:00:00+00:00",
-  "summary": "This post isn\u2019t really for cybersecurity professionals. You\u2019ve seen all of this before, and you\u2019ll probably spend half of December explaining it to relatives anyway. It\u2019s for everyone else, because Christmas is better spent arguing over dinner plans than arguing with the bank after a very convincing \u201cbooking verification\u201d message turns out to be fraud. Names, email addresses, phone numbers, loyalty details, travel dates, and booking histories give scammers enough real context to make a message\u2026",
   "source": "Rapid7 Blog",
   "category": "Red Team & Offensive"
  },
@@ -2592,5 +2556,196 @@
   "summary": "Overview Rapid7 reported more than 80 vulnerabilities during its assessment of Zimbra Collaboration Suite (ZCS). Part 1 covered account compromise, email impersonation and unauthorized mailbox access, while Part 2 followed malicious email into the signed-in web client. Part 3 examined Zimbra's document services and reached command execution as the Unix account zimbra . This final post continues from that account to root through four local privilege-escalation flaws. Zimbra runs its mail\u2026",
   "source": "Rapid7 Blog",
   "category": "Red Team & Offensive"
+ },
+ "43ee43aedf33a72d6d5bd4ce77ec97cd7e4b2fa4": {
+  "title": "Inductive Automation Ignition",
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+  "guid": "/node/25976",
+  "date": "2026-12-17T12:00:00+00:00",
+  "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology\u2026",
+  "source": "CISA Advisories",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "cf263a2b329273602f70941737d7b479725aeee5": {
+  "title": "Lantronix Inc. EDS5000",
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+  "guid": "/node/25978",
+  "date": "2026-12-17T12:00:00+00:00",
+  "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware <2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background\u2026",
+  "source": "CISA Advisories",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "23a560b69d344287feb532ec27f5e5bcbc616c10": {
+  "title": "DPS Telecom NetGuardian832-G5",
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+  "guid": "/node/25975",
+  "date": "2026-12-17T12:00:00+00:00",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469,\u2026",
+  "source": "CISA Advisories",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "0a6bddd7a42cf134de580481fad44faa879755d2": {
+  "title": "Tenda Technology Co. HG15",
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+  "guid": "/node/25980",
+  "date": "2026-12-17T12:00:00+00:00",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT <=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 Vulnerabilities Use of Hard-coded Credentials,\u2026",
+  "source": "CISA Advisories",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "f497456d95f9ded6bede95de4eb6b7f0c04f26d0": {
+  "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+  "guid": "/node/25981",
+  "date": "2026-12-17T12:00:00+00:00",
+  "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical\u2026",
+  "source": "CISA Advisories",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "34a4f49d80cf8e86560845d2be0ffa1136b5bbca": {
+  "title": "Tycon Systems TPDIN-SC48-20",
+  "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+  "guid": "/node/25982",
+  "date": "2026-12-17T12:00:00+00:00",
+  "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) >=All versions|<3.2.0 () CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication\u2026",
+  "source": "CISA Advisories",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "83ff83ff4f782f2a19c7017e9d555dcff07af1f9": {
+  "title": "CISA KEV adds CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG)",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+  "guid": "kev-CVE-2026-151754",
+  "date": "2026-12-17T00:00:00+00:00",
+  "summary": "Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability. Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and\u2026",
+  "force_hot": true,
+  "source": "CISA Known Exploited Vulnerabilities",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "6d6033f4b6736196b6176bff1a224e2d52216134": {
+  "title": "CISA KEV adds CVE-2026-154269: Drupal Core",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+  "guid": "kev-CVE-2026-154269",
+  "date": "2026-12-17T00:00:00+00:00",
+  "summary": "Drupal Core: Drupal Core Missing Authorization Vulnerability. Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage\u2026",
+  "force_hot": true,
+  "source": "CISA Known Exploited Vulnerabilities",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "6f79ff5e4d9fd0a0c0093568abfcc2ea30455924": {
+  "title": "ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability",
+  "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1275/",
+  "guid": "ZDI-CAN-31483",
+  "date": "2026-12-17T06:00:00+00:00",
+  "summary": "This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 2.7.",
+  "source": "Zero Day Initiative",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "2ecff05694526642fce9db59ae7873bf9d7cc910": {
+  "title": "ZDI-26-1274: Dassault Syst\u00e8mes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1274/",
+  "guid": "ZDI-CAN-32773",
+  "date": "2026-12-17T06:00:00+00:00",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135195.",
+  "source": "Zero Day Initiative",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "23502457b886c95b276b6f929ed9cd7106194599": {
+  "title": "ZDI-26-1273: Dassault Syst\u00e8mes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability",
+  "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1273/",
+  "guid": "ZDI-CAN-33488",
+  "date": "2026-12-17T06:00:00+00:00",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135196.",
+  "source": "Zero Day Initiative",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "d98d8a0d4b133542001bc0b77300c255cdf7b30c": {
+  "title": "ZDI-26-1272: Dassault Syst\u00e8mes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability",
+  "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1272/",
+  "guid": "ZDI-CAN-33247",
+  "date": "2026-12-17T06:00:00+00:00",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135197.",
+  "source": "Zero Day Initiative",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "ba6404b82a9b72284417371547f5330316d0b438": {
+  "title": "ZDI-26-1271: Dassault Syst\u00e8mes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+  "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1271/",
+  "guid": "ZDI-CAN-33245",
+  "date": "2026-12-17T06:00:00+00:00",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst\ufffd\ufffdmes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135198.",
+  "source": "Zero Day Initiative",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "d240aa7e64d00a3ccdca26fbfd47ff727d75e8cc": {
+  "title": "ZDI-26-1270: Cisco Snort file find_and_extract_vba Out-of-Bounds Read Information Disclosure Vulnerability",
+  "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1270/",
+  "guid": "ZDI-CAN-33441",
+  "date": "2026-12-17T06:00:00+00:00",
+  "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.7.",
+  "source": "Zero Day Initiative",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "2dd4c3192c332eabb412d12582873621815816d8": {
+  "title": "Redis suffers security breach exposing customer database backups",
+  "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+  "guid": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+  "date": "2026-12-17T19:24:00+00:00",
+  "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "099115c88672f3f058b6c349d1c65d60d6eb40df": {
+  "title": "Germany sends Android device alerts to Keenadu malware victims",
+  "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+  "guid": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+  "date": "2026-12-17T17:32:37+00:00",
+  "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "dc804eb1f524e344b17b612fc84b0d8fbee895cf": {
+  "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+  "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+  "guid": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+  "date": "2026-12-17T18:55:47+00:00",
+  "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
+ },
+ "06bbc34dee48f38c5af4f4031cd3aecc0d56b67c": {
+  "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+  "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+  "guid": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+  "date": "2026-12-17T19:33:00+00:00",
+  "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
+  "source": "The Record",
+  "category": "Breaking News & Breaches"
+ },
+ "1fb003b9e78fd3a0fab87425dcb2cf22015f150d": {
+  "title": "Canada\u2019s Alberta province says citizen data stolen during cyberattack",
+  "link": "https://therecord.media/canada-alberta-cyberattack-data",
+  "guid": "https://therecord.media/canada-alberta-cyberattack-data",
+  "date": "2026-12-17T17:45:00+00:00",
+  "summary": "More than five million residents of Canada\u2019s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.",
+  "source": "The Record",
+  "category": "Breaking News & Breaches"
+ },
+ "e95a7c32f9438f18ad1d65caa3fe15c1cd50f71d": {
+  "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+  "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+  "guid": "https://www.securityweek.com/?p=51571",
+  "date": "2026-12-17T18:35:51+00:00",
+  "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
+  "source": "SecurityWeek",
+  "category": "Breaking News & Breaches"
+ },
+ "be4189bbd7504d3ff7dd66a10483cd2abb4afe21": {
+  "title": "Pour one out for our incident response friends",
+  "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+  "guid": "6b22e889e2616f0001e49f84",
+  "date": "2026-12-17T19:00:00+00:00",
+  "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
+  "source": "Cisco Talos",
+  "category": "Threat Intel & Research"
  }
 }

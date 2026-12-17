@@ -3,11 +3,74 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-17 17:14 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-17 19:59 UTC.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 17:14:04 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 19:59:41 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say</title>
+<link>https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat</link>
+<guid isPermaLink="false">06bbc34dee48f38c5af4f4031cd3aecc0d56b67c</guid>
+<pubDate>Thu, 17 Dec 2026 19:33:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat">The Record</source>
+<description>[The Record] The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.</description>
+</item>
+<item>
+<title>Redis suffers security breach exposing customer database backups</title>
+<link>https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/</link>
+<guid isPermaLink="false">2dd4c3192c332eabb412d12582873621815816d8</guid>
+<pubDate>Thu, 17 Dec 2026 19:24:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/">BleepingComputer</source>
+<description>[BleepingComputer] Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]</description>
+</item>
+<item>
+<title>Pour one out for our incident response friends</title>
+<link>https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/</link>
+<guid isPermaLink="false">be4189bbd7504d3ff7dd66a10483cd2abb4afe21</guid>
+<pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/">Cisco Talos</source>
+<description>[Cisco Talos] In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.</description>
+</item>
+<item>
+<title>[!] ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories</title>
+<link>https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html</link>
+<guid isPermaLink="false">dc804eb1f524e344b17b612fc84b0d8fbee895cf</guid>
+<pubDate>Thu, 17 Dec 2026 18:55:47 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html">The Hacker News</source>
+<description>[The Hacker News] How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.</description>
+</item>
+<item>
+<title>PHP Security Updates Resolve Critical Code Execution Vulnerabilities</title>
+<link>https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/</link>
+<guid isPermaLink="false">e95a7c32f9438f18ad1d65caa3fe15c1cd50f71d</guid>
+<pubDate>Thu, 17 Dec 2026 18:35:51 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/">SecurityWeek</source>
+<description>[SecurityWeek] The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Canada’s Alberta province says citizen data stolen during cyberattack</title>
+<link>https://therecord.media/canada-alberta-cyberattack-data</link>
+<guid isPermaLink="false">1fb003b9e78fd3a0fab87425dcb2cf22015f150d</guid>
+<pubDate>Thu, 17 Dec 2026 17:45:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/canada-alberta-cyberattack-data">The Record</source>
+<description>[The Record] More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.</description>
+</item>
+<item>
+<title>Germany sends Android device alerts to Keenadu malware victims</title>
+<link>https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/</link>
+<guid isPermaLink="false">099115c88672f3f058b6c349d1c65d60d6eb40df</guid>
+<pubDate>Thu, 17 Dec 2026 17:32:37 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/">BleepingComputer</source>
+<description>[BleepingComputer] Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]</description>
+</item>
 <item>
 <title>[!] PHP fixes two critical RCE flaws in Apache mod_php</title>
 <link>https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/</link>
@@ -252,6 +315,60 @@
 <description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer &lt;=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas…</description>
 </item>
 <item>
+<title>Inductive Automation Ignition</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03</link>
+<guid isPermaLink="false">43ee43aedf33a72d6d5bd4ce77ec97cd7e4b2fa4</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03">CISA Advisories</source>
+<description>[CISA Advisories] View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway &gt;=8.3.0|&lt;=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology…</description>
+</item>
+<item>
+<title>Lantronix Inc. EDS5000</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05</link>
+<guid isPermaLink="false">cf263a2b329273602f70941737d7b479725aeee5</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05">CISA Advisories</source>
+<description>[CISA Advisories] View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware &lt;2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background…</description>
+</item>
+<item>
+<title>DPS Telecom NetGuardian832-G5</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02</link>
+<guid isPermaLink="false">23a560b69d344287feb532ec27f5e5bcbc616c10</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02">CISA Advisories</source>
+<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469,…</description>
+</item>
+<item>
+<title>Tenda Technology Co. HG15</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07</link>
+<guid isPermaLink="false">0a6bddd7a42cf134de580481fad44faa879755d2</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07">CISA Advisories</source>
+<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 Vulnerabilities Use of Hard-coded Credentials,…</description>
+</item>
+<item>
+<title>Tozed Kangwei ZLT X300 5G CPE Router</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08</link>
+<guid isPermaLink="false">f497456d95f9ded6bede95de4eb6b7f0c04f26d0</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08">CISA Advisories</source>
+<description>[CISA Advisories] View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router &lt;=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical…</description>
+</item>
+<item>
+<title>Tycon Systems TPDIN-SC48-20</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09</link>
+<guid isPermaLink="false">34a4f49d80cf8e86560845d2be0ffa1136b5bbca</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09">CISA Advisories</source>
+<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) &gt;=All versions|&lt;3.2.0 () CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication…</description>
+</item>
+<item>
 <title>Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</title>
 <link>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</link>
 <guid isPermaLink="false">ca64755750ba0ca87040166dc68ff63aa5405c17</guid>
@@ -351,6 +468,60 @@
 <description>[Dark Reading] A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.</description>
 </item>
 <item>
+<title>ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1275/</link>
+<guid isPermaLink="false">6f79ff5e4d9fd0a0c0093568abfcc2ea30455924</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1275/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 2.7.</description>
+</item>
+<item>
+<title>[!] ZDI-26-1274: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1274/</link>
+<guid isPermaLink="false">2ecff05694526642fce9db59ae7873bf9d7cc910</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1274/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135195.</description>
+</item>
+<item>
+<title>[!] ZDI-26-1273: Dassault Systèmes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1273/</link>
+<guid isPermaLink="false">23502457b886c95b276b6f929ed9cd7106194599</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1273/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135196.</description>
+</item>
+<item>
+<title>[!] ZDI-26-1272: Dassault Systèmes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1272/</link>
+<guid isPermaLink="false">d98d8a0d4b133542001bc0b77300c255cdf7b30c</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1272/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135197.</description>
+</item>
+<item>
+<title>[!] ZDI-26-1271: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1271/</link>
+<guid isPermaLink="false">ba6404b82a9b72284417371547f5330316d0b438</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1271/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-135198.</description>
+</item>
+<item>
+<title>ZDI-26-1270: Cisco Snort file find_and_extract_vba Out-of-Bounds Read Information Disclosure Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1270/</link>
+<guid isPermaLink="false">d240aa7e64d00a3ccdca26fbfd47ff727d75e8cc</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1270/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.7.</description>
+</item>
+<item>
 <title>Irregular Bags $200 Million at $1.5 Billion Valuation</title>
 <link>https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/</link>
 <guid isPermaLink="false">4b1848571f55f52e56b9ffcd1c81f7b3fa70d7ea</guid>
@@ -367,6 +538,24 @@
 <category>Threat Intel &amp; Research</category>
 <source url="https://isc.sans.edu/diary/rss/33634">SANS Internet Storm Center</source>
 <description>[SANS Internet Storm Center] </description>
+</item>
+<item>
+<title>[!] CISA KEV adds CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG)</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-151754</link>
+<guid isPermaLink="false">83ff83ff4f782f2a19c7017e9d555dcff07af1f9</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-151754">CISA Known Exploited Vulnerabilities</source>
+<description>[CISA Known Exploited Vulnerabilities] Barracuda Networks Email Security Gateway (ESG): Barracuda Email Security Gateway OS Command Injection Vulnerability. Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and…</description>
+</item>
+<item>
+<title>[!] CISA KEV adds CVE-2026-154269: Drupal Core</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-154269</link>
+<guid isPermaLink="false">6d6033f4b6736196b6176bff1a224e2d52216134</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-154269">CISA Known Exploited Vulnerabilities</source>
+<description>[CISA Known Exploited Vulnerabilities] Drupal Core: Drupal Core Missing Authorization Vulnerability. Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage…</description>
 </item>
 <item>
 <title>The Future of OAuth Threats</title>
@@ -1168,195 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/">SecurityWeek</source>
 <description>[SecurityWeek] The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny</title>
-<link>https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses</link>
-<guid isPermaLink="false">46a428503bb9ebdbe9b723c672b552ecfcd56efd</guid>
-<pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses">Dark Reading</source>
-<description>[Dark Reading] Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.</description>
-</item>
-<item>
-<title>[!] Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations</title>
-<link>https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/</link>
-<guid isPermaLink="false">2eff70084a2cc98c90370f10640b1ff42c69c668</guid>
-<pubDate>Tue, 15 Dec 2026 12:54:33 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/">SecurityWeek</source>
-<description>[SecurityWeek] Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027</title>
-<link>https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html</link>
-<guid isPermaLink="false">d1fe99877d8e0d23246d3f0469f78217d75d22b6</guid>
-<pubDate>Tue, 15 Dec 2026 12:40:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html">The Hacker News</source>
-<description>[The Hacker News] By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someone grant an attacker access to a corporate account? Did the loader launch another payload? ANY.RUN’s 2026 Threat</description>
-</item>
-<item>
-<title>Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack</title>
-<link>https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html</link>
-<guid isPermaLink="false">62d3a9ee5217b02e5d41bcb4fe88361c1e652887</guid>
-<pubDate>Tue, 15 Dec 2026 12:35:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html">The Hacker News</source>
-<description>[The Hacker News] An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypass authentication controls and access restricted resources on the appliance. Successful exploitation of the flaw</description>
-</item>
-<item>
-<title>[!] Vulnerability Exploited in Chrome Among 347 Fixed by Apple</title>
-<link>https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/</link>
-<guid isPermaLink="false">d8f9a646478a283663cfa50d8d6a99b49b570dbf</guid>
-<pubDate>Tue, 15 Dec 2026 12:28:46 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/">SecurityWeek</source>
-<description>[SecurityWeek] Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>AI Recovers Typing from Audio</title>
-<link>https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html</link>
-<guid isPermaLink="false">607702767d9d4b80ab34ff4890e3e30dbd13e273</guid>
-<pubDate>Tue, 15 Dec 2026 12:03:49 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html">Schneier on Security</source>
-<description>[Schneier on Security] Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone.</description>
-</item>
-<item>
-<title>Webinar Today: Testing and Verifying AI Agents</title>
-<link>https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/</link>
-<guid isPermaLink="false">71f21eb4eef0c3ff6a0147318c8f029bd14c96d5</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/">SecurityWeek</source>
-<description>[SecurityWeek] From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Siemens Polarion</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08</link>
-<guid isPermaLink="false">9e9d0065234201ba16e16e60eac0cb6938ad1f7d</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The following versions of Siemens Polarion are affected: Polarion V2506 vers:intdot/&lt;2506.2610, vers:intdot/&lt;2506.2512 (CVE-2026-33860, CVE-2026-103861, CVE-2026-103862, CVE-2026-33859, CVE-2026-33861) CVSS Vendor…</description>
-</item>
-<item>
-<title>Siemens COMOS</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07</link>
-<guid isPermaLink="false">a10c59f2887d5e7bdbb6a7205d77a50e02e59230</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has released a new version for COMOS and recommends to update to the latest version. The following versions of Siemens COMOS are affected: COMOS vers:intdot/&lt;10.6.2 (CVE-2026-2648, CVE-2026-4455, CVE-2026-6305, CVE-2026-6306,…</description>
-</item>
-<item>
-<title>Siemens WIBU CodeMeter Runtime</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</link>
-<guid isPermaLink="false">f199f85b4e384f907160c12db73cc421a38b615b</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected products and recommends updating to the latest versions. The following versions of Siemens WIBU CodeMeter Runtime are affected: SIMATIC PCS neo V5.0 vers:all/* (CVE-2026-81572, CVE-2026-81573, CVE-2026-81574,…</description>
-</item>
-<item>
-<title>Schneider Electric PowerLogic Engineering Suite</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</link>
-<guid isPermaLink="false">4b7e32c28cef652a6dddcbbfce8c00b91c0dabef</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data, which could result in unauthorized access to or modification of application…</description>
-</item>
-<item>
-<title>Siemens SENTRON 7KT PAC1261 Data Manager</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11</link>
-<guid isPermaLink="false">e277560e9484bf7427f9d39fed0752fd02ac5b2b</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or potentially execute arbitrary code. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not yet available. The following versions of Siemens SENTRON 7KT PAC1261 Data Manager are…</description>
-</item>
-<item>
-<title>[!] CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
-<guid isPermaLink="false">0c37598e8855c1d022a18d732baffe8d1232c4ba</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog">CISA Advisories</source>
-<description>[CISA Advisories] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verification of Data Authenticity Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD)…</description>
-</item>
-<item>
-<title>Siemens SIMATIC S7 PLCs Web Server</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13</link>
-<guid isPermaLink="false">7062025911b7a630c0bd5d817ab5c8f4fe333d0b</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful exploitation could compromise the confidentiality, integrity, and availability of affected devices. Siemens has released new versions for several affected products and recommends to update to the latest versions.…</description>
-</item>
-<item>
-<title>[!] Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04</link>
-<guid isPermaLink="false">92f948e39216dc243d7fdfbf7fc51733e5fd3823</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unauthenticated remote code execution which could result in disruption of normal system operations and compromise of the affected systems. Schneider Electric has identified potentially affected products and is providing…</description>
-</item>
-<item>
-<title>[!] US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days</title>
-<link>https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/</link>
-<guid isPermaLink="false">45bd09442bc39667390aa5031fa90912c4e539c2</guid>
-<pubDate>Tue, 15 Dec 2026 11:37:57 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/">SecurityWeek</source>
-<description>[SecurityWeek] Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government. The post US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested</title>
-<link>https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/</link>
-<guid isPermaLink="false">ea1d88637000eee9fee82636eeda71e0182e36fe</guid>
-<pubDate>Tue, 15 Dec 2026 11:29:22 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/">SecurityWeek</source>
-<description>[SecurityWeek] Investigators arrested a suspect in Romania, seized or disrupted over 300 servers and domains, and seized over $3.2 million. The post Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Woolworths reports $180 million sales loss after cyberattacks</title>
-<link>https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/</link>
-<guid isPermaLink="false">c6540ec126c0392831de2909dfbb85127667710c</guid>
-<pubDate>Tue, 15 Dec 2026 11:14:19 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/">BleepingComputer</source>
-<description>[BleepingComputer] Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]</description>
-</item>
-<item>
-<title>Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands</title>
-<link>https://thehackernews.com/2026/12/citizen-developer-security-why-every.html</link>
-<guid isPermaLink="false">62a49de440a9f865e5123c37f39015442ed54889</guid>
-<pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/citizen-developer-security-why-every.html">The Hacker News</source>
-<description>[The Hacker News] TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers sit in finance and marketing: AI assistants let anyone build an app in minutes, and agents copy-paste keys into code, logs, and transcripts, far from</description>
-</item>
-<item>
-<title>Microsoft warns of freezes, performance issues on PCs without TPM</title>
-<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/</link>
-<guid isPermaLink="false">8a136bc71d88d9840ffa354ba012c4751aaa38c3</guid>
-<pubDate>Tue, 15 Dec 2026 09:54:27 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/">BleepingComputer</source>
-<description>[BleepingComputer] Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]</description>
-</item>
-<item>
-<title>[!] Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers</title>
-<link>https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html</link>
-<guid isPermaLink="false">97523fa24044ab8c981b2b961c046cbd88dbebf1</guid>
-<pubDate>Tue, 15 Dec 2026 09:27:30 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html">The Hacker News</source>
-<description>[The Hacker News] Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS, which allows unauthenticated remote code execution. "Named NemesIIS Autohunt by its authors, the worm is designed to discover,</description>
 </item>
 </channel>
 </rss>
