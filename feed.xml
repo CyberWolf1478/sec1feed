@@ -3,11 +3,371 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-17 19:59 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-18 16:47 UTC.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 19:59:41 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 16:47:28 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>British tax agency was hacked and never told 8.5 million people their data was stolen</title>
+<link>https://therecord.media/british-tax-agency-hacked-and-never-told-victims</link>
+<guid isPermaLink="false">92642746f4c04ccb6fe27ac1ad4ab34b9e4929e9</guid>
+<pubDate>Fri, 18 Dec 2026 15:22:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/british-tax-agency-hacked-and-never-told-victims">The Record</source>
+<description>[The Record] The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.</description>
+</item>
+<item>
+<title>[!] Polish energy giants report cyberattacks, warn of service disruptions, possible data theft</title>
+<link>https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions</link>
+<guid isPermaLink="false">cd999295a3b50938118aea0467d5e869f96529e3</guid>
+<pubDate>Fri, 18 Dec 2026 15:21:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions">The Record</source>
+<description>[The Record] Orlen, which runs thousands of gas stations across Europe, reported a widely disruptive cyberattack. Tauron, a major Polish energy supplier, said it was investigating a data breach.</description>
+</item>
+<item>
+<title>The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement</title>
+<link>https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/</link>
+<guid isPermaLink="false">e3280ebeab6dd0888112d98fd5f388375ecb3560</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:21 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/">Unit 42</source>
+<description>[Unit 42] Explore how Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion, and learn how defenders detect them. The post The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement appeared first on Unit 42 .</description>
+</item>
+<item>
+<title>Chatbots Are Your Frontline and Your Biggest Risk</title>
+<link>https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/</link>
+<guid isPermaLink="false">21ab7510fabbc415847e3930f6bfdb0cb7ba6b28</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:10 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/">BleepingComputer</source>
+<description>[BleepingComputer] AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot behavior. [...]</description>
+</item>
+<item>
+<title>Time to Ownership Is Your Largest Hidden Delay in Reducing Risk</title>
+<link>https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk</link>
+<guid isPermaLink="false">6538180a1b239eaba811cb09a1fb27eaa2d78164</guid>
+<pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk">Dark Reading</source>
+<description>[Dark Reading] If your team can't report time to ownership, you need to build that metric.</description>
+</item>
+<item>
+<title>In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft</title>
+<link>https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/</link>
+<guid isPermaLink="false">15ea7b571116cb261ac762300a35c919dab4a8cf</guid>
+<pubDate>Fri, 18 Dec 2026 14:36:17 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/">SecurityWeek</source>
+<description>[SecurityWeek] Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes &amp; Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>[!] Fake Job Interview Led to 1Password Data Breach</title>
+<link>https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/</link>
+<guid isPermaLink="false">5d9dc94d31ab1622100f64f130d0afae82254e7e</guid>
+<pubDate>Fri, 18 Dec 2026 14:31:09 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/">SecurityWeek</source>
+<description>[SecurityWeek] A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks</title>
+<link>https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front</link>
+<guid isPermaLink="false">f0c924e34cbdbc7f2545b5723eb9c47157443957</guid>
+<pubDate>Fri, 18 Dec 2026 14:20:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front">The Record</source>
+<description>[The Record] In an alert published on Thursday evening, the FBI said North Korean hacking group TraderTraitor has used CITA Lab to “lure targets into fraudulent employment interviews and ‘code review tests’ that surreptitiously installed malware on victims' computers” since July.</description>
+</item>
+<item>
+<title>Amid Increasing Attacks, Small Businesses Need More Government Support</title>
+<link>https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support</link>
+<guid isPermaLink="false">24098f0ad5561f3fea3ece10a88487acc81c3a85</guid>
+<pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support">Dark Reading</source>
+<description>[Dark Reading] The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.</description>
+</item>
+<item>
+<title>Rapid Response Rewind: 2026 Incident Recap | Huntress</title>
+<link>https://www.huntress.com/blog/2026-rapid-response-rewind</link>
+<guid isPermaLink="false">8ab43c7242ca7a03ce62aebb388759f19577202d</guid>
+<pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://www.huntress.com/blog/2026-rapid-response-rewind">Huntress Blog</source>
+<description>[Huntress Blog] Tradecraft Tuesday recap: how Huntress runs a cybersecurity Rapid Response, 2026's biggest incidents, lessons learned and predictions for 2027.</description>
+</item>
+<item>
+<title>Metasploit Wrapup: NemesIIS, PHP2Shell, and a plugin to use NVIDIA’s garak scanner straight from Metasploit</title>
+<link>https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin</link>
+<guid isPermaLink="false">e0f30b774624293096a32d152e992c07e9edfdf3</guid>
+<pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+<category>Red Team &amp; Offensive</category>
+<source url="https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin">Rapid7 Blog</source>
+<description>[Rapid7 Blog] </description>
+</item>
+<item>
+<title>Microsoft Security Scan Triggered Major Azure Outage</title>
+<link>https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/</link>
+<guid isPermaLink="false">3affda6a93bd819fa3a8c923e78651537ca521fa</guid>
+<pubDate>Fri, 18 Dec 2026 12:53:57 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/">SecurityWeek</source>
+<description>[SecurityWeek] An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks</title>
+<link>https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/</link>
+<guid isPermaLink="false">a2ed3a5261088dbd58f145f0a3c3e1afeb953590</guid>
+<pubDate>Fri, 18 Dec 2026 12:20:42 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/">SecurityWeek</source>
+<description>[SecurityWeek] Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</title>
+<link>https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html</link>
+<guid isPermaLink="false">3ae866dfddc080fb02529b96941378c2a7803b02</guid>
+<pubDate>Fri, 18 Dec 2026 12:02:23 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html">The Hacker News</source>
+<description>[The Hacker News] Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those</description>
+</item>
+<item>
+<title>AI Used to Recover Shredded Documents</title>
+<link>https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html</link>
+<guid isPermaLink="false">e0e495516719c21deab380e027fa89261258f376</guid>
+<pubDate>Fri, 18 Dec 2026 12:01:55 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html">Schneier on Security</source>
+<description>[Schneier on Security] This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many! The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of…</description>
+</item>
+<item>
+<title>Critical Ping Identity Vulnerability Exploited in Attacks</title>
+<link>https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/</link>
+<guid isPermaLink="false">95a661aeedf023c3db39cc2b1dc677352c420eda</guid>
+<pubDate>Fri, 18 Dec 2026 11:41:57 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/">SecurityWeek</source>
+<description>[SecurityWeek] An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors</title>
+<link>https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html</link>
+<guid isPermaLink="false">12db1dfe5357769ff5ff69dae21ad56afb041cc5</guid>
+<pubDate>Fri, 18 Dec 2026 11:37:38 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html">The Hacker News</source>
+<description>[The Hacker News] A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. "The July and December infrastructure point to the</description>
+</item>
+<item>
+<title>More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads</title>
+<link>https://therecord.media/british-brands-report-wave-of-christmas-breaches</link>
+<guid isPermaLink="false">da5dc26b98a40bdea7fc26a744015bb3b0617b99</guid>
+<pubDate>Fri, 18 Dec 2026 11:26:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/british-brands-report-wave-of-christmas-breaches">The Record</source>
+<description>[The Record] At least 22 brands operating in Britain have warned customers of cyber incidents in the past 10 days, with hackers potentially obtaining personal data from home addresses to medical prescriptions, often through breaches at shared technology suppliers.</description>
+</item>
+<item>
+<title>How to Prove Your AI Guardrails Stop Real Attacks</title>
+<link>https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html</link>
+<guid isPermaLink="false">8a086d7abc3495e411e0e051fdca0437213ca0c6</guid>
+<pubDate>Fri, 18 Dec 2026 11:25:19 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html">The Hacker News</source>
+<description>[The Hacker News] Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And</description>
+</item>
+<item>
+<title>[!] New Barracuda ESG vulnerability exploited in zero-day attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/</link>
+<guid isPermaLink="false">6536eaddc32dd109d4d2b6f53a968d5af4556550</guid>
+<pubDate>Fri, 18 Dec 2026 11:24:48 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/">BleepingComputer</source>
+<description>[BleepingComputer] Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]</description>
+</item>
+<item>
+<title>Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0</title>
+<link>https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html</link>
+<guid isPermaLink="false">e1dc9bae8138cb85e9ddf3b1b8ff20cb9ad81372</guid>
+<pubDate>Fri, 18 Dec 2026 11:13:35 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html">The Hacker News</source>
+<description>[The Hacker News] The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on</description>
+</item>
+<item>
+<title>Second Anthropic-Found Drupal Flaw Comes Under Attack</title>
+<link>https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/</link>
+<guid isPermaLink="false">7055c587f9df8c77930712cecd56a14cda37a96b</guid>
+<pubDate>Fri, 18 Dec 2026 11:04:15 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/">SecurityWeek</source>
+<description>[SecurityWeek] CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>[!] Deloitte data breach exposed info of nearly 390,000 employees</title>
+<link>https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/</link>
+<guid isPermaLink="false">f23de44869f1aedaec212f5a9dd0ec0770b459a3</guid>
+<pubDate>Fri, 18 Dec 2026 10:20:40 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/">BleepingComputer</source>
+<description>[BleepingComputer] Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]</description>
+</item>
+<item>
+<title>Crypto thefts top record $10 billion in 2026, with North Korea behind most losses</title>
+<link>https://therecord.media/crypto-thefts-hit-record-ten-billion</link>
+<guid isPermaLink="false">8f64ba1416ff1ce70b7afb0d188065c3d29e05df</guid>
+<pubDate>Fri, 18 Dec 2026 09:17:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/crypto-thefts-hit-record-ten-billion">The Record</source>
+<description>[The Record] Hackers stole more than $10 billion in cryptocurrency in 2026, setting a record, with North Korean groups responsible for most of the losses, according to new research from blockchain analysis firm Chainalysis.</description>
+</item>
+<item>
+<title>SonicWall warns of critical SMA1000 flaw targeted in attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/</link>
+<guid isPermaLink="false">3a41d3cb0e15f7b308d57774ded3423d4a84e29a</guid>
+<pubDate>Fri, 18 Dec 2026 09:16:32 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/">BleepingComputer</source>
+<description>[BleepingComputer] SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]</description>
+</item>
+<item>
+<title>Barracuda Warns of Third Exploited ESG Vulnerability Since November</title>
+<link>https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/</link>
+<guid isPermaLink="false">8c8ab960a1b2c7f065deaa2084341dfb2002a8a5</guid>
+<pubDate>Fri, 18 Dec 2026 09:12:30 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/">SecurityWeek</source>
+<description>[SecurityWeek] Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</title>
+<link>https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/</link>
+<guid isPermaLink="false">0c61bbc7879ed8de6f171f64b545dc1b2b006d45</guid>
+<pubDate>Fri, 18 Dec 2026 09:06:31 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/">SecurityWeek</source>
+<description>[SecurityWeek] An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>[!] CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal</title>
+<link>https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html</link>
+<guid isPermaLink="false">73d77e45cf9bd7fb14f080b5e149bb6aba97b627</guid>
+<pubDate>Fri, 18 Dec 2026 08:56:08 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html">The Hacker News</source>
+<description>[The Hacker News] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in</description>
+</item>
+<item>
+<title>1Password links November security breach to fake job interview</title>
+<link>https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/</link>
+<guid isPermaLink="false">d188e5713effe4b44cee108c0627d071bfeec69e</guid>
+<pubDate>Fri, 18 Dec 2026 08:13:51 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/">BleepingComputer</source>
+<description>[BleepingComputer] 1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]</description>
+</item>
+<item>
+<title>A new Rekoobe variant seen in the wild</title>
+<link>https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/</link>
+<guid isPermaLink="false">281027af67228f92287269e2c3408794d7578870</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:20 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/">Securelist (Kaspersky)</source>
+<description>[Securelist (Kaspersky)] Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.</description>
+</item>
+<item>
+<title>1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</title>
+<link>https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</link>
+<guid isPermaLink="false">1cd8a463c6b19422f2f542f4370dfcf193f19d7e</guid>
+<pubDate>Fri, 18 Dec 2026 06:04:58 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html">The Hacker News</source>
+<description>[The Hacker News] An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on</description>
+</item>
+<item>
+<title>Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html</link>
+<guid isPermaLink="false">2621a255233d0a9a834720edae2609933d45959e</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:54 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html">The Hacker News</source>
+<description>[The Hacker News] Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is</description>
+</item>
+<item>
+<title>Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</title>
+<link>https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html</link>
+<guid isPermaLink="false">e20f692d93d667d9d57333727668f5048a9aad9f</guid>
+<pubDate>Fri, 18 Dec 2026 05:21:43 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html">The Hacker News</source>
+<description>[The Hacker News] ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. "</description>
+</item>
+<item>
+<title>ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)</title>
+<link>https://isc.sans.edu/diary/rss/33640</link>
+<guid isPermaLink="false">acf205766f61cb3fac5297e405059ed2de35abd4</guid>
+<pubDate>Fri, 18 Dec 2026 03:05:10 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://isc.sans.edu/diary/rss/33640">SANS Internet Storm Center</source>
+<description>[SANS Internet Storm Center] </description>
+</item>
+<item>
+<title>Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)</title>
+<link>https://isc.sans.edu/diary/rss/33636</link>
+<guid isPermaLink="false">231abe09ebeb70a08c4aadd285509ccdb8a1acfc</guid>
+<pubDate>Fri, 18 Dec 2026 01:04:20 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://isc.sans.edu/diary/rss/33636">SANS Internet Storm Center</source>
+<description>[SANS Internet Storm Center] If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&amp;#;x26;#;39;s) are flooded with variations of the same message from senior leadership: "Saw this in the news: are we vulnerable? What are we doing about it?"</description>
+</item>
+<item>
+<title>LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다</title>
+<link>https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean</link>
+<guid isPermaLink="false">85e5cc2b88fd826fe33009ecfb477dd1533a58fd</guid>
+<pubDate>Thu, 17 Dec 2026 22:55:02 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean">Dark Reading</source>
+<description>[Dark Reading] 한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.</description>
+</item>
+<item>
+<title>[!] Abbott Suffers 14M+ Data Breach &amp;amp; Class 1 Device Recall</title>
+<link>https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall</link>
+<guid isPermaLink="false">45b9ec9960f02c633b589eb7a4017ab5ebb50d44</guid>
+<pubDate>Thu, 17 Dec 2026 22:35:32 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall">Dark Reading</source>
+<description>[Dark Reading] The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.</description>
+</item>
+<item>
+<title>What We Missed: Chinese Code Found in Air Force's Platform One</title>
+<link>https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</link>
+<guid isPermaLink="false">166f2de1005adfa4930321d32517ea09441334d5</guid>
+<pubDate>Thu, 17 Dec 2026 21:30:07 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one">Dark Reading</source>
+<description>[Dark Reading] In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.</description>
+</item>
+<item>
+<title>How Project Hyenas found a missing reference in ksmbd</title>
+<link>https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/</link>
+<guid isPermaLink="false">9445465d05ba155afda37ad73e51f342cf4548e2</guid>
+<pubDate>Thu, 17 Dec 2026 21:07:16 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/">Microsoft Security Blog</source>
+<description>[Microsoft Security Blog] Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .</description>
+</item>
+<item>
+<title>[!] Booking.com warns of third-party breach exposing ID verification data</title>
+<link>https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</link>
+<guid isPermaLink="false">03ae1b5cd9473d939bfcba065cac8595b3eef462</guid>
+<pubDate>Thu, 17 Dec 2026 20:19:23 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/">BleepingComputer</source>
+<description>[BleepingComputer] Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]</description>
+</item>
 <item>
 <title>Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say</title>
 <link>https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat</link>
@@ -108,6 +468,15 @@
 <description>[BleepingComputer] NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]</description>
 </item>
 <item>
+<title>Everyday Pests in the Huntress Tragic Quadrant | Huntress</title>
+<link>https://www.huntress.com/blog/tragic-quadrant-everyday-pests</link>
+<guid isPermaLink="false">c50bf02f0a5f14fa0e164cd07e71e767ef322651</guid>
+<pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://www.huntress.com/blog/tragic-quadrant-everyday-pests">Huntress Blog</source>
+<description>[Huntress Blog] Exposed edge devices, ClickFix, and malicious attachments sit in the Tragic Quadrant's Everyday Pests corner. See the data and how to squash them early.</description>
+</item>
+<item>
 <title>House votes to extend powerful surveillance law, but faces obstacles in Senate</title>
 <link>https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate</link>
 <guid isPermaLink="false">eb8595599a0a33414a826ec764af5e0cc625c0ce</guid>
@@ -205,6 +574,15 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://therecord.media/italy-fashion-ransomware-cyberattacks">The Record</source>
 <description>[The Record] Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55 million ransom.</description>
+</item>
+<item>
+<title>macOS 27.3 Adds Granular Privacy Controls | Huntress</title>
+<link>https://www.huntress.com/blog/macos-tcc-privacy-controls</link>
+<guid isPermaLink="false">50bb3b91af51cc8fe57339c4ee18f08a254011a5</guid>
+<pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://www.huntress.com/blog/macos-tcc-privacy-controls">Huntress Blog</source>
+<description>[Huntress Blog] macOS 27.3 adds granular Full Disk Access and app-control permissions. Learn what changes for users and developers, and how to prepare.</description>
 </item>
 <item>
 <title>What damage can you do with response header injection?</title>
@@ -369,6 +747,15 @@
 <description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) &gt;=All versions|&lt;3.2.0 () CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication…</description>
 </item>
 <item>
+<title>[!] CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">3758ec7d77f1da1dc020488a328f5870414cd21a</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA Advisories</source>
+<description>[CISA Advisories] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the…</description>
+</item>
+<item>
 <title>Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability</title>
 <link>https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/</link>
 <guid isPermaLink="false">ca64755750ba0ca87040166dc68ff63aa5405c17</guid>
@@ -520,6 +907,78 @@
 <category>Vulnerabilities &amp; Advisories</category>
 <source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1270/">Zero Day Initiative</source>
 <description>[Zero Day Initiative] This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.7.</description>
+</item>
+<item>
+<title>ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1284/</link>
+<guid isPermaLink="false">ee0d91cd90738fb99f1c388d37230cdf3b93d043</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1284/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149561.</description>
+</item>
+<item>
+<title>ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1283/</link>
+<guid isPermaLink="false">3708464298204f65175b56d36dfd5131ab1cde27</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1283/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation Pro. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149560.</description>
+</item>
+<item>
+<title>ZDI-26-1282: VMware Workstation HGFS Link Following Local Privilege Escalation Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1282/</link>
+<guid isPermaLink="false">4ec5d10d1cf9950dbff405e1ccd945f848332eec</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1282/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149559.</description>
+</item>
+<item>
+<title>ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1281/</link>
+<guid isPermaLink="false">db05e7ac02f1b8ec32b1a2505507413f7be4f39c</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1281/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-121878.</description>
+</item>
+<item>
+<title>[!] ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1280/</link>
+<guid isPermaLink="false">81a71dfe38d968379994af0836d184bc76226643</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1280/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132553.</description>
+</item>
+<item>
+<title>[!] ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1279/</link>
+<guid isPermaLink="false">952ceed9bef1e0e81e0305d9d6d83d15c67eb230</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1279/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132552.</description>
+</item>
+<item>
+<title>[!] ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1278/</link>
+<guid isPermaLink="false">8ece0792b386a4193338ca9410e99b467f28b394</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1278/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-132551.</description>
+</item>
+<item>
+<title>[!] ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1277/</link>
+<guid isPermaLink="false">f23fe76b53999c63aab9b2f090bbed9ec7323187</guid>
+<pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1277/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-76430.</description>
 </item>
 <item>
 <title>Irregular Bags $200 Million at $1.5 Billion Valuation</title>
@@ -898,465 +1357,6 @@
 <category>Vulnerabilities &amp; Advisories</category>
 <source url="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog">CISA Advisories</source>
 <description>[CISA Advisories] CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability…</description>
-</item>
-<item>
-<title>Rebuild the planet</title>
-<link>https://thehackernews.com/2026/12/rebuild-planet.html</link>
-<guid isPermaLink="false">0c4016648d8053a947246f5b624a7be1cb6de5aa</guid>
-<pubDate>Wed, 16 Dec 2026 11:46:04 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/rebuild-planet.html">The Hacker News</source>
-<description>[The Hacker News] For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in</description>
-</item>
-<item>
-<title>Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents</title>
-<link>https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/</link>
-<guid isPermaLink="false">629b9129c7451619fe8a4ea73ee625c2c4a8e358</guid>
-<pubDate>Wed, 16 Dec 2026 11:31:30 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/">SecurityWeek</source>
-<description>[SecurityWeek] Three major US insurers revealed intrusions this week, with MetLife and Athene reporting data exposure and Allstate blaming AI. The post Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>[!] GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images</title>
-<link>https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html</link>
-<guid isPermaLink="false">bcce8936e7bfc936a7a2ef4000600f92477a55f9</guid>
-<pubDate>Wed, 16 Dec 2026 11:24:34 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html">The Hacker News</source>
-<description>[The Hacker News] GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. "This release addresses the security issue CVE-2026-151084, a vulnerability</description>
-</item>
-<item>
-<title>Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks</title>
-<link>https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/</link>
-<guid isPermaLink="false">c23b4e0e670cf157beef687d2e3a3b88a4de5016</guid>
-<pubDate>Wed, 16 Dec 2026 11:18:31 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/">SecurityWeek</source>
-<description>[SecurityWeek] CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems</title>
-<link>https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/</link>
-<guid isPermaLink="false">5eed34807d8ed2648e8679521940db9fb49a46ab</guid>
-<pubDate>Wed, 16 Dec 2026 11:08:31 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/">SecurityWeek</source>
-<description>[SecurityWeek] The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Microsoft confirms self-spreading worm is exploiting NemesIIS flaw</title>
-<link>https://therecord.media/nemesiis-autohunt</link>
-<guid isPermaLink="false">f52831b73035f5d53a06a22f46514c3f8d73e97a</guid>
-<pubDate>Wed, 16 Dec 2026 11:02:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/nemesiis-autohunt">The Record</source>
-<description>[The Record] Unidentified hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers, Microsoft said Tuesday.</description>
-</item>
-<item>
-<title>Bridging PR and cyber research with Blake Thompson Heuer</title>
-<link>https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/</link>
-<guid isPermaLink="false">d0970fce60ab4850d76afad29ab6607b7c0342e7</guid>
-<pubDate>Wed, 16 Dec 2026 11:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/">Cisco Talos</source>
-<description>[Cisco Talos] PR Manager Blake Thompson Heuer explores the essential partnership between cybersecurity researchers and PR professionals, with the shared goal of bringing complex discoveries to a wider audience.</description>
-</item>
-<item>
-<title>Microsoft fixes Windows Hello issues caused by December updates</title>
-<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/</link>
-<guid isPermaLink="false">caa85775738d75e639d731e8b8484f135bba31d6</guid>
-<pubDate>Wed, 16 Dec 2026 10:54:04 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/">BleepingComputer</source>
-<description>[BleepingComputer] Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]</description>
-</item>
-<item>
-<title>Allstate blames service disruptions on AI-driven cyberattacks</title>
-<link>https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/</link>
-<guid isPermaLink="false">a8fd15d0d40951bcd5073d4a7d7bb310ba25a89a</guid>
-<pubDate>Wed, 16 Dec 2026 09:34:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/">BleepingComputer</source>
-<description>[BleepingComputer] Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on "artificial intelligence-driven cyberattacks." [...]</description>
-</item>
-<item>
-<title>[!] CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day</title>
-<link>https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/</link>
-<guid isPermaLink="false">0a06dd7f34902cf28da9bbf78a8745217a9e789d</guid>
-<pubDate>Wed, 16 Dec 2026 09:30:43 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/">SecurityWeek</source>
-<description>[SecurityWeek] The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution</title>
-<link>https://securelist.com/python-pickle-exploitation/122317/</link>
-<guid isPermaLink="false">dbe1f33388a4a883983284652b0790b7d0dbe743</guid>
-<pubDate>Wed, 16 Dec 2026 08:00:30 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://securelist.com/python-pickle-exploitation/122317/">Securelist (Kaspersky)</source>
-<description>[Securelist (Kaspersky)] How attackers exploit Python's pickle format. We break down infected models on Hugging Face, hidden threats in PyInstaller files, and ways to protect yourself.</description>
-</item>
-<item>
-<title>Insurance giant MetLife discloses breach of groups benefits portals</title>
-<link>https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/</link>
-<guid isPermaLink="false">1a7483ef2441f01814e13e8a7d2c0553ff8256eb</guid>
-<pubDate>Wed, 16 Dec 2026 07:19:18 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/">BleepingComputer</source>
-<description>[BleepingComputer] MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]</description>
-</item>
-<item>
-<title>24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login</title>
-<link>https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html</link>
-<guid isPermaLink="false">14465fb702c69ef85287a0ac00c63cdcb6b57f8d</guid>
-<pubDate>Wed, 16 Dec 2026 06:26:32 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html">The Hacker News</source>
-<description>[The Hacker News] A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its monthly security update, and Xint, the security firm that discovered it, calls it "Oracle24Shell". It lives in XML DB, a built-in part of the database that handles web requests and</description>
-</item>
-<item>
-<title>[!] CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks</title>
-<link>https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html</link>
-<guid isPermaLink="false">7241a00f6fb491b0be2c3ec670c1aaa58924ade5</guid>
-<pubDate>Wed, 16 Dec 2026 05:46:48 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html">The Hacker News</source>
-<description>[The Hacker News] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentication vulnerability in vCenter Server's</description>
-</item>
-<item>
-<title>ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)</title>
-<link>https://isc.sans.edu/diary/rss/33630</link>
-<guid isPermaLink="false">69e90b72d2395b695b6889302133f4252ee91374</guid>
-<pubDate>Wed, 16 Dec 2026 04:25:11 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://isc.sans.edu/diary/rss/33630">SANS Internet Storm Center</source>
-<description>[SANS Internet Storm Center] </description>
-</item>
-<item>
-<title>[!] AI Attack Tools are Making Margin Calls on Tech Debt</title>
-<link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
-<guid isPermaLink="false">418a75dd8232eeadd84239f146d66fb7e460bd01</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:29 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/">Krebs on Security</source>
-<description>[Krebs on Security] The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel "zero-day" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.</description>
-</item>
-<item>
-<title>Who Can Pull the Plug on December 24&amp;#x3f;, (Wed, Dec 16th)</title>
-<link>https://isc.sans.edu/diary/rss/33628</link>
-<guid isPermaLink="false">0a626900c90abb503344feba981908db70d78a01</guid>
-<pubDate>Wed, 16 Dec 2026 00:11:40 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://isc.sans.edu/diary/rss/33628">SANS Internet Storm Center</source>
-<description>[SANS Internet Storm Center] It is December 16 (UTC). In eight days, many of the people who normally make the hard calls will be somewhere else. Family dinners. Airports. Phones on silent in a coat pocket.</description>
-</item>
-<item>
-<title>[!] CISA KEV adds CVE-2022-32793: Apple Multiple Products</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2022-32793</link>
-<guid isPermaLink="false">7da45da9ebb2e0b4ef6096a1d5a4ab800cd80046</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://nvd.nist.gov/vuln/detail/CVE-2022-32793">CISA Known Exploited Vulnerabilities</source>
-<description>[CISA Known Exploited Vulnerabilities] Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability. Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the…</description>
-</item>
-<item>
-<title>[!] CISA KEV adds CVE-2022-26771: Apple Multiple Products</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2022-26771</link>
-<guid isPermaLink="false">98dd8161bc54877cb58e66f5e6e0730d63d803bd</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://nvd.nist.gov/vuln/detail/CVE-2022-26771">CISA Known Exploited Vulnerabilities</source>
-<description>[CISA Known Exploited Vulnerabilities] Apple Multiple Products: Apple Multiple Products Out-of-Bounds Write Vulnerability. Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04…</description>
-</item>
-<item>
-<title>[!] CISA KEV adds CVE-2024-3157: Google Chromium</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2024-3157</link>
-<guid isPermaLink="false">a970474e401a617960b1650c43d55668b55b3cf3</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://nvd.nist.gov/vuln/detail/CVE-2024-3157">CISA Known Exploited Vulnerabilities</source>
-<description>[CISA Known Exploited Vulnerabilities] Google Chromium: Google Chromium Out-of-Bounds Write Vulnerability. Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based…</description>
-</item>
-<item>
-<title>[!] CISA KEV adds CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-120017</link>
-<guid isPermaLink="false">84b115cca81f6b12b5bd85912425f9c46b157fb3</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-120017">CISA Known Exploited Vulnerabilities</source>
-<description>[CISA Known Exploited Vulnerabilities] SAP NetWeaver AS ABAP and ABAP Platform: SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability. SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems. Required action: Apply mitigations in accordance with vendor instructions,…</description>
-</item>
-<item>
-<title>[!] CISA KEV adds CVE-2025-29927: Vercel Next.js</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2025-29927</link>
-<guid isPermaLink="false">1088802a0e8f70841c855ee9f76fa0261c979d52</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://nvd.nist.gov/vuln/detail/CVE-2025-29927">CISA Known Exploited Vulnerabilities</source>
-<description>[CISA Known Exploited Vulnerabilities] Vercel Next.js: Vercel Next.js Improper Authorization Vulnerability. "Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Required action: Apply mitigations per vendor instructions, follow applicable BOD 22-01 guidance for cloud services, or discontinue use of the product if mitigations are unavailable. Federal due date: 2026-12-19.</description>
-</item>
-<item>
-<title>[!] CISA KEV adds CVE-2026-86934: Claris FileMaker Server</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-86934</link>
-<guid isPermaLink="false">24520b45e720cb3963dbc9a9da76203f668cc613</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-86934">CISA Known Exploited Vulnerabilities</source>
-<description>[CISA Known Exploited Vulnerabilities] Claris FileMaker Server: Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability. Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL…</description>
-</item>
-<item>
-<title>[!] CISA KEV adds CVE-2026-58072: Veeam Service Provider Console</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-58072</link>
-<guid isPermaLink="false">87857e9a412dab52a4c2a1496145a924404c617c</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-58072">CISA Known Exploited Vulnerabilities</source>
-<description>[CISA Known Exploited Vulnerabilities] Veeam Service Provider Console: Veeam Service Provider Console Path Traversal Vulnerability. Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud…</description>
-</item>
-<item>
-<title>[!] CISA KEV adds CVE-2026-58073: Veeam Service Provider Console</title>
-<link>https://nvd.nist.gov/vuln/detail/CVE-2026-58073</link>
-<guid isPermaLink="false">e58883114391855fc2f3effe8b5de762a0331d21</guid>
-<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-58073">CISA Known Exploited Vulnerabilities</source>
-<description>[CISA Known Exploited Vulnerabilities] Veeam Service Provider Console: Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability. Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…</description>
-</item>
-<item>
-<title>[!] Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem</title>
-<link>https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem</link>
-<guid isPermaLink="false">8909b3729689f07f34ccaa969f65bfaf4661ce39</guid>
-<pubDate>Tue, 15 Dec 2026 22:27:20 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem">Dark Reading</source>
-<description>[Dark Reading] The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.</description>
-</item>
-<item>
-<title>IBM Resets PQC Timeline, Moves Trust Roots Up</title>
-<link>https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots</link>
-<guid isPermaLink="false">fd16184607fc9ab29cee7a8632490f85fc412692</guid>
-<pubDate>Tue, 15 Dec 2026 22:23:42 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots">Dark Reading</source>
-<description>[Dark Reading] Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.</description>
-</item>
-<item>
-<title>[!] Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain</title>
-<link>https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain</link>
-<guid isPermaLink="false">0197306210e4a9fcba5dab3c810860c73380eaa5</guid>
-<pubDate>Tue, 15 Dec 2026 22:06:45 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain">Dark Reading</source>
-<description>[Dark Reading] Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.</description>
-</item>
-<item>
-<title>'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365</title>
-<link>https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365</link>
-<guid isPermaLink="false">3f511570b6721948c609b650ec7614f60d2aec73</guid>
-<pubDate>Tue, 15 Dec 2026 21:06:58 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365">Dark Reading</source>
-<description>[Dark Reading] Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.</description>
-</item>
-<item>
-<title>Hackers breach Redsys payment gateway, 500,000 credit cards exposed</title>
-<link>https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/</link>
-<guid isPermaLink="false">6ffc6b38cf172c4b089e15a4c8176cab9aa86a3c</guid>
-<pubDate>Tue, 15 Dec 2026 20:53:52 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/">BleepingComputer</source>
-<description>[BleepingComputer] Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]</description>
-</item>
-<item>
-<title>[!] AI-powered attack hijacked DEUTZ SerDia updates to push infostealer</title>
-<link>https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/</link>
-<guid isPermaLink="false">44d51d4265d82579be1ee690315a98770af7948a</guid>
-<pubDate>Tue, 15 Dec 2026 20:00:03 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/">BleepingComputer</source>
-<description>[BleepingComputer] Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]</description>
-</item>
-<item>
-<title>Chinese national charged for providing internet services to Myanmar scam compounds</title>
-<link>https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services</link>
-<guid isPermaLink="false">3c273fc18a9a8126b7584b3c814138b0160ab105</guid>
-<pubDate>Tue, 15 Dec 2026 19:31:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services">The Record</source>
-<description>[The Record] U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.</description>
-</item>
-<item>
-<title>Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026</title>
-<link>https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/</link>
-<guid isPermaLink="false">0653de52f6e26a8442701df2732ad864b283666c</guid>
-<pubDate>Tue, 15 Dec 2026 19:15:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/">Microsoft Security Blog</source>
-<description>[Microsoft Security Blog] Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .</description>
-</item>
-<item>
-<title>MetLife confirms cyberattack that exposed data on employee benefits portals</title>
-<link>https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals</link>
-<guid isPermaLink="false">5707298eb35a862efb01f4eb274ed5c9081e6dbd</guid>
-<pubDate>Tue, 15 Dec 2026 18:26:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals">The Record</source>
-<description>[The Record] The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now “operational and stable.”</description>
-</item>
-<item>
-<title>Self-Spreading NemesIIS Worm Targeting Vulnerable Servers</title>
-<link>https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers</link>
-<guid isPermaLink="false">49454a89d2f7939fda4b4f26379b59f17e4b1cd7</guid>
-<pubDate>Tue, 15 Dec 2026 17:46:26 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers">Dark Reading</source>
-<description>[Dark Reading] AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.</description>
-</item>
-<item>
-<title>Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round</title>
-<link>https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/</link>
-<guid isPermaLink="false">ca8514ea57e4d5b010405557b954cb32f6c9ae86</guid>
-<pubDate>Tue, 15 Dec 2026 17:26:33 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/">SecurityWeek</source>
-<description>[SecurityWeek] Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Aurascape Raises $55 Million in Series B Funding</title>
-<link>https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/</link>
-<guid isPermaLink="false">ce27c93585e5afc97e08170fcbc690f3e70a1b80</guid>
-<pubDate>Tue, 15 Dec 2026 16:32:56 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/">SecurityWeek</source>
-<description>[SecurityWeek] The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>[!] Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs</title>
-<link>https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html</link>
-<guid isPermaLink="false">9381a719dcc652281e9962c223a5765496e6f56c</guid>
-<pubDate>Tue, 15 Dec 2026 16:22:43 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html">The Hacker News</source>
-<description>[The Hacker News] Cybersecurity researchers have identified a software supply chain attack targeting the "bex-co/bex" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository "plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the stolen data through — converting its public GitHub</description>
-</item>
-<item>
-<title>Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/</link>
-<guid isPermaLink="false">5ba57fb4012e04d1369e9df7d81b2f9aa170ff25</guid>
-<pubDate>Tue, 15 Dec 2026 16:18:25 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/">BleepingComputer</source>
-<description>[BleepingComputer] A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]</description>
-</item>
-<item>
-<title>Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/</link>
-<guid isPermaLink="false">1e485053084d87483b96948515e964afdbd45345</guid>
-<pubDate>Tue, 15 Dec 2026 16:18:25 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/">BleepingComputer</source>
-<description>[BleepingComputer] A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]</description>
-</item>
-<item>
-<title>Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions</title>
-<link>https://therecord.media/radnet-radiology-company-reports-cyberattacks</link>
-<guid isPermaLink="false">16dcfae38f7ede326ddbaf4d0228107c7964f009</guid>
-<pubDate>Tue, 15 Dec 2026 16:11:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/radnet-radiology-company-reports-cyberattacks">The Record</source>
-<description>[The Record] A report to the SEC by RadNet lists three incidents in October, November and December — each of which likely exposed patient data.</description>
-</item>
-<item>
-<title>Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC</title>
-<link>https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html</link>
-<guid isPermaLink="false">5276f906dc4f2ceddfc7ab7b02343f2fe38556cc</guid>
-<pubDate>Tue, 15 Dec 2026 16:10:25 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html">The Hacker News</source>
-<description>[The Hacker News] Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move any Bitcoin it holds. The researchers never used the keys, and they are not publishing them or the addresses they</description>
-</item>
-<item>
-<title>[!] Trend Micro discloses data breach after NemesIIS attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/</link>
-<guid isPermaLink="false">af19ba0e8c96608c6e9b457a05342909df0f161c</guid>
-<pubDate>Tue, 15 Dec 2026 16:00:30 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/">BleepingComputer</source>
-<description>[BleepingComputer] Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]</description>
-</item>
-<item>
-<title>Cloud security: Credentials can be rotated, but trust can't</title>
-<link>https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/</link>
-<guid isPermaLink="false">b5ee0d0d921da30f0ab72976d4db9a37baebe338</guid>
-<pubDate>Tue, 15 Dec 2026 15:01:11 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/">BleepingComputer</source>
-<description>[BleepingComputer] The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]</description>
-</item>
-<item>
-<title>Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2</title>
-<link>https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/</link>
-<guid isPermaLink="false">9deb5ca5319efd5b3dd5797fa9757dfefaf339b6</guid>
-<pubDate>Tue, 15 Dec 2026 15:00:08 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/">Unit 42</source>
-<description>[Unit 42] Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory. The post Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2 appeared first on Unit 42 .</description>
-</item>
-<item>
-<title>Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses</title>
-<link>https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html</link>
-<guid isPermaLink="false">16cdedc1bf5df620664bcdad95598e9144140932</guid>
-<pubDate>Tue, 15 Dec 2026 14:27:17 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html">The Hacker News</source>
-<description>[The Hacker News] Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptive Dark Mode and a new Global Privacy Control option that allows the browser to ask websites users visit not to sell or</description>
-</item>
-<item>
-<title>Ukraine busts call center networks that used deepfakes, dating scams to steal money</title>
-<link>https://therecord.media/ukraine-sbu-operation-against-scam-centers</link>
-<guid isPermaLink="false">170308b97a45ad56d7959fdc41e41af6871e4f1a</guid>
-<pubDate>Tue, 15 Dec 2026 14:05:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/ukraine-sbu-operation-against-scam-centers">The Record</source>
-<description>[The Record] Dozens of people were detained in Ukraine in an operation against two networks of fraudulent scam centers, as part of a wider effort that also includes accusations of corruption against public officials.</description>
-</item>
-<item>
-<title>A TerminalFix Lure to Hands-on-Keyboard Intrusion</title>
-<link>https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion</link>
-<guid isPermaLink="false">963a62482380eb231b300160284e940fe6e9526c</guid>
-<pubDate>Tue, 15 Dec 2026 14:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://www.huntress.com/blog/terminalfix-lure-hands-on-keyboard-intrusion">Huntress Blog</source>
-<description>[Huntress Blog] A fake Cloudflare check led to a signed-binary sideload, SYSTEM in under two hours, and stolen registry hives. Here is how the Huntress SOC contained it.</description>
-</item>
-<item>
-<title>Apple Patches December 2026, (Tue, Dec 15th)</title>
-<link>https://isc.sans.edu/diary/rss/33626</link>
-<guid isPermaLink="false">690619d9124cdb40163f1d99ec5ca13e81bd8236</guid>
-<pubDate>Tue, 15 Dec 2026 13:33:19 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://isc.sans.edu/diary/rss/33626">SANS Internet Storm Center</source>
-<description>[SANS Internet Storm Center] Apple today released another update across its entire OS ecosystem. This update fixes 331 different vulnerabilities. None of the vulnerabilities are labeled as already exploited.</description>
-</item>
-<item>
-<title>Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores</title>
-<link>https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/</link>
-<guid isPermaLink="false">87ee8a57550fd30d7aec6e51134e269a978d09bf</guid>
-<pubDate>Tue, 15 Dec 2026 13:24:51 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/">SecurityWeek</source>
-<description>[SecurityWeek] The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks</title>
-<link>https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/</link>
-<guid isPermaLink="false">d58de137ec12155b54b2c30d38c20ce71adf764c</guid>
-<pubDate>Tue, 15 Dec 2026 13:19:29 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/">SecurityWeek</source>
-<description>[SecurityWeek] The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .</description>
 </item>
 </channel>
 </rss>
