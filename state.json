@@ -8,66 +8,12 @@
   "source": "Microsoft Security Blog",
   "category": "Vulnerabilities & Advisories"
  },
- "ecb5d6b9d6c39330142187e96e9d75c6e4d9bf1d": {
-  "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal",
-  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-  "guid": "https://www.microsoft.com/en-us/security/blog/?p=151319",
-  "date": "2026-12-11T17:00:00+00:00",
-  "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection. The post ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard\u2019s .NET arsenal appeared first on Microsoft Security\u2026",
-  "source": "Microsoft Security Blog",
-  "category": "Vulnerabilities & Advisories"
- },
  "4de1312a6e4ea17490c2b0ccf161c469996e1820": {
   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
   "guid": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
   "date": "2026-12-11T20:16:48+00:00",
   "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "30ed5b6cb3a677d41c257a3d01024f625553ccf0": {
-  "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-  "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-  "guid": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-  "date": "2026-12-11T19:28:28+00:00",
-  "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "3e6a960f865fa76a00a3d227ab4df3734a4d1594": {
-  "title": "Czech government shuts down IT systems to contain cyberattack",
-  "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-  "guid": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-  "date": "2026-12-11T18:20:25+00:00",
-  "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "77674185e21a0d08dd986678c6f2d15bdf125022": {
-  "title": "Unpatched critical orjson Python library flaws allow code execution",
-  "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-  "guid": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-  "date": "2026-12-11T17:48:35+00:00",
-  "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "8102d41cb9dfc3df4b93250458ab3606ab1e5f3c": {
-  "title": "FL Studio tells users 'please update' to fix code execution flaw",
-  "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-  "guid": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-  "date": "2026-12-11T17:30:58+00:00",
-  "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "3dc86ab79ec490e72e320eb36448baae95d6a5d2": {
-  "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-  "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-  "guid": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-  "date": "2026-12-11T17:09:20+00:00",
-  "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
   "source": "BleepingComputer",
   "category": "Breaking News & Breaches"
  },
@@ -89,48 +35,12 @@
   "source": "The Record",
   "category": "Breaking News & Breaches"
  },
- "9def35a31bcaf6d127e95ecccb8ae8e449a7aefa": {
-  "title": "Think tank rejects idea of Cyber Force, saying it would \u2018create new seams\u2019",
-  "link": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
-  "guid": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
-  "date": "2026-12-11T19:44:00+00:00",
-  "summary": "The National Academies of Sciences, Engineering, and Medicine (NASEM) said it \"recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service.\"",
-  "source": "The Record",
-  "category": "Breaking News & Breaches"
- },
- "2c53f46bb35d5397a0a4d2ee0195522fa4e08bd7": {
-  "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
-  "link": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-  "guid": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
-  "date": "2026-12-11T18:55:00+00:00",
-  "summary": "The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.",
-  "source": "The Record",
-  "category": "Breaking News & Breaches"
- },
  "7576f24162a6100344d4a04d06a7f10121e34b53": {
   "title": "International Police Take Down Chaos Ransomware, Arrest 4",
   "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
   "guid": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
   "date": "2026-12-11T21:13:30+00:00",
   "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
-  "source": "Dark Reading",
-  "category": "Breaking News & Breaches"
- },
- "cd1b6540d11ada6296da03b7c62829cd9be67ba9": {
-  "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-  "link": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-  "guid": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-  "date": "2026-12-11T18:26:41+00:00",
-  "summary": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
-  "source": "Dark Reading",
-  "category": "Breaking News & Breaches"
- },
- "9a083be75ede1562e93b73ca686eb72b9f26a093": {
-  "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-  "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-  "guid": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-  "date": "2026-12-11T18:24:17+00:00",
-  "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
   "source": "Dark Reading",
   "category": "Breaking News & Breaches"
  },
@@ -142,15 +52,6 @@
   "summary": "Nice photo . As usual, you can also use this squid post to talk about the security stories in the news that I haven\u2019t covered. Blog moderation policy.",
   "source": "Schneier on Security",
   "category": "Breaking News & Breaches"
- },
- "b639bf07d0081fe058e9ccd43474d80bccaed202": {
-  "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-  "link": "https://isc.sans.edu/diary/rss/33616",
-  "guid": "https://isc.sans.edu/diary/rss/33616",
-  "date": "2026-12-11T18:57:58+00:00",
-  "summary": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.",
-  "source": "SANS Internet Storm Center",
-  "category": "Threat Intel & Research"
  },
  "06c4975927d2b203a06e2802b9f3b31e7688886f": {
   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
@@ -2746,5 +2647,86 @@
   "summary": "",
   "source": "Rapid7 Blog",
   "category": "Red Team & Offensive"
+ },
+ "64a625b1526b2bd4c6fe2bad6e935a8fec230611": {
+  "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+  "link": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
+  "guid": "https://projectzero.google/2026/12/linux-ip-concurrency",
+  "date": "2026-12-18T08:00:00+00:00",
+  "summary": "The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that\u2026",
+  "source": "Google Project Zero",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "a13e807d1ed83f6b8f5562d815e0129a29839f8c": {
+  "title": "Accelerating the transition to stronger cryptography",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+  "guid": "https://www.microsoft.com/en-us/security/blog/?p=151497",
+  "date": "2026-12-18T17:00:00+00:00",
+  "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .",
+  "source": "Microsoft Security Blog",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "8f40ba99844ebb4bbc49649ec81033ff23d65d42": {
+  "title": "MDASH helps teams strengthen cryptography in source code",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+  "guid": "https://www.microsoft.com/en-us/security/blog/?p=151480",
+  "date": "2026-12-18T17:00:00+00:00",
+  "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .",
+  "source": "Microsoft Security Blog",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "80944e86e4239b54062761152571d942086e1d1a": {
+  "title": "Side-channel attack could leak 1Password vault data to any site",
+  "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+  "guid": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+  "date": "2026-12-18T19:54:51+00:00",
+  "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "3f7cfb7c7d371236277dbea9f91624c176076197": {
+  "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+  "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "guid": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "date": "2026-12-18T17:45:31+00:00",
+  "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
+ },
+ "76687b0fff96a88735dbd1cea15cc4648d1c0e20": {
+  "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+  "guid": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+  "date": "2026-12-18T17:44:35+00:00",
+  "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
+ },
+ "842f889b3c367a9fdb0a67306465c9b92317b73c": {
+  "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
+  "link": "https://therecord.media/italy-social-media-ban-children",
+  "guid": "https://therecord.media/italy-social-media-ban-children",
+  "date": "2026-12-18T18:32:00+00:00",
+  "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
+  "source": "The Record",
+  "category": "Breaking News & Breaches"
+ },
+ "60eaf6ccf8c83ea71d00ee02db1108901f794776": {
+  "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+  "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+  "guid": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+  "date": "2026-12-18T18:38:26+00:00",
+  "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+  "source": "Dark Reading",
+  "category": "Breaking News & Breaches"
+ },
+ "3818f5121552a717bd968c71618408fabf7e40bd": {
+  "title": "LG \uc870\uc0ac\ub85c \uc778\ud574 \ud55c\uad6d\uc758 \uc0b0\uc5c5 \uc0ac\uc774\ubc84 \ubc29\uc5b4 \uccb4\uacc4\uac00 \uba74\ubc00\ud788 \uac80\ud1a0\ub418\uace0 \uc788\ub2e4",
+  "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+  "guid": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+  "date": "2026-12-17T22:55:02+00:00",
+  "summary": "\ud55c\uad6d\uc758 LG \uacc4\uc5f4\uc0ac\ub97c \uaca8\ub0e5\ud55c \uc138 \uac74\uc758 \uc0ac\uc774\ubc84 \uacf5\uaca9\uc774 \ubc1c\uc0dd\ud574 15\uac1c \ubc30\ud130\ub9ac \uacf5\uc7a5\uc774 \uac00\ub3d9\uc744 \uc911\ub2e8\ud588\uc73c\uba70, \uc774\uc5d0 \ub530\ub77c \uc815\ubd80\uc640 \uc218\uc0ac \ub2f9\uad6d\uc774 \uc218\uc0ac\uc5d0 \ucc29\uc218\ud588\ub2e4.",
+  "source": "Dark Reading",
+  "category": "Breaking News & Breaches"
  }
 }

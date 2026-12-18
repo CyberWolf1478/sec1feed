@@ -3,11 +3,74 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-18 16:47 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-18 20:06 UTC.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 16:47:28 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 20:06:26 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Side-channel attack could leak 1Password vault data to any site</title>
+<link>https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/</link>
+<guid isPermaLink="false">80944e86e4239b54062761152571d942086e1d1a</guid>
+<pubDate>Fri, 18 Dec 2026 19:54:51 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/">BleepingComputer</source>
+<description>[BleepingComputer] A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]</description>
+</item>
+<item>
+<title>[!] Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack</title>
+<link>https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack</link>
+<guid isPermaLink="false">60eaf6ccf8c83ea71d00ee02db1108901f794776</guid>
+<pubDate>Fri, 18 Dec 2026 18:38:26 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack">Dark Reading</source>
+<description>[Dark Reading] Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.</description>
+</item>
+<item>
+<title>Italy passes social media bill for young teens, joining wave of countries banning access</title>
+<link>https://therecord.media/italy-social-media-ban-children</link>
+<guid isPermaLink="false">842f889b3c367a9fdb0a67306465c9b92317b73c</guid>
+<pubDate>Fri, 18 Dec 2026 18:32:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/italy-social-media-ban-children">The Record</source>
+<description>[The Record] Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.</description>
+</item>
+<item>
+<title>New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</title>
+<link>https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html</link>
+<guid isPermaLink="false">3f7cfb7c7d371236277dbea9f91624c176076197</guid>
+<pubDate>Fri, 18 Dec 2026 17:45:31 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html">The Hacker News</source>
+<description>[The Hacker News] ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. "SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory," Elastic Security Labs researchers Daniel Stepanic and Jia</description>
+</item>
+<item>
+<title>[!] Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
+<guid isPermaLink="false">76687b0fff96a88735dbd1cea15cc4648d1c0e20</guid>
+<pubDate>Fri, 18 Dec 2026 17:44:35 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html">The Hacker News</source>
+<description>[The Hacker News] Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and</description>
+</item>
+<item>
+<title>Accelerating the transition to stronger cryptography</title>
+<link>https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/</link>
+<guid isPermaLink="false">a13e807d1ed83f6b8f5562d815e0129a29839f8c</guid>
+<pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/">Microsoft Security Blog</source>
+<description>[Microsoft Security Blog] The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .</description>
+</item>
+<item>
+<title>MDASH helps teams strengthen cryptography in source code</title>
+<link>https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/</link>
+<guid isPermaLink="false">8f40ba99844ebb4bbc49649ec81033ff23d65d42</guid>
+<pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/">Microsoft Security Blog</source>
+<description>[Microsoft Security Blog] New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .</description>
+</item>
 <item>
 <title>British tax agency was hacked and never told 8.5 million people their data was stolen</title>
 <link>https://therecord.media/british-tax-agency-hacked-and-never-told-victims</link>
@@ -279,6 +342,15 @@
 <description>[Securelist (Kaspersky)] Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems. It’s based on open-source Tiny SHell, uses XOR and AES encryption, and changes the SELinux context.</description>
 </item>
 <item>
+<title>Concurrency in the Linux IP stack using RSS and IP fragmentation</title>
+<link>https://projectzero.google/2026/12/linux-ip-concurrency.html</link>
+<guid isPermaLink="false">64a625b1526b2bd4c6fe2bad6e935a8fec230611</guid>
+<pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://projectzero.google/2026/12/linux-ip-concurrency.html">Google Project Zero</source>
+<description>[Google Project Zero] The recent Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection. The main publicly-discussed approach to trigger such concurrent processing is Multipath TCP. This post describes an alternate way to cause such concurrent processing through the interaction of Receive-Side Scaling and IP fragmentation. My goal here is not to explore how feasible it is to exploit this bug in practice, since that…</description>
+</item>
+<item>
 <title>1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</title>
 <link>https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html</link>
 <guid isPermaLink="false">1cd8a463c6b19422f2f542f4370dfcf193f19d7e</guid>
@@ -330,6 +402,15 @@
 <pubDate>Thu, 17 Dec 2026 22:55:02 +0000</pubDate>
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean">Dark Reading</source>
+<description>[Dark Reading] 한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.</description>
+</item>
+<item>
+<title>LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다</title>
+<link>https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean</link>
+<guid isPermaLink="false">3818f5121552a717bd968c71618408fabf7e40bd</guid>
+<pubDate>Thu, 17 Dec 2026 22:55:02 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean">Dark Reading</source>
 <description>[Dark Reading] 한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.</description>
 </item>
 <item>
@@ -1276,87 +1357,6 @@
 <category>Threat Intel &amp; Research</category>
 <source url="https://www.huntress.com/blog/inside-lorem-ipsum-loader">Huntress Blog</source>
 <description>[Huntress Blog] A signed binary, a 3-byte patch, a payload written in War and Peace, and a C2 hidden in bitmaps. How an unreported branch of the Lorem Ipsum loader evades detection.</description>
-</item>
-<item>
-<title>Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak</title>
-<link>https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak</link>
-<guid isPermaLink="false">86d3038d57ec47679fdcb0817b683544c6a7b8d9</guid>
-<pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
-<category>Red Team &amp; Offensive</category>
-<source url="https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak">Rapid7 Blog</source>
-<description>[Rapid7 Blog] If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings. Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently,…</description>
-</item>
-<item>
-<title>[!] Scottish health board warned twice before hackers stole two decades of patient data</title>
-<link>https://therecord.media/nhs-cyberattack-scotland-ransomware</link>
-<guid isPermaLink="false">358afb00df00b02217165aaabbcc0c365708b19e</guid>
-<pubDate>Wed, 16 Dec 2026 13:30:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/nhs-cyberattack-scotland-ransomware">The Record</source>
-<description>[The Record] Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information.</description>
-</item>
-<item>
-<title>Oracle Patches 797 Vulnerabilities With December 2026 CSPU</title>
-<link>https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/</link>
-<guid isPermaLink="false">766855484d6f04dabff4cb7633ecc4a515a17fd9</guid>
-<pubDate>Wed, 16 Dec 2026 13:05:45 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/">SecurityWeek</source>
-<description>[SecurityWeek] Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Webinar: How browser-based attacks bypass traditional security defenses</title>
-<link>https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/</link>
-<guid isPermaLink="false">795c2344da1972c6d7d1bb2ae541f859daa74351</guid>
-<pubDate>Wed, 16 Dec 2026 13:01:09 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/">BleepingComputer</source>
-<description>[BleepingComputer] Join BleepingComputer and Nord Security for a live webinar exploring how browser-based attacks bypass traditional EDR and SSE defenses, and how organizations can better protect their users, sessions, and credentials. [...]</description>
-</item>
-<item>
-<title>$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion</title>
-<link>https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/</link>
-<guid isPermaLink="false">7cf64e70cdf36be08ee6a6b7ea0811ae2a13314b</guid>
-<pubDate>Wed, 16 Dec 2026 13:00:23 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/">SecurityWeek</source>
-<description>[SecurityWeek] The data security company has raised $2.4 billion this year and plans to accelerate its expansion in AI agent security. The post $1 Billion Funding Round Lifts Cyera Valuation to $20 Billion appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key</title>
-<link>https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html</link>
-<guid isPermaLink="false">d0b6930b6246aa5ab1d735c5f51e270265d6a7e7</guid>
-<pubDate>Wed, 16 Dec 2026 12:54:08 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html">The Hacker News</source>
-<description>[The Hacker News] An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement</description>
-</item>
-<item>
-<title>Trend Micro Hacked via NemesIIS Vulnerability</title>
-<link>https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/</link>
-<guid isPermaLink="false">e261e52af8d162fb053e217c062b6165ebc6c4ad</guid>
-<pubDate>Wed, 16 Dec 2026 12:30:20 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/">SecurityWeek</source>
-<description>[SecurityWeek] Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Hacking the Law</title>
-<link>https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html</link>
-<guid isPermaLink="false">c49e6f3acb06d63e0675c79e8ace6a996d087405</guid>
-<pubDate>Wed, 16 Dec 2026 12:02:57 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html">Schneier on Security</source>
-<description>[Schneier on Security] In 2021 I first wrote about AIs finding loopholes—vulnerabilities and exploits—in the tax code, and in law in general. Someone just compiled a LEAN proof to find loopholes in the US tax code, and then in the tax law of 202 countries. This is all early days for this sort of thing, but really interesting. Don’t think of it as AIs automatically finding tax loopholes and filing returns. Think of them as highlighting candidate loopholes, which get verified by human hackers—attorneys and…</description>
-</item>
-<item>
-<title>[!] CISA Adds 22 Known Exploited Vulnerabilities to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</link>
-<guid isPermaLink="false">fff2b4d3b834c7d8fd9645234b61a227ae3b5538</guid>
-<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog">CISA Advisories</source>
-<description>[CISA Advisories] CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2022-32793 Apple Multiple Products Out-of-Bounds Write Vulnerability CVE-2023-45648 Apache Tomcat Improper Input Validation Vulnerability CVE-2024-3157 Google Chromium Out-of-Bounds Write Vulnerability…</description>
 </item>
 </channel>
 </rss>
