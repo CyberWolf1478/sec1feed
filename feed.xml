@@ -3,9 +3,9 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-19 15:55 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-19 19:20 UTC.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 15:55:32 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 19:20:18 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -15,6 +15,15 @@
 <pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/">BleepingComputer</source>
+<description>[BleepingComputer] Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]</description>
+</item>
+<item>
+<title>Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
+<link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
+<guid isPermaLink="false">f595eb2636fcbbf5e8d75ad4e556109975216daf</guid>
+<pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/">BleepingComputer</source>
 <description>[BleepingComputer] Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]</description>
 </item>
 <item>
@@ -1348,15 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html">The Hacker News</source>
 <description>[The Hacker News] A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in</description>
-</item>
-<item>
-<title>[!] 24-year-old Oracle24Shell database flaw lets remote hackers run commands</title>
-<link>https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/</link>
-<guid isPermaLink="false">d48dfdfb3e97620cac362bd29cadec86fc01dafb</guid>
-<pubDate>Wed, 16 Dec 2026 18:15:05 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/">BleepingComputer</source>
-<description>[BleepingComputer] A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]</description>
 </item>
 </channel>
 </rss>
