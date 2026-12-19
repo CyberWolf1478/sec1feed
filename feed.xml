@@ -3,11 +3,119 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-18 20:06 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-19 15:55 UTC.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 20:06:26 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 15:55:32 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware</title>
+<link>https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</link>
+<guid isPermaLink="false">854a0a1dc090c895466d8094ae7ec52732b20519</guid>
+<pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/">BleepingComputer</source>
+<description>[BleepingComputer] Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]</description>
+</item>
+<item>
+<title>Konami breach impacts up to 2.24 million accounts dating back to 2003</title>
+<link>https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</link>
+<guid isPermaLink="false">dd53c142f6d7bf422518ab1d44d57ca79ddee16a</guid>
+<pubDate>Sat, 19 Dec 2026 15:17:34 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/">BleepingComputer</source>
+<description>[BleepingComputer] Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]</description>
+</item>
+<item>
+<title>Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks</title>
+<link>https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/</link>
+<guid isPermaLink="false">6f5a942e4a2206945593831f8c936fde8e4841a4</guid>
+<pubDate>Sat, 19 Dec 2026 12:58:06 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/">SecurityWeek</source>
+<description>[SecurityWeek] Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Russian Jailed in US for Role in ICS Hacking Spree</title>
+<link>https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/</link>
+<guid isPermaLink="false">f3bf5a0a817ba46b5d568fa66c908d3e54bab0ee</guid>
+<pubDate>Sat, 19 Dec 2026 12:24:27 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">SecurityWeek</source>
+<description>[SecurityWeek] Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>[!] Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</title>
+<link>https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</link>
+<guid isPermaLink="false">a325a7c33da245ba81201847069f17c97daa544c</guid>
+<pubDate>Sat, 19 Dec 2026 07:23:54 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html">The Hacker News</source>
+<description>[The Hacker News] A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the</description>
+</item>
+<item>
+<title>Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA</title>
+<link>https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</link>
+<guid isPermaLink="false">2bccd793874989e351b880acb8e61987e6b9c705</guid>
+<pubDate>Sat, 19 Dec 2026 06:57:04 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html">The Hacker News</source>
+<description>[The Hacker News] Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. "This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations," the social media giant said. The company has described Interests as</description>
+</item>
+<item>
+<title>[!] Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html</link>
+<guid isPermaLink="false">fb7a1aeafc6003be2841e449931b0de8c8387aff</guid>
+<pubDate>Sat, 19 Dec 2026 06:49:06 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html">The Hacker News</source>
+<description>[The Hacker News] The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux</description>
+</item>
+<item>
+<title>[!] Quest Diagnostics breach exposes health data of 2.45 million patients</title>
+<link>https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/</link>
+<guid isPermaLink="false">f2bf7c7ca86faf41860a90f91d13913405e4ce6e</guid>
+<pubDate>Fri, 18 Dec 2026 22:41:27 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/">BleepingComputer</source>
+<description>[BleepingComputer] Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]</description>
+</item>
+<item>
+<title>Friday Squid Blogging: Two Hours of Squid</title>
+<link>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html</link>
+<guid isPermaLink="false">61a0c8f013d1865cf1fb20bc79ee0d919c52f165</guid>
+<pubDate>Fri, 18 Dec 2026 22:03:46 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html">Schneier on Security</source>
+<description>[Schneier on Security] The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.</description>
+</item>
+<item>
+<title>Hackers Hit 2 Polish Energy Companies, Cause Disruption</title>
+<link>https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption</link>
+<guid isPermaLink="false">7174ad189a4027ebfa3eeb2a45cca4a294cf5ea9</guid>
+<pubDate>Fri, 18 Dec 2026 21:36:22 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption">Dark Reading</source>
+<description>[Dark Reading] Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.</description>
+</item>
+<item>
+<title>FreshBooks takes accounting platform offline after security threat</title>
+<link>https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/</link>
+<guid isPermaLink="false">96d4e41f6a10f0a7a98949d4a3ec353034f568ef</guid>
+<pubDate>Fri, 18 Dec 2026 21:11:31 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/">BleepingComputer</source>
+<description>[BleepingComputer] Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]</description>
+</item>
+<item>
+<title>Polish energy giants hit by cyberattacks disrupting gas station sales</title>
+<link>https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/</link>
+<guid isPermaLink="false">8e65929329f3caa99967bb8a51938cc321787349</guid>
+<pubDate>Fri, 18 Dec 2026 20:12:09 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/">BleepingComputer</source>
+<description>[BleepingComputer] Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]</description>
+</item>
 <item>
 <title>Side-channel attack could leak 1Password vault data to any site</title>
 <link>https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/</link>
@@ -207,6 +315,15 @@
 <description>[Schneier on Security] This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the documents, or even how many! The way I know this is done is that all the documents are put in a large clear-sided box and blown around, while a strobe-light camera takes photos. That eliminates the step of…</description>
 </item>
 <item>
+<title>[!] CISA Adds 10 Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">2a55e915d9d16438623808ed77abe98e0c90d70c</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog">CISA Advisories</source>
+<description>[CISA Advisories] CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection…</description>
+</item>
+<item>
 <title>Critical Ping Identity Vulnerability Exploited in Attacks</title>
 <link>https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/</link>
 <guid isPermaLink="false">95a661aeedf023c3db39cc2b1dc677352c420eda</guid>
@@ -367,6 +484,15 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html">The Hacker News</source>
 <description>[The Hacker News] Attackers have used two more flaws in the Acronis Backup plugin for cPanel &amp; WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is</description>
+</item>
+<item>
+<title>[!] ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1285/</link>
+<guid isPermaLink="false">a5cf76387d53cda0601d2d5962668084163f346e</guid>
+<pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1285/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-138348.</description>
 </item>
 <item>
 <title>Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution</title>
@@ -1231,132 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/">BleepingComputer</source>
 <description>[BleepingComputer] A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]</description>
-</item>
-<item>
-<title>[!] CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD</title>
-<link>https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd</link>
-<guid isPermaLink="false">cea4aa7d7ec47d39729793db41fc93df9c6410e9</guid>
-<pubDate>Wed, 16 Dec 2026 17:31:30 +0000</pubDate>
-<category>Red Team &amp; Offensive</category>
-<source url="https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd">Rapid7 Blog</source>
-<description>[Rapid7 Blog] Overview On December 16, 2026, Cisco confirmed active exploitation of CVE-2026-131524 , a critical remote code execution (RCE) vulnerability in the VPN web server shared by Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software. Cisco’s Product Security Incident Response Team (PSIRT) learned of the exploitation in November 2026. CVE-2026-131524 is a heap-based buffer overflow (CWE-122) with a CVSS v3.1 base score of 10.0. By…</description>
-</item>
-<item>
-<title>City of Omaha and surrounding county government offices closed after cyberattack</title>
-<link>https://therecord.media/omaha-and-county-offices-closed-cyberattack</link>
-<guid isPermaLink="false">d98356197d2bf37d92a821d85db67f2804bfd67d</guid>
-<pubDate>Wed, 16 Dec 2026 17:24:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/omaha-and-county-offices-closed-cyberattack">The Record</source>
-<description>[The Record] On Tuesday night, officials with Douglas County and the city of Omaha — the county seat — said its Health Department, General Assistance and Veterans Service offices will be closed on Wednesday due to the cyberattack.</description>
-</item>
-<item>
-<title>Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself</title>
-<link>https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html</link>
-<guid isPermaLink="false">9aeecdebea99c6ef139d8dbbcdceeb72652e96ad</guid>
-<pubDate>Wed, 16 Dec 2026 17:00:55 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html">The Hacker News</source>
-<description>[The Hacker News] Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the</description>
-</item>
-<item>
-<title>Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens</title>
-<link>https://thehackernews.com/2026/12/hackers-breach-julia-programming.html</link>
-<guid isPermaLink="false">6d181fbae688407776d2f95e4f745b1b80b3d71f</guid>
-<pubDate>Wed, 16 Dec 2026 16:56:17 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/hackers-breach-julia-programming.html">The Hacker News</source>
-<description>[The Hacker News] Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts</description>
-</item>
-<item>
-<title>RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives</title>
-<link>https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/</link>
-<guid isPermaLink="false">b11e4ef71bd8d2d6e9b5a321886588f21cd2fdd8</guid>
-<pubDate>Wed, 16 Dec 2026 16:46:07 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/">BleepingComputer</source>
-<description>[BleepingComputer] A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]</description>
-</item>
-<item>
-<title>'Operation Fake Badge' Targets Israelis for Remote System Takeover</title>
-<link>https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover</link>
-<guid isPermaLink="false">e4df2e47d58da60eefa4cf536251043c86e02bdb</guid>
-<pubDate>Wed, 16 Dec 2026 15:48:55 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover">Dark Reading</source>
-<description>[Dark Reading] The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.</description>
-</item>
-<item>
-<title>Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)</title>
-<link>https://isc.sans.edu/diary/rss/33632</link>
-<guid isPermaLink="false">e5dc704f4f3c51af3dea616e5097015205635b0a</guid>
-<pubDate>Wed, 16 Dec 2026 15:38:20 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://isc.sans.edu/diary/rss/33632">SANS Internet Storm Center</source>
-<description>[SANS Internet Storm Center] I'm back on handler duty today for a reason. Dr. Johannes Ullrich, Dean of Research at SANS.edu, retires on December 31. Ed Skoudis invited us former handlers back for a day this month to say thank you, and I said yes before I finished reading the email.</description>
-</item>
-<item>
-<title>[!] CISA warns of critical VMware vCenter Server flaw exploited in attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/</link>
-<guid isPermaLink="false">bded8154ecec102d6cf15cb97e3362303753742f</guid>
-<pubDate>Wed, 16 Dec 2026 15:28:51 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/">BleepingComputer</source>
-<description>[BleepingComputer] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]</description>
-</item>
-<item>
-<title>New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection</title>
-<link>https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html</link>
-<guid isPermaLink="false">e6870311d610386d37c412004d0e588ef4ae3d1c</guid>
-<pubDate>Wed, 16 Dec 2026 15:16:11 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html">The Hacker News</source>
-<description>[The Hacker News] Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. "The stager fingerprints the host and waits as the server holds it in 'pending,' and</description>
-</item>
-<item>
-<title>[!] The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure</title>
-<link>https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/</link>
-<guid isPermaLink="false">d258602b7feeb718f6c75707a71dfe3e47a9bf23</guid>
-<pubDate>Wed, 16 Dec 2026 15:00:10 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/">BleepingComputer</source>
-<description>[BleepingComputer] As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]</description>
-</item>
-<item>
-<title>Privacy Is Hard. NIST Updates Framework to Make It Easier</title>
-<link>https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help</link>
-<guid isPermaLink="false">f8741f9382425553999db8f2644ed9c760e47448</guid>
-<pubDate>Wed, 16 Dec 2026 14:46:24 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help">Dark Reading</source>
-<description>[Dark Reading] Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.</description>
-</item>
-<item>
-<title>Czech PM blames years of security failures for Interior Ministry cyberattack</title>
-<link>https://therecord.media/czech-republic-cyberattack-babis</link>
-<guid isPermaLink="false">077d449a00e8b2bd0daecd212f75e9d89822916c</guid>
-<pubDate>Wed, 16 Dec 2026 14:45:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/czech-republic-cyberattack-babis">The Record</source>
-<description>[The Record] Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.</description>
-</item>
-<item>
-<title>Recently Patched FortiWeb Vulnerability Comes Under Attack</title>
-<link>https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/</link>
-<guid isPermaLink="false">cbbc4e02711624979c06e8bdd7d98e237db9210d</guid>
-<pubDate>Wed, 16 Dec 2026 14:22:28 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/">SecurityWeek</source>
-<description>[SecurityWeek] Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Inside the Lorem Ipsum Loader</title>
-<link>https://www.huntress.com/blog/inside-lorem-ipsum-loader</link>
-<guid isPermaLink="false">676c0eea64320a69c7f2697cdb3414bc37a5bd46</guid>
-<pubDate>Wed, 16 Dec 2026 14:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://www.huntress.com/blog/inside-lorem-ipsum-loader">Huntress Blog</source>
-<description>[Huntress Blog] A signed binary, a 3-byte patch, a payload written in War and Peace, and a C2 hidden in bitmaps. How an unreported branch of the Lorem Ipsum loader evades detection.</description>
 </item>
 </channel>
 </rss>

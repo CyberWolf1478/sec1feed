@@ -1,67 +1,4 @@
 {
- "027ed7cfdb3757add4046143409f8d5503367187": {
-  "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-  "guid": "https://www.microsoft.com/en-us/security/blog/?p=151358",
-  "date": "2026-12-11T21:40:18+00:00",
-  "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
-  "source": "Microsoft Security Blog",
-  "category": "Vulnerabilities & Advisories"
- },
- "4de1312a6e4ea17490c2b0ccf161c469996e1820": {
-  "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-  "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-  "guid": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-  "date": "2026-12-11T20:16:48+00:00",
-  "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "170d055c0731344923047b46db9381a58383b0d5": {
-  "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
-  "link": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
-  "guid": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
-  "date": "2026-12-11T21:22:00+00:00",
-  "summary": "The report focuses on the agency\u2019s Continuous Diagnostics and Mitigation (CDM) program, which provides \u201ccontinuous monitoring, diagnostic and mitigation tools to strengthen the security posture\u201d of covered federal agencies\u2019 systems and computer networks.",
-  "source": "The Record",
-  "category": "Breaking News & Breaches"
- },
- "8df47c6e1f14b2ae2c9d0d132495749554002e2b": {
-  "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
-  "link": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-  "guid": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
-  "date": "2026-12-11T21:02:00+00:00",
-  "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
-  "source": "The Record",
-  "category": "Breaking News & Breaches"
- },
- "7576f24162a6100344d4a04d06a7f10121e34b53": {
-  "title": "International Police Take Down Chaos Ransomware, Arrest 4",
-  "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-  "guid": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-  "date": "2026-12-11T21:13:30+00:00",
-  "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
-  "source": "Dark Reading",
-  "category": "Breaking News & Breaches"
- },
- "a418d841b0ca98b7e7d707eb540506016fa87ec5": {
-  "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
-  "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-  "guid": "https://www.schneier.com/?p=72980",
-  "date": "2026-12-11T22:06:33+00:00",
-  "summary": "Nice photo . As usual, you can also use this squid post to talk about the security stories in the news that I haven\u2019t covered. Blog moderation policy.",
-  "source": "Schneier on Security",
-  "category": "Breaking News & Breaches"
- },
- "06c4975927d2b203a06e2802b9f3b31e7688886f": {
-  "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-  "guid": "https://www.microsoft.com/en-us/security/blog/?p=151381",
-  "date": "2026-12-12T03:20:24+00:00",
-  "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. The post Beyond patching: Protecting your business against AI-enabled attacks like ARTEX appeared first on Microsoft Security Blog .",
-  "source": "Microsoft Security Blog",
-  "category": "Vulnerabilities & Advisories"
- },
  "d39a5d4bbfae4ef8ab9de39ff8431e9339d5da97": {
   "title": "EVE Online data breach exposes players' real-world identities",
   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -69,69 +6,6 @@
   "date": "2026-12-12T17:50:56+00:00",
   "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
   "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "eb2a7f886e20d335f035465dd770b4992603ff66": {
-  "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-  "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-  "guid": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-  "date": "2026-12-12T15:16:54+00:00",
-  "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "45b7d51f5c3cf2f8e8c7911e5e4438e0f6c38b55": {
-  "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-  "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-  "guid": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-  "date": "2026-12-12T14:10:19+00:00",
-  "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "eb9f99f2e292be02958b8208b61e98ab9269dab7": {
-  "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-  "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-  "guid": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-  "date": "2026-12-12T11:48:35+00:00",
-  "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
-  "source": "The Hacker News",
-  "category": "Breaking News & Breaches"
- },
- "9fa4544099130afd168710ed3c2be51dcabfa2a2": {
-  "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-  "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-  "guid": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-  "date": "2026-12-12T10:53:27+00:00",
-  "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
-  "source": "The Hacker News",
-  "category": "Breaking News & Breaches"
- },
- "a998381d83f78eed8bc15f0ea7a99199fafcb83c": {
-  "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-  "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-  "guid": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-  "date": "2026-12-12T10:10:06+00:00",
-  "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
-  "source": "The Hacker News",
-  "category": "Breaking News & Breaches"
- },
- "d304b035c868e58df4680c615280a594ef42a51f": {
-  "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-  "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-  "guid": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-  "date": "2026-12-12T09:44:28+00:00",
-  "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
-  "source": "The Hacker News",
-  "category": "Breaking News & Breaches"
- },
- "a86935852ea594203cf1b06a1d355572005fd69d": {
-  "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
-  "link": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
-  "guid": "https://www.securityweek.com/?p=51421",
-  "date": "2026-12-12T10:06:50+00:00",
-  "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek .",
-  "source": "SecurityWeek",
   "category": "Breaking News & Breaches"
  },
  "d3a1b00828000823524d5673f8dfd32cde7fbe31": {
@@ -2727,6 +2601,132 @@
   "date": "2026-12-17T22:55:02+00:00",
   "summary": "\ud55c\uad6d\uc758 LG \uacc4\uc5f4\uc0ac\ub97c \uaca8\ub0e5\ud55c \uc138 \uac74\uc758 \uc0ac\uc774\ubc84 \uacf5\uaca9\uc774 \ubc1c\uc0dd\ud574 15\uac1c \ubc30\ud130\ub9ac \uacf5\uc7a5\uc774 \uac00\ub3d9\uc744 \uc911\ub2e8\ud588\uc73c\uba70, \uc774\uc5d0 \ub530\ub77c \uc815\ubd80\uc640 \uc218\uc0ac \ub2f9\uad6d\uc774 \uc218\uc0ac\uc5d0 \ucc29\uc218\ud588\ub2e4.",
   "source": "Dark Reading",
+  "category": "Breaking News & Breaches"
+ },
+ "2a55e915d9d16438623808ed77abe98e0c90d70c": {
+  "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+  "guid": "/node/25999",
+  "date": "2026-12-18T12:00:00+00:00",
+  "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability CVE-2026-146879 Mitel MiCollab Use of Hard-coded Credentials Vulnerability CVE-2026-146888 Mitel MiCollab OS Command Injection\u2026",
+  "source": "CISA Advisories",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "a5cf76387d53cda0601d2d5962668084163f346e": {
+  "title": "ZDI-26-1285: Apache Pinot create Deserialization of Untrusted Data Remote Code Execution Vulnerability",
+  "link": "http://www.zerodayinitiative.com/advisories/ZDI-26-1285/",
+  "guid": "ZDI-CAN-29572",
+  "date": "2026-12-18T06:00:00+00:00",
+  "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apache Pinot. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-138348.",
+  "source": "Zero Day Initiative",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "854a0a1dc090c895466d8094ae7ec52732b20519": {
+  "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
+  "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+  "guid": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+  "date": "2026-12-19T15:26:32+00:00",
+  "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "dd53c142f6d7bf422518ab1d44d57ca79ddee16a": {
+  "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+  "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+  "guid": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+  "date": "2026-12-19T15:17:34+00:00",
+  "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "f2bf7c7ca86faf41860a90f91d13913405e4ce6e": {
+  "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+  "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+  "guid": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+  "date": "2026-12-18T22:41:27+00:00",
+  "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "96d4e41f6a10f0a7a98949d4a3ec353034f568ef": {
+  "title": "FreshBooks takes accounting platform offline after security threat",
+  "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+  "guid": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+  "date": "2026-12-18T21:11:31+00:00",
+  "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "8e65929329f3caa99967bb8a51938cc321787349": {
+  "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+  "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+  "guid": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+  "date": "2026-12-18T20:12:09+00:00",
+  "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "a325a7c33da245ba81201847069f17c97daa544c": {
+  "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+  "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+  "guid": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+  "date": "2026-12-19T07:23:54+00:00",
+  "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
+ },
+ "2bccd793874989e351b880acb8e61987e6b9c705": {
+  "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+  "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+  "guid": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+  "date": "2026-12-19T06:57:04+00:00",
+  "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said. The company has described Interests as",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
+ },
+ "fb7a1aeafc6003be2841e449931b0de8c8387aff": {
+  "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+  "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+  "guid": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+  "date": "2026-12-19T06:49:06+00:00",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
+ },
+ "6f5a942e4a2206945593831f8c936fde8e4841a4": {
+  "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+  "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+  "guid": "https://www.securityweek.com/?p=51598",
+  "date": "2026-12-19T12:58:06+00:00",
+  "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .",
+  "source": "SecurityWeek",
+  "category": "Breaking News & Breaches"
+ },
+ "f3bf5a0a817ba46b5d568fa66c908d3e54bab0ee": {
+  "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+  "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+  "guid": "https://www.securityweek.com/?p=51596",
+  "date": "2026-12-19T12:24:27+00:00",
+  "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
+  "source": "SecurityWeek",
+  "category": "Breaking News & Breaches"
+ },
+ "7174ad189a4027ebfa3eeb2a45cca4a294cf5ea9": {
+  "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+  "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+  "guid": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+  "date": "2026-12-18T21:36:22+00:00",
+  "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+  "source": "Dark Reading",
+  "category": "Breaking News & Breaches"
+ },
+ "61a0c8f013d1865cf1fb20bc79ee0d919c52f165": {
+  "title": "Friday Squid Blogging: Two Hours of Squid",
+  "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+  "guid": "https://www.schneier.com/?p=72984",
+  "date": "2026-12-18T22:03:46+00:00",
+  "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you\u2019re doing. One comment: \u201c42:59 Slight traffic accident results in ink explosion and zoomies.\u201d As usual, you can also use this squid post to talk about the security stories in the news that I haven\u2019t covered. Blog moderation policy.",
+  "source": "Schneier on Security",
   "category": "Breaking News & Breaches"
  }
 }
