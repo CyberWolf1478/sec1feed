@@ -3,11 +3,29 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-20 16:10 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-20 19:36 UTC.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 16:10:24 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 19:36:19 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Senate approves FISA renewal, sending it to Trump</title>
+<link>https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump</link>
+<guid isPermaLink="false">e31a255f46a91cf2596011bfe7b463bcebc94b30</guid>
+<pubDate>Sun, 20 Dec 2026 16:43:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump">The Record</source>
+<description>[The Record] Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.</description>
+</item>
+<item>
+<title>Cyber czar nominee in jeopardy as lawmakers adjourn for the year</title>
+<link>https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns</link>
+<guid isPermaLink="false">9b26e0db57448aeef75db1a228516d860753ac55</guid>
+<pubDate>Sun, 20 Dec 2026 16:22:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns">The Record</source>
+<description>[The Record] Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.</description>
+</item>
 <item>
 <title>Hacker sentenced for Russian-backed attacks on U.S. energy sector</title>
 <link>https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/</link>
@@ -1339,24 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem">Dark Reading</source>
 <description>[Dark Reading] An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.</description>
-</item>
-<item>
-<title>New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions</title>
-<link>https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html</link>
-<guid isPermaLink="false">69f115acb15eaa536b32a84685233bb8e3bec1c1</guid>
-<pubDate>Wed, 16 Dec 2026 19:26:51 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html">The Hacker News</source>
-<description>[The Hacker News] A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to</description>
-</item>
-<item>
-<title>[!] Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/</link>
-<guid isPermaLink="false">b8d645fae3361806bc38f3c1ef4bfa3f36156d31</guid>
-<pubDate>Wed, 16 Dec 2026 19:04:36 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/">BleepingComputer</source>
-<description>[BleepingComputer] Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]</description>
 </item>
 </channel>
 </rss>
