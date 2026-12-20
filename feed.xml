@@ -3,11 +3,29 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-19 19:20 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-20 16:10 UTC.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 19:20:18 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 16:10:24 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Hacker sentenced for Russian-backed attacks on U.S. energy sector</title>
+<link>https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/</link>
+<guid isPermaLink="false">4c1e91f01a2ec8325d70b533ecea0ffe73ed2e96</guid>
+<pubDate>Sun, 20 Dec 2026 15:26:44 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/">BleepingComputer</source>
+<description>[BleepingComputer] A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]</description>
+</item>
+<item>
+<title>Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm</title>
+<link>https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/</link>
+<guid isPermaLink="false">69e1a1c3514f7c9dc8811745a47d944411bfc526</guid>
+<pubDate>Sun, 20 Dec 2026 11:00:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/">SecurityWeek</source>
+<description>[SecurityWeek] CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .</description>
+</item>
 <item>
 <title>GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware</title>
 <link>https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</link>
@@ -1339,24 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/">BleepingComputer</source>
 <description>[BleepingComputer] Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]</description>
-</item>
-<item>
-<title>States sue AI giants to halt development of new models</title>
-<link>https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models</link>
-<guid isPermaLink="false">d6014188e611e5ae04531f1ec46c60959ff67b29</guid>
-<pubDate>Wed, 16 Dec 2026 18:54:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models">The Record</source>
-<description>[The Record] The 110-page lawsuit filed in Rhode Island district court by the attorneys general of Rhode Island, New Mexico, Kentucky and New Mexico accuses companies like OpenAI and Anthropic of failing to heed the warnings of their own executives about the dangers of artificial intelligence.</description>
-</item>
-<item>
-<title>[!] Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls</title>
-<link>https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html</link>
-<guid isPermaLink="false">85e7263061ac3e81b3e66bf2afb301b42b0db95a</guid>
-<pubDate>Wed, 16 Dec 2026 18:49:03 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html">The Hacker News</source>
-<description>[The Hacker News] A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in</description>
 </item>
 </channel>
 </rss>

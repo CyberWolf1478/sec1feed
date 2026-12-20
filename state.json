@@ -1,37 +1,10 @@
 {
- "ee9febba20f1564cecdce628007f412494f3db9f": {
-  "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-  "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-  "guid": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-  "date": "2026-12-13T15:26:13+00:00",
-  "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "56a924eb7a65c88e33e1ce330e4c8f9a46d4987e": {
-  "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-  "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-  "guid": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-  "date": "2026-12-13T06:14:43+00:00",
-  "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
-  "source": "The Hacker News",
-  "category": "Breaking News & Breaches"
- },
  "12d89a5bb6f319a72b0fa13c9fafd93c01f05e30": {
   "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
   "link": "https://isc.sans.edu/diary/rss/33620",
   "guid": "https://isc.sans.edu/diary/rss/33620",
   "date": "2026-12-14T02:00:02+00:00",
   "summary": "",
-  "source": "SANS Internet Storm Center",
-  "category": "Threat Intel & Research"
- },
- "32293f17b78a95783d8a3ef07c262c8bf9f0fced": {
-  "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-  "link": "https://isc.sans.edu/diary/rss/33618",
-  "guid": "https://isc.sans.edu/diary/rss/33618",
-  "date": "2026-12-13T15:02:32+00:00",
-  "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
   "source": "SANS Internet Storm Center",
   "category": "Threat Intel & Research"
  },
@@ -2718,6 +2691,24 @@
   "date": "2026-12-19T15:26:32+00:00",
   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
   "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "4c1e91f01a2ec8325d70b533ecea0ffe73ed2e96": {
+  "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+  "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+  "guid": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+  "date": "2026-12-20T15:26:44+00:00",
+  "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "69e1a1c3514f7c9dc8811745a47d944411bfc526": {
+  "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+  "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+  "guid": "https://www.securityweek.com/?p=51600",
+  "date": "2026-12-20T11:00:00+00:00",
+  "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
+  "source": "SecurityWeek",
   "category": "Breaking News & Breaches"
  }
 }
