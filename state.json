@@ -8,24 +8,6 @@
   "source": "BleepingComputer",
   "category": "Breaking News & Breaches"
  },
- "a0ba47e25fe0a8bff8789e211dd5355c507b7e3e": {
-  "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-  "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-  "guid": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-  "date": "2026-12-14T21:56:54+00:00",
-  "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "8b4c150c767e6708cd07f17ef92528ac27a19782": {
-  "title": "Official Windows Mailbird installer compromised to push malware",
-  "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-  "guid": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-  "date": "2026-12-14T20:59:49+00:00",
-  "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
  "16c4773db254438870fe0d2f6e84948d6acf37c9": {
   "title": "Hacker Conversations: Alon Noy \u2013 Growing Generations of Hackers for Israel",
   "link": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
@@ -33,24 +15,6 @@
   "date": "2026-12-15T07:56:38+00:00",
   "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy \u2013 Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
   "source": "SecurityWeek",
-  "category": "Breaking News & Breaches"
- },
- "01529c92313317c7fdc0a4f51c77dd6177517311": {
-  "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-  "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-  "guid": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-  "date": "2026-12-14T22:32:08+00:00",
-  "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-  "source": "Dark Reading",
-  "category": "Breaking News & Breaches"
- },
- "f3c1d6a9e2d948593fd320b176cefd75b1cf87cd": {
-  "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-  "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-  "guid": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-  "date": "2026-12-14T20:49:59+00:00",
-  "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
-  "source": "Dark Reading",
   "category": "Breaking News & Breaches"
  },
  "0719894727bc67938903a84e898f1b012d360305": {
@@ -2746,5 +2710,50 @@
   "summary": "An offline review of an ARTEX operator\u2019s working files shows intrusion run as a pipeline: targets in, credentials out. The techniques are familiar. What changed is how many of them one operator can keep moving at once. The most revealing file in this collection was a progress script that showed how closely the operator was tracking throughput across three virtual machines. It repeatedly checked how many tasks were running, how many findings had arrived in the last hour, how many credentials\u2026",
   "source": "Rapid7 Blog",
   "category": "Red Team & Offensive"
+ },
+ "4280acacd89b4f79e48fb3eed35b22274937e676": {
+  "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+  "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+  "guid": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+  "date": "2026-12-21T21:02:55+00:00",
+  "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "4dd8e20cb6ef847203472068773cee55a30b5880": {
+  "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+  "link": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+  "guid": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed",
+  "date": "2026-12-21T21:20:00+00:00",
+  "summary": "Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.",
+  "source": "The Record",
+  "category": "Breaking News & Breaches"
+ },
+ "0453a29beff9f6c394611dca1047a616c9241f8b": {
+  "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+  "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+  "guid": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+  "date": "2026-12-21T21:48:37+00:00",
+  "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+  "source": "Dark Reading",
+  "category": "Breaking News & Breaches"
+ },
+ "8aac241eac87d4aa42efd4fbabf1ac01bf85b179": {
+  "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+  "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+  "guid": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+  "date": "2026-12-21T19:31:58+00:00",
+  "summary": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+  "source": "Dark Reading",
+  "category": "Breaking News & Breaches"
+ },
+ "facbbba59ef0e3febc713e75a0297f0d30728c5f": {
+  "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+  "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+  "guid": "https://unit42.paloaltonetworks.com/?p=192372",
+  "date": "2026-12-21T22:15:05+00:00",
+  "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
+  "source": "Unit 42",
+  "category": "Threat Intel & Research"
  }
 }

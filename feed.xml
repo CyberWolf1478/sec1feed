@@ -3,11 +3,56 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-21 20:16 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-21 22:45 UTC.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 20:16:12 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 22:45:08 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks</title>
+<link>https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/</link>
+<guid isPermaLink="false">facbbba59ef0e3febc713e75a0297f0d30728c5f</guid>
+<pubDate>Mon, 21 Dec 2026 22:15:05 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/">Unit 42</source>
+<description>[Unit 42] We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .</description>
+</item>
+<item>
+<title>1Password Breach Illustrates the Dangers of Fake Interviews</title>
+<link>https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews</link>
+<guid isPermaLink="false">0453a29beff9f6c394611dca1047a616c9241f8b</guid>
+<pubDate>Mon, 21 Dec 2026 21:48:37 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews">Dark Reading</source>
+<description>[Dark Reading] A phony "live coding challenge" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.</description>
+</item>
+<item>
+<title>US unseals indictment of two alleged members of ShinyHunters cybercrime group</title>
+<link>https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed</link>
+<guid isPermaLink="false">4dd8e20cb6ef847203472068773cee55a30b5880</guid>
+<pubDate>Mon, 21 Dec 2026 21:20:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed">The Record</source>
+<description>[The Record] Two men who already face prosecution in France for cybercrimes have been named in an unsealed U.S. indictment that details their participation in the ShinyHunters gang and the BreachForums forum.</description>
+</item>
+<item>
+<title>OpenAI pauses EIM1 model after AI agents go off-task, plan wedding</title>
+<link>https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/</link>
+<guid isPermaLink="false">4280acacd89b4f79e48fb3eed35b22274937e676</guid>
+<pubDate>Mon, 21 Dec 2026 21:02:55 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/">BleepingComputer</source>
+<description>[BleepingComputer] OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]</description>
+</item>
+<item>
+<title>Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains</title>
+<link>https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains</link>
+<guid isPermaLink="false">8aac241eac87d4aa42efd4fbabf1ac01bf85b179</guid>
+<pubDate>Mon, 21 Dec 2026 19:31:58 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains">Dark Reading</source>
+<description>[Dark Reading] The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.</description>
+</item>
 <item>
 <title>AI-powered ARTEX attacks target US chipmakers, federal agencies</title>
 <link>https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</link>
@@ -1312,51 +1357,6 @@
 <category>Vulnerabilities &amp; Advisories</category>
 <source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05">CISA Advisories</source>
 <description>[CISA Advisories] View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware &lt;2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background…</description>
-</item>
-<item>
-<title>DPS Telecom NetGuardian832-G5</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02</link>
-<guid isPermaLink="false">23a560b69d344287feb532ec27f5e5bcbc616c10</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 &gt;=v5.0B|&lt;=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-134911, CVE-2026-140328, CVE-2026-140438, CVE-2026-140439, CVE-2026-141678, CVE-2026-144494, CVE-2026-144495, CVE-2026-146742, CVE-2026-146745, CVE-2026-146852, CVE-2026-147462, CVE-2026-147468, CVE-2026-147469,…</description>
-</item>
-<item>
-<title>Tenda Technology Co. HG15</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07</link>
-<guid isPermaLink="false">0a6bddd7a42cf134de580481fad44faa879755d2</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT &lt;=4.0.0-260302 (CVE-2026-134905, CVE-2026-146410) CVSS Vendor Equipment v3 9.8 Tenda Technology Co. Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT 2 Vulnerabilities Use of Hard-coded Credentials,…</description>
-</item>
-<item>
-<title>Tozed Kangwei ZLT X300 5G CPE Router</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08</link>
-<guid isPermaLink="false">f497456d95f9ded6bede95de4eb6b7f0c04f26d0</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router &lt;=V7.0.0.0 (CVE-2026-147761) CVSS Vendor Equipment v3 8.8 Tozed Kangwei ZLT X300 / X300A 5G CPE Router 1 Vulnerability Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') Background Critical…</description>
-</item>
-<item>
-<title>Tycon Systems TPDIN-SC48-20</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09</link>
-<guid isPermaLink="false">34a4f49d80cf8e86560845d2be0ffa1136b5bbca</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems TPDIN-SC48-20 are affected: TPDIN-SC48-20 V3 (switch board firmware) &gt;=All versions|&lt;3.2.0 () CVSS Vendor Equipment v3 10 Tycon Systems TPDIN-SC48-20 V3 (switch board firmware) 5 Vulnerabilities Missing Authentication…</description>
-</item>
-<item>
-<title>[!] CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
-<guid isPermaLink="false">3758ec7d77f1da1dc020488a328f5870414cd21a</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog">CISA Advisories</source>
-<description>[CISA Advisories] CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Command Injection Vulnerability CVE-2026-154269 Drupal Core Missing Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the…</description>
 </item>
 </channel>
 </rss>
