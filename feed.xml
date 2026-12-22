@@ -3,11 +3,335 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-21 22:45 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-22 17:58 UTC.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 22:45:08 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 17:58:55 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>UK Labour Party confirms member data ‘accessed’ in cyber incident</title>
+<link>https://therecord.media/uk-labor-party-data-breach</link>
+<guid isPermaLink="false">3e9c6ee4d1003fd50c273a107efea8848affdaab</guid>
+<pubDate>Tue, 22 Dec 2026 17:39:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/uk-labor-party-data-breach">The Record</source>
+<description>[The Record] In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.</description>
+</item>
+<item>
+<title>Hackers Accessed Data of 26.5 Million Yazio Users</title>
+<link>https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/</link>
+<guid isPermaLink="false">d583b6038702f60e042988bd781dbbff216ebc44</guid>
+<pubDate>Tue, 22 Dec 2026 16:33:51 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/">SecurityWeek</source>
+<description>[SecurityWeek] Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Vercel removes 9,100 malicious AI skills stealing Windows credentials</title>
+<link>https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/</link>
+<guid isPermaLink="false">b40b89471608640505aeefa37fe612b471f833fd</guid>
+<pubDate>Tue, 22 Dec 2026 16:32:08 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/">BleepingComputer</source>
+<description>[BleepingComputer] Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]</description>
+</item>
+<item>
+<title>UK PM tells ministers to move faster on cyber defense as AI risk accelerates</title>
+<link>https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development</link>
+<guid isPermaLink="false">dfc21351ab94020f4be942d7c2c1023eb615b5d7</guid>
+<pubDate>Tue, 22 Dec 2026 16:20:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development">The Record</source>
+<description>[The Record] Prime Minister Andy Burnham told the new Cabinet Committee on Artificial Intelligence that the government must work faster to respond to developments in cyberthreats from AI.</description>
+</item>
+<item>
+<title>USPS confirms cyberattack after 'The Cabal' claims data theft</title>
+<link>https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/</link>
+<guid isPermaLink="false">cd20216b17a8f3afa00b0b8e06b9f651fbab072c</guid>
+<pubDate>Tue, 22 Dec 2026 15:36:47 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/">BleepingComputer</source>
+<description>[BleepingComputer] The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]</description>
+</item>
+<item>
+<title>USPS says it contained cyberattack after finding suspicious activity on servers</title>
+<link>https://therecord.media/usps-contained-cyberattack-after-suspicious-activity</link>
+<guid isPermaLink="false">e492fc310c7cfb06a55a816036ee30a7863a7aad</guid>
+<pubDate>Tue, 22 Dec 2026 15:30:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/usps-contained-cyberattack-after-suspicious-activity">The Record</source>
+<description>[The Record] After discovering the hackers in USPS systems, they “took appropriate steps to investigate, contain, and remediate the activity.”</description>
+</item>
+<item>
+<title>[!] Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</title>
+<link>https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html</link>
+<guid isPermaLink="false">7633dadf49bd05607f07515745dbeb077ed6bd6a</guid>
+<pubDate>Tue, 22 Dec 2026 14:53:38 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html">The Hacker News</source>
+<description>[The Hacker News] Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The</description>
+</item>
+<item>
+<title>Game Over: Continue?</title>
+<link>https://www.securityweek.com/game-over-continue/</link>
+<guid isPermaLink="false">9a6c310785a20a68ffc11f179b5d7f2adfff2d97</guid>
+<pubDate>Tue, 22 Dec 2026 14:30:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/game-over-continue/">SecurityWeek</source>
+<description>[SecurityWeek] Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Suspected cyberattack disrupts major Russian pharmacy chains</title>
+<link>https://therecord.media/russia-pharmacies-cyberattack-outage</link>
+<guid isPermaLink="false">57db85a035fa33df550dec28ff3638793553a890</guid>
+<pubDate>Tue, 22 Dec 2026 14:15:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/russia-pharmacies-cyberattack-outage">The Record</source>
+<description>[The Record] Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.</description>
+</item>
+<item>
+<title>XSS golfing with AI</title>
+<link>https://portswigger.net/research/xss-golfing-with-ai</link>
+<guid isPermaLink="false">587f7b086002f8b564eb4cbaca97ff1af88faef2</guid>
+<pubDate>Tue, 22 Dec 2026 13:55:03 +0000</pubDate>
+<category>Red Team &amp; Offensive</category>
+<source url="https://portswigger.net/research/xss-golfing-with-ai">PortSwigger Research</source>
+<description>[PortSwigger Research] In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector</description>
+</item>
+<item>
+<title>OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code</title>
+<link>https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/</link>
+<guid isPermaLink="false">200ffef03073180a2a4d762b163112ae35e4b65c</guid>
+<pubDate>Tue, 22 Dec 2026 13:47:29 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/">SecurityWeek</source>
+<description>[SecurityWeek] GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks</title>
+<link>https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/</link>
+<guid isPermaLink="false">ae9e78a3b0496f4ad7de80f857c0fc2cff5229d9</guid>
+<pubDate>Tue, 22 Dec 2026 13:33:46 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/">SecurityWeek</source>
+<description>[SecurityWeek] The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>[!] 1 Million Email Addresses Exposed in Nestle Data Breach</title>
+<link>https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/</link>
+<guid isPermaLink="false">171d0e0e1887c5b0b663698ad4b23257c78fcbf8</guid>
+<pubDate>Tue, 22 Dec 2026 12:26:58 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/">SecurityWeek</source>
+<description>[SecurityWeek] A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>AI agents used in hacking campaign targeting US, European defense industries</title>
+<link>https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies</link>
+<guid isPermaLink="false">c13c539a86230e3aa81ba945a86d971c1c21216c</guid>
+<pubDate>Tue, 22 Dec 2026 12:19:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies">The Record</source>
+<description>[The Record] In a report published Monday, cybersecurity firm Hunt.io said it had discovered evidence of an operation in which AI agents were used to identify potential victims, exploit security vulnerabilities, assess the success of attacks and determine their next steps, often without human intervention.</description>
+</item>
+<item>
+<title>Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners</title>
+<link>https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/</link>
+<guid isPermaLink="false">7a0b33dbb76eeb2170a2e9dd738733ef0b46c17f</guid>
+<pubDate>Tue, 22 Dec 2026 12:18:55 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/">SecurityWeek</source>
+<description>[SecurityWeek] AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Archetyp dark web marketplace admin gets nine years in prison</title>
+<link>https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/</link>
+<guid isPermaLink="false">34a0837d72dfcff9d313148d295dc39bc2798299</guid>
+<pubDate>Tue, 22 Dec 2026 12:17:34 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/">BleepingComputer</source>
+<description>[BleepingComputer] The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]</description>
+</item>
+<item>
+<title>Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities</title>
+<link>https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html</link>
+<guid isPermaLink="false">8823f98bd34d121b327fa987ab62d2c9a5c167c1</guid>
+<pubDate>Tue, 22 Dec 2026 12:01:04 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html">The Hacker News</source>
+<description>[The Hacker News] Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. "Like previous models, Opus 5.6 and Sonnet 5.6</description>
+</item>
+<item>
+<title>Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym</title>
+<link>https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html</link>
+<guid isPermaLink="false">1d74cd32766aafa27e15c85513f86869ce0873b6</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html">The Hacker News</source>
+<description>[The Hacker News] Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.</description>
+</item>
+<item>
+<title>US Charges Two Suspected ShinyHunters Hackers Held in France</title>
+<link>https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/</link>
+<guid isPermaLink="false">e951a1f6d81af9693c843331c619c53b96532199</guid>
+<pubDate>Tue, 22 Dec 2026 11:52:33 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/">SecurityWeek</source>
+<description>[SecurityWeek] Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Ivanti shuts down ITSM cloud services after AI-driven cyberattack</title>
+<link>https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/</link>
+<guid isPermaLink="false">5c9dde347603a288f32247aec8761ea3d1cd3a7c</guid>
+<pubDate>Tue, 22 Dec 2026 11:11:31 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/">BleepingComputer</source>
+<description>[BleepingComputer] Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]</description>
+</item>
+<item>
+<title>Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense</title>
+<link>https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/</link>
+<guid isPermaLink="false">dd429f889004e564bbfb3812615d09dbae3bdb0f</guid>
+<pubDate>Tue, 22 Dec 2026 10:50:26 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/">SecurityWeek</source>
+<description>[SecurityWeek] Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>[!] Apple patches MobileBackup zero-day flaw exploited in attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/</link>
+<guid isPermaLink="false">21bd7aa4c1f711306a61f1300474e3739239c669</guid>
+<pubDate>Tue, 22 Dec 2026 10:05:05 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/">BleepingComputer</source>
+<description>[BleepingComputer] Apple has released security updates to fix a high-severity zero-day flaw exploited in "extremely sophisticated" targeted attacks against iOS devices. [...]</description>
+</item>
+<item>
+<title>US charges ShinyHunters members with operating BreachForums hacker forum</title>
+<link>https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/</link>
+<guid isPermaLink="false">d036d4c5678e5c395d66b2c326e52c49939f556f</guid>
+<pubDate>Tue, 22 Dec 2026 09:01:11 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/">BleepingComputer</source>
+<description>[BleepingComputer] The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]</description>
+</item>
+<item>
+<title>[!] OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access</title>
+<link>https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html</link>
+<guid isPermaLink="false">6897a54dd161ef7d53341104994cf5e50c9ff3a3</guid>
+<pubDate>Tue, 22 Dec 2026 08:51:20 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html">The Hacker News</source>
+<description>[The Hacker News] OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard</description>
+</item>
+<item>
+<title>How I taught a fly to detect vishing emails</title>
+<link>https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/</link>
+<guid isPermaLink="false">378fc869fcb12a021a97834491ec77fc0da2a567</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:17 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/">Securelist (Kaspersky)</source>
+<description>[Securelist (Kaspersky)] A Kaspersky expert has built an algorithm that detects TOAD attacks using the Drosophila connectome. We're testing whether a neural map of a fly's brain can spot vishing.</description>
+</item>
+<item>
+<title>Where Cybercrime Scam Money Goes: From Fake Ads to Spy Ring</title>
+<link>https://www.huntress.com/blog/declassified-apac-follow-the-money</link>
+<guid isPermaLink="false">6acf3eb86a5bc88c4194219e6fcabc5de1770c6c</guid>
+<pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://www.huntress.com/blog/declassified-apac-follow-the-money">Huntress Blog</source>
+<description>[Huntress Blog] A fake JB Hi-Fi ad, a $30 robot puppy and a Russian spy ring show how cybercrime scam money moves across borders. See where it goes and how to cut it off.</description>
+</item>
+<item>
+<title>U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies</title>
+<link>https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html</link>
+<guid isPermaLink="false">bc872b7ed5670eada967e1e63f72c99a53ccb884</guid>
+<pubDate>Tue, 22 Dec 2026 07:33:08 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html">The Hacker News</source>
+<description>[The Hacker News] The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two</description>
+</item>
+<item>
+<title>1.1.1.1 Leaves Belgium: What About Your IoT Devices&amp;#x3f;, (Tue, Dec 22nd)</title>
+<link>https://isc.sans.edu/diary/rss/33648</link>
+<guid isPermaLink="false">95d00e6606e807f44b8bb2a4546f4333dc053172</guid>
+<pubDate>Tue, 22 Dec 2026 06:48:16 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://isc.sans.edu/diary/rss/33648">SANS Internet Storm Center</source>
+<description>[SANS Internet Storm Center] Being based in Belgium, I&amp;#;x26;#;39;m directly affected by the latest "belgian joke": Merely blocking a critical internet resource. From January 9, 2027, Cloudflare's public resolver (1.1.1.1) will stop giving valid answers to Belgian IP addresses[1]. The cutoff was first announced for January 2, then postponed by one week to give users (and sysadmins) more time to prepare, due to the Christmas break that started in Belgium. Many articles still mention the old date. On a laptop, changing the…</description>
+</item>
+<item>
+<title>[!] Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks</title>
+<link>https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html</link>
+<guid isPermaLink="false">faf1780da4d82ad2e6e9f2b1489ed38d4edc2195</guid>
+<pubDate>Tue, 22 Dec 2026 02:39:40 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">The Hacker News</source>
+<description>[The Hacker News] Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting</description>
+</item>
+<item>
+<title>Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</title>
+<link>https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html</link>
+<guid isPermaLink="false">abccb1d5f0ad87de0fa5cb3338d3747fa11352b1</guid>
+<pubDate>Tue, 22 Dec 2026 02:28:11 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html">The Hacker News</source>
+<description>[The Hacker News] Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. "The activity involved unauthorized access and use of application credentials used to access</description>
+</item>
+<item>
+<title>ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants</title>
+<link>https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html</link>
+<guid isPermaLink="false">42169fa881ffab7e430dc99c550640df6cb03a95</guid>
+<pubDate>Tue, 22 Dec 2026 02:26:28 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html">The Hacker News</source>
+<description>[The Hacker News] Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of "unauthorized abuse" of customer application secrets. "As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity," Click said in an alert. "We are treating this matter as a high priority and are working</description>
+</item>
+<item>
+<title>ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)</title>
+<link>https://isc.sans.edu/diary/rss/33646</link>
+<guid isPermaLink="false">012d6d54ebf415e2d3d005f42a2dd8c202169200</guid>
+<pubDate>Tue, 22 Dec 2026 02:00:02 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://isc.sans.edu/diary/rss/33646">SANS Internet Storm Center</source>
+<description>[SANS Internet Storm Center] </description>
+</item>
+<item>
+<title>Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX</title>
+<link>https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/</link>
+<guid isPermaLink="false">73a337aa08c2bcc8a9a79dfbdc606a23044e7f48</guid>
+<pubDate>Tue, 22 Dec 2026 02:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/">Microsoft Security Blog</source>
+<description>[Microsoft Security Blog] Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog .</description>
+</item>
+<item>
+<title>AI Auditors Are Training Up to Find Proof of Governance In Action</title>
+<link>https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement</link>
+<guid isPermaLink="false">cf3c713a18ac3a2c38f93abfb30d52bf171802f1</guid>
+<pubDate>Mon, 21 Dec 2026 23:18:38 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement">Dark Reading</source>
+<description>[Dark Reading] A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.</description>
+</item>
+<item>
+<title>Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
+<link>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</link>
+<guid isPermaLink="false">595e0c4c4c867dee3a1790a71e7420cb005b524a</guid>
+<pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/">Krebs on Security</source>
+<description>[Krebs on Security] The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.</description>
+</item>
+<item>
+<title>[!] Yazio data breach exposes personal data of 26.5 million users</title>
+<link>https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/</link>
+<guid isPermaLink="false">3b27e6fce4fea9467cfae71b057885779465a8a9</guid>
+<pubDate>Mon, 21 Dec 2026 23:00:16 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/">BleepingComputer</source>
+<description>[BleepingComputer] Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]</description>
+</item>
 <item>
 <title>Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks</title>
 <link>https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/</link>
@@ -1033,330 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/">BleepingComputer</source>
 <description>[BleepingComputer] Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]</description>
-</item>
-<item>
-<title>Pour one out for our incident response friends</title>
-<link>https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/</link>
-<guid isPermaLink="false">be4189bbd7504d3ff7dd66a10483cd2abb4afe21</guid>
-<pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/">Cisco Talos</source>
-<description>[Cisco Talos] In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.</description>
-</item>
-<item>
-<title>[!] ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories</title>
-<link>https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html</link>
-<guid isPermaLink="false">dc804eb1f524e344b17b612fc84b0d8fbee895cf</guid>
-<pubDate>Thu, 17 Dec 2026 18:55:47 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html">The Hacker News</source>
-<description>[The Hacker News] How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.</description>
-</item>
-<item>
-<title>PHP Security Updates Resolve Critical Code Execution Vulnerabilities</title>
-<link>https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/</link>
-<guid isPermaLink="false">e95a7c32f9438f18ad1d65caa3fe15c1cd50f71d</guid>
-<pubDate>Thu, 17 Dec 2026 18:35:51 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/">SecurityWeek</source>
-<description>[SecurityWeek] The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Canada’s Alberta province says citizen data stolen during cyberattack</title>
-<link>https://therecord.media/canada-alberta-cyberattack-data</link>
-<guid isPermaLink="false">1fb003b9e78fd3a0fab87425dcb2cf22015f150d</guid>
-<pubDate>Thu, 17 Dec 2026 17:45:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/canada-alberta-cyberattack-data">The Record</source>
-<description>[The Record] More than five million residents of Canada’s Alberta province were warned on Wednesday evening of a cyberattack on the local government that exposed personal information.</description>
-</item>
-<item>
-<title>Germany sends Android device alerts to Keenadu malware victims</title>
-<link>https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/</link>
-<guid isPermaLink="false">099115c88672f3f058b6c349d1c65d60d6eb40df</guid>
-<pubDate>Thu, 17 Dec 2026 17:32:37 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/">BleepingComputer</source>
-<description>[BleepingComputer] Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]</description>
-</item>
-<item>
-<title>[!] PHP fixes two critical RCE flaws in Apache mod_php</title>
-<link>https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/</link>
-<guid isPermaLink="false">4c405e0a3b38b9bd0a224b1b1454de5f8ca9461f</guid>
-<pubDate>Thu, 17 Dec 2026 16:38:25 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/">BleepingComputer</source>
-<description>[BleepingComputer] The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]</description>
-</item>
-<item>
-<title>FTC seeks $1 billion Google settlement over children’s Gemini privacy</title>
-<link>https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/</link>
-<guid isPermaLink="false">9620e9e43540e5d530d4a14b3c9fd12ff554b572</guid>
-<pubDate>Thu, 17 Dec 2026 15:29:51 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/">BleepingComputer</source>
-<description>[BleepingComputer] The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]</description>
-</item>
-<item>
-<title>[!] Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat</title>
-<link>https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat</link>
-<guid isPermaLink="false">7840e2cef672d596c18cfb9c587f11393c7050c5</guid>
-<pubDate>Thu, 17 Dec 2026 15:16:35 +0000</pubDate>
-<category>Red Team &amp; Offensive</category>
-<source url="https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat">Rapid7 Blog</source>
-<description>[Rapid7 Blog] Trevor O'Donnal is Vector Command Pod 2 Lead at Rapid7. When the NemesIIS vulnerability was disclosed overnight on December 9, security leaders worldwide woke up to a worst-case scenario. A single, specially crafted request to a public-facing Microsoft IIS web server gave attackers trivial remote code execution. Within hours, threat actors were using AI to weaponize exploits at scale. For CISOs and security executives, the immediate challenge was resource paralysis. Most organizations know…</description>
-</item>
-<item>
-<title>NemesIIS exploitation: From reconnaissance to ransomware</title>
-<link>https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/</link>
-<guid isPermaLink="false">0a2deefea7204723ca72ca6f34e2fccb0109ea06</guid>
-<pubDate>Thu, 17 Dec 2026 15:01:11 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/">BleepingComputer</source>
-<description>[BleepingComputer] NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitation. [...]</description>
-</item>
-<item>
-<title>Everyday Pests in the Huntress Tragic Quadrant | Huntress</title>
-<link>https://www.huntress.com/blog/tragic-quadrant-everyday-pests</link>
-<guid isPermaLink="false">c50bf02f0a5f14fa0e164cd07e71e767ef322651</guid>
-<pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://www.huntress.com/blog/tragic-quadrant-everyday-pests">Huntress Blog</source>
-<description>[Huntress Blog] Exposed edge devices, ClickFix, and malicious attachments sit in the Tragic Quadrant's Everyday Pests corner. See the data and how to squash them early.</description>
-</item>
-<item>
-<title>House votes to extend powerful surveillance law, but faces obstacles in Senate</title>
-<link>https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate</link>
-<guid isPermaLink="false">eb8595599a0a33414a826ec764af5e0cc625c0ce</guid>
-<pubDate>Thu, 17 Dec 2026 14:59:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate">The Record</source>
-<description>[The Record] The six-month reauthorization of Section 702 of the Foreign Intelligence Surveillance Act (FISA) cleared the chamber in a 333-88 vote, teeing up a major test for the Democrat-controlled Congress next year.</description>
-</item>
-<item>
-<title>[!] PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module</title>
-<link>https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html</link>
-<guid isPermaLink="false">a82e564db209e945f641c3edc275f49c9e378bbb</guid>
-<pubDate>Thu, 17 Dec 2026 14:55:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html">The Hacker News</source>
-<description>[The Hacker News] The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been</description>
-</item>
-<item>
-<title>[!] AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment</title>
-<link>https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html</link>
-<guid isPermaLink="false">d5942b39bff049f3b00debce38457f168bf97aa5</guid>
-<pubDate>Thu, 17 Dec 2026 14:49:19 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html">The Hacker News</source>
-<description>[The Hacker News] Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills,</description>
-</item>
-<item>
-<title>Redis Development Systems Hacked, Customer Data Exposed</title>
-<link>https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/</link>
-<guid isPermaLink="false">1e88b1c5260a8131f351740d8a43103f61b1185c</guid>
-<pubDate>Thu, 17 Dec 2026 14:41:17 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/">SecurityWeek</source>
-<description>[SecurityWeek] A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Your 2027 Security Priorities: A Plan for the First 90 Days</title>
-<link>https://www.rapid7.com/blog/post/it-2027-security-priorities-first-90-days</link>
-<guid isPermaLink="false">b29699afd17d645d62a4fcb27b536c135041576b</guid>
-<pubDate>Thu, 17 Dec 2026 14:32:53 +0000</pubDate>
-<category>Red Team &amp; Offensive</category>
-<source url="https://www.rapid7.com/blog/post/it-2027-security-priorities-first-90-days">Rapid7 Blog</source>
-<description>[Rapid7 Blog] Your team may be responsible for controlling AI access, investigating suspicious activity, and fixing exposures, while the authority to approve changes sits elsewhere in the business. Making progress in the first quarter means getting the right people involved, agreeing what they can deliver, and deciding how you’ll test whether it works. In Rapid7’s 2027 Security Predictions webinar , now viewable on-demand, our experts explore how AI autonomy, attacker behavior, and faster vulnerability…</description>
-</item>
-<item>
-<title>Google agrees to $1 billion fine for requiring AI search for children</title>
-<link>https://therecord.media/google-ai-overview-ftc</link>
-<guid isPermaLink="false">b386514133bf9aeb72f5938ec7b1b54f62c3faa6</guid>
-<pubDate>Thu, 17 Dec 2026 14:30:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/google-ai-overview-ftc">The Record</source>
-<description>[The Record] Google will pay $1 billion and will no longer require schools to use a version of its search engine featuring artificial intelligence as part of a settlement with the Federal Trade Commission.</description>
-</item>
-<item>
-<title>Threat landscape for industrial automation systems. Q3 2026</title>
-<link>https://securelist.com/industrial-threat-report-q3-2026/122383/</link>
-<guid isPermaLink="false">29b7117d46f79b2ff17a55e26854103c0c1d5c98</guid>
-<pubDate>Thu, 17 Dec 2026 14:28:47 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://securelist.com/industrial-threat-report-q3-2026/122383/">Securelist (Kaspersky)</source>
-<description>[Securelist (Kaspersky)] The report contains Q3 2026 statistics on threats blocked on ICS computer, including spyware, ransomware, miners, viruses, worms, and phishing.</description>
-</item>
-<item>
-<title>Suspected Chinese hackers use Telegram to target organization in Belarus</title>
-<link>https://therecord.media/belarus-silver-fox-china-malware</link>
-<guid isPermaLink="false">20121af2d2fe63d04611209be23b71a895ef782a</guid>
-<pubDate>Thu, 17 Dec 2026 14:28:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/belarus-silver-fox-china-malware">The Record</source>
-<description>[The Record] Researchers say it appears that the China-linked, financially motivated group known as Silver Fox has expanded its footprint beyond Asia.</description>
-</item>
-<item>
-<title>Hackers now exploit max-severity SAP NetWeaver flaw in attacks</title>
-<link>https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/</link>
-<guid isPermaLink="false">4c83a0ad4a3da12a49a5e1dad215e69229aa2d45</guid>
-<pubDate>Thu, 17 Dec 2026 14:27:54 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/">BleepingComputer</source>
-<description>[BleepingComputer] Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]</description>
-</item>
-<item>
-<title>AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical</title>
-<link>https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html</link>
-<guid isPermaLink="false">f585c5791cb60ecd2f126948ec9e0054ba5fe533</guid>
-<pubDate>Thu, 17 Dec 2026 14:24:20 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html">The Hacker News</source>
-<description>[The Hacker News] A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are</description>
-</item>
-<item>
-<title>[!] Italian luxury fashion houses investigating suspected ransomware attacks</title>
-<link>https://therecord.media/italy-fashion-ransomware-cyberattacks</link>
-<guid isPermaLink="false">83d6fe601a0834a0191603ecd22b90d1382339ac</guid>
-<pubDate>Thu, 17 Dec 2026 14:15:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/italy-fashion-ransomware-cyberattacks">The Record</source>
-<description>[The Record] Italian luxury fashion houses Brunello Cucinelli and Loro Piana said they are investigating suspected cyberattacks after a ransomware group claimed to have stolen data from four major brands and demanded a combined $1.55 million ransom.</description>
-</item>
-<item>
-<title>macOS 27.3 Adds Granular Privacy Controls | Huntress</title>
-<link>https://www.huntress.com/blog/macos-tcc-privacy-controls</link>
-<guid isPermaLink="false">50bb3b91af51cc8fe57339c4ee18f08a254011a5</guid>
-<pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://www.huntress.com/blog/macos-tcc-privacy-controls">Huntress Blog</source>
-<description>[Huntress Blog] macOS 27.3 adds granular Full Disk Access and app-control permissions. Learn what changes for users and developers, and how to prepare.</description>
-</item>
-<item>
-<title>What damage can you do with response header injection?</title>
-<link>https://portswigger.net/research/response-header-injection</link>
-<guid isPermaLink="false">e69a7956ec857e024480a22df2b3a652a2c5eb9c</guid>
-<pubDate>Thu, 17 Dec 2026 13:56:31 +0000</pubDate>
-<category>Red Team &amp; Offensive</category>
-<source url="https://portswigger.net/research/response-header-injection">PortSwigger Research</source>
-<description>[PortSwigger Research] A response header injection is often written off as a low-impact bug. In this post I'll show how a single injected header can silently exfiltrate secrets, poison the browser cache, fix sessions, plant</description>
-</item>
-<item>
-<title>Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests</title>
-<link>https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html</link>
-<guid isPermaLink="false">7df030751b5ec4884d8aaa7a40fb025a8a278d6e</guid>
-<pubDate>Thu, 17 Dec 2026 13:51:19 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html">The Hacker News</source>
-<description>[The Hacker News] A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells</description>
-</item>
-<item>
-<title>TikTok fined $2 bilion in Europe over addictive design</title>
-<link>https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/</link>
-<guid isPermaLink="false">6183de788c54d1c264c27b4bdb4dc15f55c230ef</guid>
-<pubDate>Thu, 17 Dec 2026 13:24:48 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/">BleepingComputer</source>
-<description>[BleepingComputer] The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]</description>
-</item>
-<item>
-<title>Germany commandeers Android malware to alert victims to device infections</title>
-<link>https://therecord.media/germany-android-malware-infection</link>
-<guid isPermaLink="false">ea27dcd337a514274b7d9776332be83be85ea395</guid>
-<pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/germany-android-malware-infection">The Record</source>
-<description>[The Record] Germany’s cybersecurity agency has commandeered the command-and-control infrastructure for a strain of malware that comes pre-installed on cheap Android tablets to send a pop-up warning owners that their devices are infected.</description>
-</item>
-<item>
-<title>Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers</title>
-<link>https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html</link>
-<guid isPermaLink="false">f0b359787748b7df350830891729436fb3fedce8</guid>
-<pubDate>Thu, 17 Dec 2026 12:57:41 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html">The Hacker News</source>
-<description>[The Hacker News] Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). "It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap," Reflectiz security researcher Or Sahar said. "The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.</description>
-</item>
-<item>
-<title>[!] When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027</title>
-<link>https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html</link>
-<guid isPermaLink="false">09daa46bdf04485bef93f48470d6159a1a05c560</guid>
-<pubDate>Thu, 17 Dec 2026 12:40:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html">The Hacker News</source>
-<description>[The Hacker News] AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. On December 9, CISA added six vulnerabilities to its Known Exploited Vulnerabilities Catalog based on evidence of</description>
-</item>
-<item>
-<title>US Justice Department Reportedly Hacked via NemesIIS Vulnerability</title>
-<link>https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/</link>
-<guid isPermaLink="false">f89e7bac59e6afbd6158cea8f650c229098cb5a0</guid>
-<pubDate>Thu, 17 Dec 2026 12:34:51 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/">SecurityWeek</source>
-<description>[SecurityWeek] Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Microsoft: Users may need to reinstall Windows to fix update failures</title>
-<link>https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/</link>
-<guid isPermaLink="false">d38ef773975dc9b698c33056886af3201f8d9441</guid>
-<pubDate>Thu, 17 Dec 2026 12:21:42 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/">BleepingComputer</source>
-<description>[BleepingComputer] Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]</description>
-</item>
-<item>
-<title>New Cryptanalytic Results Against ECC</title>
-<link>https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html</link>
-<guid isPermaLink="false">b045834b51032085d200094a967c52632b619c01</guid>
-<pubDate>Thu, 17 Dec 2026 12:06:30 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html">Schneier on Security</source>
-<description>[Schneier on Security] Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek’s comments : If this holds this is a huge result. The constant factor in Zhang’s attack from yesterday was sqrt(12), and at that bound the crossover point for this attack (where it starts beating Pollard’s rho) was impractical and past mainstream curve strength. At c=2,…</description>
-</item>
-<item>
-<title>Crebri Technologies ERP</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01</link>
-<guid isPermaLink="false">8ecefdaadebcb46990098d09c24c8220cf313f7e</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ERP 1 Vulnerability Weak Password Recovery Mechanism for Forgotten Password Background Critical Infrastructure Sectors: Critical Manufacturing Countries/Areas Deployed: Worldwide Company Headquarters Location: India…</description>
-</item>
-<item>
-<title>OFFIS DCMTK</title>
-<link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01</link>
-<guid isPermaLink="false">af3b7758fc0ff965df5f95957e106bd2160c83e6</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit &lt;3.6.9, &lt;3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131, CVE-2026-44031) CVSS Vendor Equipment v3 7.5 OFFIS DCMTK Toolkit 2 Vulnerabilities Out-of-bounds Read, Allocation of Resources Without Limits or Throttling Background Critical Infrastructure Sectors: Healthcare and…</description>
-</item>
-<item>
-<title>Oxford Instruments Imaris Viewer</title>
-<link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02</link>
-<guid isPermaLink="false">b33d40f4964bde35c19302c89a903f088d832c75</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer &lt;=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Vendor Equipment v3 7.8 Oxford Instruments Imaris Viewer 2 Vulnerabilities Access of Uninitialized Pointer, Out-of-bounds Read Background Critical Infrastructure Sectors: Healthcare and Public Health Countries/Areas…</description>
-</item>
-<item>
-<title>Inductive Automation Ignition</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03</link>
-<guid isPermaLink="false">43ee43aedf33a72d6d5bd4ce77ec97cd7e4b2fa4</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway &gt;=8.3.0|&lt;=8.3.10, 8.1 (CVE-2026-146833) CVSS Vendor Equipment v3 6.5 Inductive Automation Ignition Gateway 1 Vulnerability Incorrect Authorization Background Critical Infrastructure Sectors: Critical Manufacturing, Energy, Information Technology…</description>
-</item>
-<item>
-<title>Lantronix Inc. EDS5000</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05</link>
-<guid isPermaLink="false">cf263a2b329273602f70941737d7b479725aeee5</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05">CISA Advisories</source>
-<description>[CISA Advisories] View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS5000 Device Server Firmware &lt;2.3.0.1R1 (CVE-2026-147700) CVSS Vendor Equipment v3 7.4 Lantronix Inc. EDS5000 Device Server Firmware 1 Vulnerability Improper Link Resolution Before File Access ('Link Following') Background…</description>
 </item>
 </channel>
 </rss>
