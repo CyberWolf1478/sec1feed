@@ -1,13 +1,4 @@
 {
- "0653de52f6e26a8442701df2732ad864b283666c": {
-  "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-  "guid": "https://www.microsoft.com/en-us/security/blog/?p=151395",
-  "date": "2026-12-15T19:15:00+00:00",
-  "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026 appeared first on Microsoft Security Blog .",
-  "source": "Microsoft Security Blog",
-  "category": "Vulnerabilities & Advisories"
- },
  "418a75dd8232eeadd84239f146d66fb7e460bd01": {
   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
@@ -15,42 +6,6 @@
   "date": "2026-12-16T03:00:29+00:00",
   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not by exploiting novel \"zero-day\" vulnerabilities but by rapidly pinpointing where organizations have buried their infosec skeletons.",
   "source": "Krebs on Security",
-  "category": "Breaking News & Breaches"
- },
- "6ffc6b38cf172c4b089e15a4c8176cab9aa86a3c": {
-  "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-  "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-  "guid": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-  "date": "2026-12-15T20:53:52+00:00",
-  "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "44d51d4265d82579be1ee690315a98770af7948a": {
-  "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-  "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-  "guid": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-  "date": "2026-12-15T20:00:03+00:00",
-  "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "3c273fc18a9a8126b7584b3c814138b0160ab105": {
-  "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
-  "link": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
-  "guid": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
-  "date": "2026-12-15T19:31:00+00:00",
-  "summary": "U.S. prosecutors said Wu Huagang ran Laos Mobile, a company set up to offer internet access and proxy services to scam centers located in Myanmar.",
-  "source": "The Record",
-  "category": "Breaking News & Breaches"
- },
- "5707298eb35a862efb01f4eb274ed5c9081e6dbd": {
-  "title": "MetLife confirms cyberattack that exposed data on employee benefits portals",
-  "link": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-  "guid": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
-  "date": "2026-12-15T18:26:00+00:00",
-  "summary": "The New York City-based insurance giant told the Securities and Exchange Commission Tuesday that it took certain systems offline for several hours after discovering the incident, but those systems are now \u201coperational and stable.\u201d",
-  "source": "The Record",
   "category": "Breaking News & Breaches"
  },
  "8909b3729689f07f34ccaa969f65bfaf4661ce39": {
@@ -2635,6 +2590,98 @@
   "date": "2026-12-22T13:55:03+00:00",
   "summary": "In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector",
   "source": "PortSwigger Research",
+  "category": "Red Team & Offensive"
+ },
+ "e4d97b5a64f8826885e6ea3a59e75d37cafb3d70": {
+  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+  "guid": "/node/26002",
+  "date": "2026-12-22T12:00:00+00:00",
+  "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on\u2026",
+  "source": "CISA Advisories",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "3fcaab53756abed47b226f327dfcd66aa08eac1b": {
+  "title": "CISA KEV adds CVE-2026-138442: ServiceNow ServiceNow AI Platform",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+  "guid": "kev-CVE-2026-138442",
+  "date": "2026-12-22T00:00:00+00:00",
+  "summary": "ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability. ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (\u201cunsafe reflection\u201d) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see\u2026",
+  "force_hot": true,
+  "source": "CISA Known Exploited Vulnerabilities",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "e52607e2a288852d5a7ec8617ecdba1fb7c32c06": {
+  "title": "CISA KEV adds CVE-2026-145459: Apple iOS and iPadOS",
+  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+  "guid": "kev-CVE-2026-145459",
+  "date": "2026-12-22T00:00:00+00:00",
+  "summary": "Apple iOS and iPadOS: Apple iOS and iPadOS SQL Injection Vulnerability. Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product\u2026",
+  "force_hot": true,
+  "source": "CISA Known Exploited Vulnerabilities",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "2011bb0ebc6def17185aec2638d1c3555ac01a5d": {
+  "title": "German police investigate teen behind AI-built Prime Market drug platform",
+  "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+  "guid": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+  "date": "2026-12-22T18:50:58+00:00",
+  "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "b0131a4859cc532a8cbbf6ccdc21bb2f73306569": {
+  "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+  "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+  "guid": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+  "date": "2026-12-22T17:42:41+00:00",
+  "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
+ },
+ "4e3d83064b28391600588e9ba82e46b76ebb7aaa": {
+  "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+  "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+  "guid": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+  "date": "2026-12-22T17:31:20+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
+ },
+ "8f586e49341d874e150b46ad69158d43ff1f3af9": {
+  "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+  "link": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+  "guid": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+  "date": "2026-12-22T18:51:00+00:00",
+  "summary": "The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.",
+  "source": "The Record",
+  "category": "Breaking News & Breaches"
+ },
+ "a93e102c773ad9a3b1c11deba66e203fbd483632": {
+  "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+  "link": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+  "guid": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+  "date": "2026-12-22T18:14:00+00:00",
+  "summary": "At the heart of the complaint are the chat features central to Roblox\u2019s gameplay, which allow users to interact with other players.",
+  "source": "The Record",
+  "category": "Breaking News & Breaches"
+ },
+ "b872206fd0433ccc108068685ecd6aebdc0858c5": {
+  "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+  "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+  "guid": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+  "date": "2026-12-22T19:22:06+00:00",
+  "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+  "source": "Dark Reading",
+  "category": "Breaking News & Breaches"
+ },
+ "a6a8b234995545ba53a85582bf397ce18b858a2b": {
+  "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+  "link": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+  "guid": "blt8acb474602e575b3",
+  "date": "2026-12-22T17:17:56+00:00",
+  "summary": "Overview While performing continuous red-teaming exercises through Vector Command , Rapid7 Intelligence discovered three vulnerabilities in the ScanWorkX software: an unauthenticated deserialization leading to RCE, an unauthenticated arbitrary file write, and an unauthenticated directory read. Product description ScanWorkX is a barcode-driven warehouse solution to help facilitate production picking operations. Impact The main deserialization vulnerability allows for an unauthenticated attacker\u2026",
+  "source": "Rapid7 Blog",
   "category": "Red Team & Offensive"
  }
 }

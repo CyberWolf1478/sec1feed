@@ -3,11 +3,56 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-22 17:58 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-22 21:03 UTC.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 17:58:55 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 21:03:23 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[!] Zero-Click RCE Chain Opens Devices to Takeover via Google Messages</title>
+<link>https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages</link>
+<guid isPermaLink="false">b872206fd0433ccc108068685ecd6aebdc0858c5</guid>
+<pubDate>Tue, 22 Dec 2026 19:22:06 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages">Dark Reading</source>
+<description>[Dark Reading] A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.</description>
+</item>
+<item>
+<title>Guitar Center says 4.3 million had payment card info stolen during Black Friday breach</title>
+<link>https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach</link>
+<guid isPermaLink="false">8f586e49341d874e150b46ad69158d43ff1f3af9</guid>
+<pubDate>Tue, 22 Dec 2026 18:51:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach">The Record</source>
+<description>[The Record] The California-based company filed breach notifications in four states telling victims that it suffered a cyberattack on its e-commerce system on November 27. Most of the payment cards appeared to have already expired, according to notifications.</description>
+</item>
+<item>
+<title>German police investigate teen behind AI-built Prime Market drug platform</title>
+<link>https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/</link>
+<guid isPermaLink="false">2011bb0ebc6def17185aec2638d1c3555ac01a5d</guid>
+<pubDate>Tue, 22 Dec 2026 18:50:58 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/">BleepingComputer</source>
+<description>[BleepingComputer] German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]</description>
+</item>
+<item>
+<title>FTC sues Roblox, alleging it failed to protect children from predators</title>
+<link>https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children</link>
+<guid isPermaLink="false">a93e102c773ad9a3b1c11deba66e203fbd483632</guid>
+<pubDate>Tue, 22 Dec 2026 18:14:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children">The Record</source>
+<description>[The Record] At the heart of the complaint are the chat features central to Roblox’s gameplay, which allow users to interact with other players.</description>
+</item>
+<item>
+<title>Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes</title>
+<link>https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html</link>
+<guid isPermaLink="false">b0131a4859cc532a8cbbf6ccdc21bb2f73306569</guid>
+<pubDate>Tue, 22 Dec 2026 17:42:41 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html">The Hacker News</source>
+<description>[The Hacker News] The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or</description>
+</item>
 <item>
 <title>UK Labour Party confirms member data ‘accessed’ in cyber incident</title>
 <link>https://therecord.media/uk-labor-party-data-breach</link>
@@ -16,6 +61,24 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://therecord.media/uk-labor-party-data-breach">The Record</source>
 <description>[The Record] In an email to members seen by Recorded Future News, the party said some personal data belonging to Labour Party members and to supporters was compromised.</description>
+</item>
+<item>
+<title>New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA</title>
+<link>https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html</link>
+<guid isPermaLink="false">4e3d83064b28391600588e9ba82e46b76ebb7aaa</guid>
+<pubDate>Tue, 22 Dec 2026 17:31:20 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html">The Hacker News</source>
+<description>[The Hacker News] Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure</description>
+</item>
+<item>
+<title>[!] CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs</title>
+<link>https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx</link>
+<guid isPermaLink="false">a6a8b234995545ba53a85582bf397ce18b858a2b</guid>
+<pubDate>Tue, 22 Dec 2026 17:17:56 +0000</pubDate>
+<category>Red Team &amp; Offensive</category>
+<source url="https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx">Rapid7 Blog</source>
+<description>[Rapid7 Blog] Overview While performing continuous red-teaming exercises through Vector Command , Rapid7 Intelligence discovered three vulnerabilities in the ScanWorkX software: an unauthenticated deserialization leading to RCE, an unauthenticated arbitrary file write, and an unauthenticated directory read. Product description ScanWorkX is a barcode-driven warehouse solution to help facilitate production picking operations. Impact The main deserialization vulnerability allows for an unauthenticated attacker…</description>
 </item>
 <item>
 <title>Hackers Accessed Data of 26.5 Million Yazio Users</title>
@@ -171,6 +234,15 @@
 <description>[The Hacker News] Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation.</description>
 </item>
 <item>
+<title>[!] CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">e4d97b5a64f8826885e6ea3a59e75d37cafb3d70</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog">CISA Advisories</source>
+<description>[CISA Advisories] CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on…</description>
+</item>
+<item>
 <title>US Charges Two Suspected ShinyHunters Hackers Held in France</title>
 <link>https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/</link>
 <guid isPermaLink="false">e951a1f6d81af9693c843331c619c53b96532199</guid>
@@ -304,6 +376,24 @@
 <category>Vulnerabilities &amp; Advisories</category>
 <source url="https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/">Microsoft Security Blog</source>
 <description>[Microsoft Security Blog] Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog .</description>
+</item>
+<item>
+<title>[!] CISA KEV adds CVE-2026-138442: ServiceNow ServiceNow AI Platform</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-138442</link>
+<guid isPermaLink="false">3fcaab53756abed47b226f327dfcd66aa08eac1b</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-138442">CISA Known Exploited Vulnerabilities</source>
+<description>[CISA Known Exploited Vulnerabilities] ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability. ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see…</description>
+</item>
+<item>
+<title>[!] CISA KEV adds CVE-2026-145459: Apple iOS and iPadOS</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-145459</link>
+<guid isPermaLink="false">e52607e2a288852d5a7ec8617ecdba1fb7c32c06</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-145459">CISA Known Exploited Vulnerabilities</source>
+<description>[CISA Known Exploited Vulnerabilities] Apple iOS and iPadOS: Apple iOS and iPadOS SQL Injection Vulnerability. Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product…</description>
 </item>
 <item>
 <title>AI Auditors Are Training Up to Find Proof of Governance In Action</title>
@@ -1267,96 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html">The Hacker News</source>
 <description>[The Hacker News] ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. "</description>
-</item>
-<item>
-<title>ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)</title>
-<link>https://isc.sans.edu/diary/rss/33640</link>
-<guid isPermaLink="false">acf205766f61cb3fac5297e405059ed2de35abd4</guid>
-<pubDate>Fri, 18 Dec 2026 03:05:10 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://isc.sans.edu/diary/rss/33640">SANS Internet Storm Center</source>
-<description>[SANS Internet Storm Center] </description>
-</item>
-<item>
-<title>Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)</title>
-<link>https://isc.sans.edu/diary/rss/33636</link>
-<guid isPermaLink="false">231abe09ebeb70a08c4aadd285509ccdb8a1acfc</guid>
-<pubDate>Fri, 18 Dec 2026 01:04:20 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://isc.sans.edu/diary/rss/33636">SANS Internet Storm Center</source>
-<description>[SANS Internet Storm Center] If you have spent any time on the front lines of incident response or security operations, you already know how this routine plays out. A major vulnerability hits the news, and before you can get your morning coffee, your inbox and/or chat channels (or worse yet, your manager&amp;#;x26;#;39;s) are flooded with variations of the same message from senior leadership: "Saw this in the news: are we vulnerable? What are we doing about it?"</description>
-</item>
-<item>
-<title>LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다</title>
-<link>https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean</link>
-<guid isPermaLink="false">85e5cc2b88fd826fe33009ecfb477dd1533a58fd</guid>
-<pubDate>Thu, 17 Dec 2026 22:55:02 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean">Dark Reading</source>
-<description>[Dark Reading] 한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.</description>
-</item>
-<item>
-<title>LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다</title>
-<link>https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean</link>
-<guid isPermaLink="false">3818f5121552a717bd968c71618408fabf7e40bd</guid>
-<pubDate>Thu, 17 Dec 2026 22:55:02 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean">Dark Reading</source>
-<description>[Dark Reading] 한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.</description>
-</item>
-<item>
-<title>[!] Abbott Suffers 14M+ Data Breach &amp;amp; Class 1 Device Recall</title>
-<link>https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall</link>
-<guid isPermaLink="false">45b9ec9960f02c633b589eb7a4017ab5ebb50d44</guid>
-<pubDate>Thu, 17 Dec 2026 22:35:32 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall">Dark Reading</source>
-<description>[Dark Reading] The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.</description>
-</item>
-<item>
-<title>What We Missed: Chinese Code Found in Air Force's Platform One</title>
-<link>https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one</link>
-<guid isPermaLink="false">166f2de1005adfa4930321d32517ea09441334d5</guid>
-<pubDate>Thu, 17 Dec 2026 21:30:07 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one">Dark Reading</source>
-<description>[Dark Reading] In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.</description>
-</item>
-<item>
-<title>How Project Hyenas found a missing reference in ksmbd</title>
-<link>https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/</link>
-<guid isPermaLink="false">9445465d05ba155afda37ad73e51f342cf4548e2</guid>
-<pubDate>Thu, 17 Dec 2026 21:07:16 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/">Microsoft Security Blog</source>
-<description>[Microsoft Security Blog] Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog .</description>
-</item>
-<item>
-<title>[!] Booking.com warns of third-party breach exposing ID verification data</title>
-<link>https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/</link>
-<guid isPermaLink="false">03ae1b5cd9473d939bfcba065cac8595b3eef462</guid>
-<pubDate>Thu, 17 Dec 2026 20:19:23 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/">BleepingComputer</source>
-<description>[BleepingComputer] Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]</description>
-</item>
-<item>
-<title>Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say</title>
-<link>https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat</link>
-<guid isPermaLink="false">06bbc34dee48f38c5af4f4031cd3aecc0d56b67c</guid>
-<pubDate>Thu, 17 Dec 2026 19:33:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat">The Record</source>
-<description>[The Record] The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.</description>
-</item>
-<item>
-<title>Redis suffers security breach exposing customer database backups</title>
-<link>https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/</link>
-<guid isPermaLink="false">2dd4c3192c332eabb412d12582873621815816d8</guid>
-<pubDate>Thu, 17 Dec 2026 19:24:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/">BleepingComputer</source>
-<description>[BleepingComputer] Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]</description>
 </item>
 </channel>
 </rss>
