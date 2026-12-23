@@ -3,9 +3,9 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-23 17:54 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-23 20:55 UTC.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 17:54:59 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 20:55:07 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -18,6 +18,51 @@
 <description>[Dark Reading] </description>
 </item>
 <item>
+<title>Australian agencies pause online services over holidays to thwart hackers</title>
+<link>https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/</link>
+<guid isPermaLink="false">32a326985973d245ef3894d0eccbc88a571c5b93</guid>
+<pubDate>Wed, 23 Dec 2026 20:19:22 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/">BleepingComputer</source>
+<description>[BleepingComputer] Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]</description>
+</item>
+<item>
+<title>Carnegie Mellon, Duke Face AI-Assisted Cyberattacks</title>
+<link>https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks</link>
+<guid isPermaLink="false">5e71ec480592766deefbb54ca95525106ba10f41</guid>
+<pubDate>Wed, 23 Dec 2026 20:00:16 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks">Dark Reading</source>
+<description>[Dark Reading] The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.</description>
+</item>
+<item>
+<title>[!] City of Omaha confirms ransomware attack as states declare cyber emergencies</title>
+<link>https://therecord.media/omaha-cyberattack-ransomware-nebraska</link>
+<guid isPermaLink="false">0754c253199f9faef48017f30a3ba95fa28c90e6</guid>
+<pubDate>Wed, 23 Dec 2026 20:00:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/omaha-cyberattack-ransomware-nebraska">The Record</source>
+<description>[The Record] The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.</description>
+</item>
+<item>
+<title>Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner</title>
+<link>https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html</link>
+<guid isPermaLink="false">81ab2af2103da5703bfdb96c9b16cdb404c7c7cf</guid>
+<pubDate>Wed, 23 Dec 2026 19:36:16 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html">The Hacker News</source>
+<description>[The Hacker News] Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all</description>
+</item>
+<item>
+<title>W3C resets all account passwords after hackers breach its systems</title>
+<link>https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/</link>
+<guid isPermaLink="false">c14f20ea4642d6a0d495c734df167463206925ad</guid>
+<pubDate>Wed, 23 Dec 2026 18:33:14 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/">BleepingComputer</source>
+<description>[BleepingComputer] The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]</description>
+</item>
+<item>
 <title>DigiCert, Barnes &amp; Noble sites compromised to steal credit cards</title>
 <link>https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/</link>
 <guid isPermaLink="false">eddce57f8f85b865cd4245d16dfefa201404e8b3</guid>
@@ -25,6 +70,15 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/">BleepingComputer</source>
 <description>[BleepingComputer] Hackers compromised third-party scripts used by companies including DigiCert and Barnes &amp; Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]</description>
+</item>
+<item>
+<title>'SyncPress' Campaign Kicks Off WordPress Attackapalooza</title>
+<link>https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza</link>
+<guid isPermaLink="false">e6213f203961e8dad667c06d9308b4a8e83bc32e</guid>
+<pubDate>Wed, 23 Dec 2026 17:05:31 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza">Dark Reading</source>
+<description>[Dark Reading] A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.</description>
 </item>
 <item>
 <title>New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords</title>
@@ -153,6 +207,15 @@
 <description>[Schneier on Security] This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them. These are hypotheses: things that Claude is…</description>
 </item>
 <item>
+<title>[!] CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">d747beca02e51efdeeb670ecae04a7a6b3542acb</guid>
+<pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA Advisories</source>
+<description>[CISA Advisories] CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnerability CVE-2026-156441 Quantum CatDV Server Missing Authentication for Critical Function Vulnerability CVE-2026-156442 Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command…</description>
+</item>
+<item>
 <title>Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk</title>
 <link>https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/</link>
 <guid isPermaLink="false">4c719bcea8d0640612c5904790548420138f259d</guid>
@@ -243,6 +306,15 @@
 <description>[SecurityWeek] The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .</description>
 </item>
 <item>
+<title>Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</title>
+<link>https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/</link>
+<guid isPermaLink="false">4f3e0c4f8c04ffe3470d80401f5ae8ec5f58d7ed</guid>
+<pubDate>Wed, 23 Dec 2026 03:35:12 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/">Microsoft Security Blog</source>
+<description>[Microsoft Security Blog] Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover. The post Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access appeared first on Microsoft Security Blog .</description>
+</item>
+<item>
 <title>Defending against a critical JSON.parse vulnerability in Node.js</title>
 <link>https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/</link>
 <guid isPermaLink="false">5484c8c796ea25409e49729d89e720a6855ef331</guid>
@@ -259,6 +331,42 @@
 <category>Threat Intel &amp; Research</category>
 <source url="https://isc.sans.edu/diary/rss/33652">SANS Internet Storm Center</source>
 <description>[SANS Internet Storm Center] </description>
+</item>
+<item>
+<title>[!] CISA KEV adds CVE-2026-156442: Quantum CatDV</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-156442</link>
+<guid isPermaLink="false">847ac67f1ba6c9f8c254482a41b14f832582a6d6</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-156442">CISA Known Exploited Vulnerabilities</source>
+<description>[CISA Known Exploited Vulnerabilities] Quantum CatDV: Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability. Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in…</description>
+</item>
+<item>
+<title>[!] CISA KEV adds CVE-2026-156441: Quantum CatDV</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-156441</link>
+<guid isPermaLink="false">ce282f9ba5d03227a1a22e4abfd155de420b1616</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-156441">CISA Known Exploited Vulnerabilities</source>
+<description>[CISA Known Exploited Vulnerabilities] Quantum CatDV: Quantum CatDV Server Missing Authentication for Critical Function Vulnerability. Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements”…</description>
+</item>
+<item>
+<title>[!] CISA KEV adds CVE-2026-125615: Six Apart Movable Type</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-125615</link>
+<guid isPermaLink="false">63181b572c0f9282e3852a45a5d674c78bf36796</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-125615">CISA Known Exploited Vulnerabilities</source>
+<description>[CISA Known Exploited Vulnerabilities] Six Apart Movable Type: Six Apart Movable Type OS Command Injection Vulnerability. Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for…</description>
+</item>
+<item>
+<title>[!] CISA KEV adds CVE-2026-144980: Six Apart Movable Type</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-144980</link>
+<guid isPermaLink="false">0ed533392ec831854cb76132dcd33b504ca4b3a1</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-144980">CISA Known Exploited Vulnerabilities</source>
+<description>[CISA Known Exploited Vulnerabilities] Six Apart Movable Type: Six Apart Movable Type Observable Discrepancy Vulnerability. Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue…</description>
 </item>
 <item>
 <title>A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127</title>
@@ -1249,114 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/">BleepingComputer</source>
 <description>[BleepingComputer] Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]</description>
-</item>
-<item>
-<title>Friday Squid Blogging: Two Hours of Squid</title>
-<link>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html</link>
-<guid isPermaLink="false">61a0c8f013d1865cf1fb20bc79ee0d919c52f165</guid>
-<pubDate>Fri, 18 Dec 2026 22:03:46 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html">Schneier on Security</source>
-<description>[Schneier on Security] The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.</description>
-</item>
-<item>
-<title>Hackers Hit 2 Polish Energy Companies, Cause Disruption</title>
-<link>https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption</link>
-<guid isPermaLink="false">7174ad189a4027ebfa3eeb2a45cca4a294cf5ea9</guid>
-<pubDate>Fri, 18 Dec 2026 21:36:22 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption">Dark Reading</source>
-<description>[Dark Reading] Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.</description>
-</item>
-<item>
-<title>FreshBooks takes accounting platform offline after security threat</title>
-<link>https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/</link>
-<guid isPermaLink="false">96d4e41f6a10f0a7a98949d4a3ec353034f568ef</guid>
-<pubDate>Fri, 18 Dec 2026 21:11:31 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/">BleepingComputer</source>
-<description>[BleepingComputer] Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]</description>
-</item>
-<item>
-<title>Polish energy giants hit by cyberattacks disrupting gas station sales</title>
-<link>https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/</link>
-<guid isPermaLink="false">8e65929329f3caa99967bb8a51938cc321787349</guid>
-<pubDate>Fri, 18 Dec 2026 20:12:09 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/">BleepingComputer</source>
-<description>[BleepingComputer] Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]</description>
-</item>
-<item>
-<title>Side-channel attack could leak 1Password vault data to any site</title>
-<link>https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/</link>
-<guid isPermaLink="false">80944e86e4239b54062761152571d942086e1d1a</guid>
-<pubDate>Fri, 18 Dec 2026 19:54:51 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/">BleepingComputer</source>
-<description>[BleepingComputer] A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]</description>
-</item>
-<item>
-<title>[!] Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack</title>
-<link>https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack</link>
-<guid isPermaLink="false">60eaf6ccf8c83ea71d00ee02db1108901f794776</guid>
-<pubDate>Fri, 18 Dec 2026 18:38:26 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack">Dark Reading</source>
-<description>[Dark Reading] Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.</description>
-</item>
-<item>
-<title>Italy passes social media bill for young teens, joining wave of countries banning access</title>
-<link>https://therecord.media/italy-social-media-ban-children</link>
-<guid isPermaLink="false">842f889b3c367a9fdb0a67306465c9b92317b73c</guid>
-<pubDate>Fri, 18 Dec 2026 18:32:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/italy-social-media-ban-children">The Record</source>
-<description>[The Record] Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.</description>
-</item>
-<item>
-<title>New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks</title>
-<link>https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html</link>
-<guid isPermaLink="false">3f7cfb7c7d371236277dbea9f91624c176076197</guid>
-<pubDate>Fri, 18 Dec 2026 17:45:31 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html">The Hacker News</source>
-<description>[The Hacker News] ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. "SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory," Elastic Security Labs researchers Daniel Stepanic and Jia</description>
-</item>
-<item>
-<title>[!] Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</title>
-<link>https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html</link>
-<guid isPermaLink="false">76687b0fff96a88735dbd1cea15cc4648d1c0e20</guid>
-<pubDate>Fri, 18 Dec 2026 17:44:35 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html">The Hacker News</source>
-<description>[The Hacker News] Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and</description>
-</item>
-<item>
-<title>Accelerating the transition to stronger cryptography</title>
-<link>https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/</link>
-<guid isPermaLink="false">a13e807d1ed83f6b8f5562d815e0129a29839f8c</guid>
-<pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/">Microsoft Security Blog</source>
-<description>[Microsoft Security Blog] The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced. The post Accelerating the transition to stronger cryptography appeared first on Microsoft Security Blog .</description>
-</item>
-<item>
-<title>MDASH helps teams strengthen cryptography in source code</title>
-<link>https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/</link>
-<guid isPermaLink="false">8f40ba99844ebb4bbc49649ec81033ff23d65d42</guid>
-<pubDate>Fri, 18 Dec 2026 17:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/">Microsoft Security Blog</source>
-<description>[Microsoft Security Blog] New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography. The post MDASH helps teams strengthen cryptography in source code appeared first on Microsoft Security Blog .</description>
-</item>
-<item>
-<title>British tax agency was hacked and never told 8.5 million people their data was stolen</title>
-<link>https://therecord.media/british-tax-agency-hacked-and-never-told-victims</link>
-<guid isPermaLink="false">92642746f4c04ccb6fe27ac1ad4ab34b9e4929e9</guid>
-<pubDate>Fri, 18 Dec 2026 15:22:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/british-tax-agency-hacked-and-never-told-victims">The Record</source>
-<description>[The Record] The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.</description>
 </item>
 </channel>
 </rss>
