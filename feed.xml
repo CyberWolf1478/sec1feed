@@ -3,9 +3,9 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-23 20:55 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-24 17:46 UTC.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 20:55:07 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 17:46:28 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -16,6 +16,249 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats">Dark Reading</source>
 <description>[Dark Reading] </description>
+</item>
+<item>
+<title>PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers</title>
+<link>https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html</link>
+<guid isPermaLink="false">c56c5ab286a00876bcf95f4453ace37fb16767a1</guid>
+<pubDate>Thu, 24 Dec 2026 16:02:30 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html">The Hacker News</source>
+<description>[The Hacker News] PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of "complex AI-generated multi-step attacks" that are being developed and used against NG/MF servers as part of "targeted exploitation" efforts, citing information</description>
+</item>
+<item>
+<title>Pentagon turns to private sector to bolster offensive cyber capabilities</title>
+<link>https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking</link>
+<guid isPermaLink="false">ebb75d44fa760a2f1b285be8a2729bd5aa4b96d7</guid>
+<pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking">The Record</source>
+<description>[The Record] The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.</description>
+</item>
+<item>
+<title>The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting</title>
+<link>https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting</link>
+<guid isPermaLink="false">fa02de0bf3ed1d573ed875d02f47a6f76b97697e</guid>
+<pubDate>Thu, 24 Dec 2026 14:30:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting">Dark Reading</source>
+<description>[Dark Reading] Security culture works best when the dull, essential routines become the easiest thing for people to do.</description>
+</item>
+<item>
+<title>Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals</title>
+<link>https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html</link>
+<guid isPermaLink="false">36b882b9de62b4d6653f8a087330c53f5d16e0fb</guid>
+<pubDate>Thu, 24 Dec 2026 14:09:37 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html">The Hacker News</source>
+<description>[The Hacker News] The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility</description>
+</item>
+<item>
+<title>ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories</title>
+<link>https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html</link>
+<guid isPermaLink="false">85146fb91c0115b9ac7cdd6b252ac03e6c94ad34</guid>
+<pubDate>Thu, 24 Dec 2026 14:06:20 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html">The Hacker News</source>
+<description>[The Hacker News] A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the</description>
+</item>
+<item>
+<title>[!] KFC Japan warns of data breach affecting up to 17.45 million customers</title>
+<link>https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/</link>
+<guid isPermaLink="false">0bdc250ceaea2aed9156dc24c45ff35ec3a80f68</guid>
+<pubDate>Thu, 24 Dec 2026 14:00:43 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/">BleepingComputer</source>
+<description>[BleepingComputer] KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]</description>
+</item>
+<item>
+<title>As AI Finds More Flaws, Insurers Debate the Breach Risk</title>
+<link>https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk</link>
+<guid isPermaLink="false">bd6b6eeac87266d8bfcf36aa0f1a183bdc07f766</guid>
+<pubDate>Thu, 24 Dec 2026 14:00:33 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk">Dark Reading</source>
+<description>[Dark Reading] The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.</description>
+</item>
+<item>
+<title>[!] PaperCut NG, MF servers targeted in AI-assisted zero-day attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/</link>
+<guid isPermaLink="false">a6c398fd22381bf2a42679bd1bf3b07f218d3555</guid>
+<pubDate>Thu, 24 Dec 2026 13:02:50 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/">BleepingComputer</source>
+<description>[BleepingComputer] Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]</description>
+</item>
+<item>
+<title>[!] CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days</title>
+<link>https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/</link>
+<guid isPermaLink="false">e59e25e0b12beda2e7c652733911751c5bf3b698</guid>
+<pubDate>Thu, 24 Dec 2026 12:34:14 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/">SecurityWeek</source>
+<description>[SecurityWeek] The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Three Movable Type Vulnerabilities Exploited in Attacks</title>
+<link>https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/</link>
+<guid isPermaLink="false">d08f898ae5de9ac02b963278496dad8087105fc7</guid>
+<pubDate>Thu, 24 Dec 2026 12:25:47 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/">SecurityWeek</source>
+<description>[SecurityWeek] The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>[!] ScyllaDB Cloud Breach Exposes Customer Data and Source Code</title>
+<link>https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/</link>
+<guid isPermaLink="false">2f41a80f6de50837e4e579d405f16eaa2ebb027f</guid>
+<pubDate>Thu, 24 Dec 2026 12:19:04 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/">SecurityWeek</source>
+<description>[SecurityWeek] A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Anthropic’s 222 Cryptography Research Results</title>
+<link>https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html</link>
+<guid isPermaLink="false">e945644e8d7a97f90dbd52bfb29e74d87bdfcbab</guid>
+<pubDate>Thu, 24 Dec 2026 12:07:46 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html">Schneier on Security</source>
+<description>[Schneier on Security] Without fanfare or explanation, Anthropic created a Github repository with 222 cryptography research papers. Initial perusals aren’t very positive: Takeaway: AI-assisted theorem proving is genuinely useful for formalizing well-scoped mathematics, and some of the pure-math and complexity notes in this repository check out cleanly. What breaks down here is the gap between volume-driven headlines and engineering reality. In the theoretical notes, “public-key encryption from symmetric…</description>
+</item>
+<item>
+<title>Microsoft shares mitigations for unpatched Windows SMB flaw</title>
+<link>https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/</link>
+<guid isPermaLink="false">d46863fba7acdc6d55bee96352ce6cc323e36e53</guid>
+<pubDate>Thu, 24 Dec 2026 10:50:25 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/">BleepingComputer</source>
+<description>[BleepingComputer] Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]</description>
+</item>
+<item>
+<title>[!] MongoDB warns of critical flaw enabling admin password resets</title>
+<link>https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/</link>
+<guid isPermaLink="false">880d98c082a89ff70595a80cf062a859b214eb2d</guid>
+<pubDate>Thu, 24 Dec 2026 09:49:51 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/">BleepingComputer</source>
+<description>[BleepingComputer] MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]</description>
+</item>
+<item>
+<title>SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington</title>
+<link>https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits</link>
+<guid isPermaLink="false">f9723d4f526d407557e62d620e04327028d7f517</guid>
+<pubDate>Thu, 24 Dec 2026 09:30:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits">The Record</source>
+<description>[The Record] SpaceX said Wednesday that it was behind the restrictions that cut satellite internet connections to fast-moving Ukrainian military drones in October, two months after its founder, Elon Musk, said such decisions rested with the U.S. government.</description>
+</item>
+<item>
+<title>Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure</title>
+<link>https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html</link>
+<guid isPermaLink="false">5d6d007f96a13f71c1af73f7d277f1a0f7bb3b28</guid>
+<pubDate>Thu, 24 Dec 2026 09:24:19 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html">The Hacker News</source>
+<description>[The Hacker News] Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for</description>
+</item>
+<item>
+<title>Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw</title>
+<link>https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html</link>
+<guid isPermaLink="false">d888781c5acce011af8c747710f71137d2a6bf40</guid>
+<pubDate>Thu, 24 Dec 2026 09:24:16 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html">The Hacker News</source>
+<description>[The Hacker News] Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information.</description>
+</item>
+<item>
+<title>Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal</title>
+<link>https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/</link>
+<guid isPermaLink="false">f4094de0827c9778710eb14162bf3370283b9a84</guid>
+<pubDate>Thu, 24 Dec 2026 08:59:53 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/">SecurityWeek</source>
+<description>[SecurityWeek] The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM</title>
+<link>https://securelist.com/operation-system-vulnerability-management/122477/</link>
+<guid isPermaLink="false">e4a25db37c7ee0c6925d1c4ea82bb1a22dc1a7e4</guid>
+<pubDate>Thu, 24 Dec 2026 08:00:08 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://securelist.com/operation-system-vulnerability-management/122477/">Securelist (Kaspersky)</source>
+<description>[Securelist (Kaspersky)] Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.</description>
+</item>
+<item>
+<title>Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server</title>
+<link>https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html</link>
+<guid isPermaLink="false">380b317eaf5559ca6f24f4aafb92ea60ff9c1e2c</guid>
+<pubDate>Thu, 24 Dec 2026 06:32:03 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html">The Hacker News</source>
+<description>[The Hacker News] Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server.</description>
+</item>
+<item>
+<title>Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner</title>
+<link>https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/</link>
+<guid isPermaLink="false">214f4aff3dfe229cb37795f67745ec2ab3933bb0</guid>
+<pubDate>Thu, 24 Dec 2026 06:29:15 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/">SecurityWeek</source>
+<description>[SecurityWeek] Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>[!] Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html</link>
+<guid isPermaLink="false">c3b19866b4e3896403cd88e238c6f887f1177843</guid>
+<pubDate>Thu, 24 Dec 2026 05:48:28 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html">The Hacker News</source>
+<description>[The Hacker News] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function</description>
+</item>
+<item>
+<title>2026 Wrapped: Unit 42 Insights Edition</title>
+<link>https://unit42.paloaltonetworks.com/2026-insights-wrapped/</link>
+<guid isPermaLink="false">f5765ea14df33bd621dac3b49e7c1c723904460c</guid>
+<pubDate>Wed, 23 Dec 2026 23:00:36 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://unit42.paloaltonetworks.com/2026-insights-wrapped/">Unit 42</source>
+<description>[Unit 42] Unit 42 recaps its five most popular Insights blogs and offers strategies for security teams planning for 2027. The post 2026 Wrapped: Unit 42 Insights Edition appeared first on Unit 42 .</description>
+</item>
+<item>
+<title>F5 Bets Agent Intent Will Become a Critical Security Control</title>
+<link>https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control</link>
+<guid isPermaLink="false">330d95eb94a7d084100fd8bcbb16b599bcc07d7f</guid>
+<pubDate>Wed, 23 Dec 2026 22:51:14 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control">Dark Reading</source>
+<description>[Dark Reading] While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.</description>
+</item>
+<item>
+<title>Behind the prompts: What agentic attackers’ own conversations reveal</title>
+<link>https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/</link>
+<guid isPermaLink="false">3bf063758605865dfa35f0a46b6b276dcfdf3cf6</guid>
+<pubDate>Wed, 23 Dec 2026 22:22:29 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/">Microsoft Security Blog</source>
+<description>[Microsoft Security Blog] AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes. The post Behind the prompts: What agentic attackers’ own conversations reveal appeared first on Microsoft Security Blog .</description>
+</item>
+<item>
+<title>MoneyGram agrees to $5 million settlement after 2024 cyberattack</title>
+<link>https://therecord.media/moneygram-new-york-state-5-million-settlement</link>
+<guid isPermaLink="false">bbafc4e6bd923696bb627e2cf53b64ff66944925</guid>
+<pubDate>Wed, 23 Dec 2026 21:25:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/moneygram-new-york-state-5-million-settlement">The Record</source>
+<description>[The Record] New York state's Department of Financial Services said MoneyGram violated several cybersecurity regulations before the attack. The digital payment company said it was pleased to have resolved the lawsuit.</description>
+</item>
+<item>
+<title>[!] Casio says Yotpo breach exposed 1.35 million customer records</title>
+<link>https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/</link>
+<guid isPermaLink="false">213f4ab6d70fa2cad4543360a03e5023b6563ec9</guid>
+<pubDate>Wed, 23 Dec 2026 20:56:29 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/">BleepingComputer</source>
+<description>[BleepingComputer] Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]</description>
 </item>
 <item>
 <title>Australian agencies pause online services over holidays to thwart hackers</title>
@@ -52,6 +295,15 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html">The Hacker News</source>
 <description>[The Hacker News] Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all</description>
+</item>
+<item>
+<title>Healthcare Gets New AI-Focused Playbooks</title>
+<link>https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks</link>
+<guid isPermaLink="false">b2ee2c5edb0a4f82d2547a87692a06ce14a8cb78</guid>
+<pubDate>Wed, 23 Dec 2026 18:49:38 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks">Dark Reading</source>
+<description>[Dark Reading] Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.</description>
 </item>
 <item>
 <title>W3C resets all account passwords after hackers breach its systems</title>
@@ -151,6 +403,15 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm">The Record</source>
 <description>[The Record] Cegid, a Lyon-based maker of accounting and payroll software that says it has 750,000 customers in 130 countries, said it was “investigating a security problem" affecting two of its services.</description>
+</item>
+<item>
+<title>When the Plan Becomes Real: An MSP's Incident Response Playbook</title>
+<link>https://www.huntress.com/blog/an-msp-incident-response-playbook</link>
+<guid isPermaLink="false">2ce0cd81cec8cb038425aa51ad30fdfbcae552c5</guid>
+<pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://www.huntress.com/blog/an-msp-incident-response-playbook">Huntress Blog</source>
+<description>[Huntress Blog] Your incident response plan is written, but what happens when you actually have to use it? Learn incident response best practices and what MSPs can expect during and after an incident.</description>
 </item>
 <item>
 <title>[!] Game marketplace itch.io discloses data breach affecting early users</title>
@@ -1096,267 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html">The Hacker News</source>
 <description>[The Hacker News] Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from</description>
-</item>
-<item>
-<title>How One Script Turned Thousands of Honeypot Events Into Attack Observations &amp;#x5b;Guest Diary&amp;#x5d;, (Mon, Dec 21st)</title>
-<link>https://isc.sans.edu/diary/rss/33644</link>
-<guid isPermaLink="false">637136b0e6fef50742bcaf64a4749274474f4be5</guid>
-<pubDate>Mon, 21 Dec 2026 12:07:47 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://isc.sans.edu/diary/rss/33644">SANS Internet Storm Center</source>
-<description>[SANS Internet Storm Center] [This is a Guest Diary by Alain Jesulus (The Tech Dr.), an ISC intern as part of the SANS.edu BACS program]</description>
-</item>
-<item>
-<title>Meta Spies on Muse Conversations</title>
-<link>https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</link>
-<guid isPermaLink="false">fa1928f3df33267b398d30dca6ad569001e33160</guid>
-<pubDate>Mon, 21 Dec 2026 12:02:10 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html">Schneier on Security</source>
-<description>[Schneier on Security] Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations. Basically, they will use your Muse conversations to…</description>
-</item>
-<item>
-<title>[!] European railway operator Eurostar discloses data breach</title>
-<link>https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/</link>
-<guid isPermaLink="false">3be4202b51c6d2a829f8d958bfb188db4b11873f</guid>
-<pubDate>Mon, 21 Dec 2026 11:38:02 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/">BleepingComputer</source>
-<description>[BleepingComputer] Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]</description>
-</item>
-<item>
-<title>Hollie Hennessy: OT has no air gap. Here's what leaders must fix</title>
-<link>https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix</link>
-<guid isPermaLink="false">3b559a864c9c98a882b72b122fab62d86960e602</guid>
-<pubDate>Mon, 21 Dec 2026 11:30:35 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix">Dark Reading</source>
-<description>[Dark Reading] Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.</description>
-</item>
-<item>
-<title>Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps</title>
-<link>https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html</link>
-<guid isPermaLink="false">993e626fc65ec7d7ea9755c2a4a84c9ad7cd2654</guid>
-<pubDate>Mon, 21 Dec 2026 11:30:25 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html">The Hacker News</source>
-<description>[The Hacker News] Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, according to ESET. The platform is said to have transitioned from a web-only version to offering an operating</description>
-</item>
-<item>
-<title>OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities</title>
-<link>https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/</link>
-<guid isPermaLink="false">4b963e979c81b4e6a61960201e1384ff09be9111</guid>
-<pubDate>Mon, 21 Dec 2026 11:17:50 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/">SecurityWeek</source>
-<description>[SecurityWeek] OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Theresa Lanowitz on AI-driven offensive security and cyber resilience</title>
-<link>https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience</link>
-<guid isPermaLink="false">4781ef22d7fa33b6cd0672627a85499a75904718</guid>
-<pubDate>Mon, 21 Dec 2026 11:14:11 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience">Dark Reading</source>
-<description>[Dark Reading] Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.</description>
-</item>
-<item>
-<title>Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks</title>
-<link>https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks</link>
-<guid isPermaLink="false">6db80059b48f678cff4d2e064bbd9f1bfda0661d</guid>
-<pubDate>Mon, 21 Dec 2026 11:05:15 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks">Dark Reading</source>
-<description>[Dark Reading] Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.</description>
-</item>
-<item>
-<title>[!] British Tax Agency Data Breach Impacts 8.5 Million</title>
-<link>https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/</link>
-<guid isPermaLink="false">50b56538bee7cbaf68665ecd9473a7524be10cba</guid>
-<pubDate>Mon, 21 Dec 2026 10:40:10 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/">SecurityWeek</source>
-<description>[SecurityWeek] HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>A structured approach to SIEM operations: from onboarding log sources to detecting incidents</title>
-<link>https://securelist.com/structured-approach-to-siem-operations/122372/</link>
-<guid isPermaLink="false">0daf76d09c0cb15a1a97dfe3f4c01215021c33f4</guid>
-<pubDate>Mon, 21 Dec 2026 10:00:34 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://securelist.com/structured-approach-to-siem-operations/122372/">Securelist (Kaspersky)</source>
-<description>[Securelist (Kaspersky)] Kaspersky's hands-on experience deploying and evolving a SIEM: how to choose log sources, set up correlation rules, and keep quality in check. At the end of this post, you'll find an operations checklist.</description>
-</item>
-<item>
-<title>[!] Guitar Center Data Breach Hits Nearly 4.4 Million People</title>
-<link>https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/</link>
-<guid isPermaLink="false">7db904db1f93916ccfbf198027392a37caef12d1</guid>
-<pubDate>Mon, 21 Dec 2026 09:50:31 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/">SecurityWeek</source>
-<description>[SecurityWeek] Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations</title>
-<link>https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/</link>
-<guid isPermaLink="false">6437bbaf8dcd794806206ddb9b14cc8b752829ee</guid>
-<pubDate>Mon, 21 Dec 2026 08:37:18 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/">SecurityWeek</source>
-<description>[SecurityWeek] Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>How Cybercrime Became 2026’s Business of the Year</title>
-<link>https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year</link>
-<guid isPermaLink="false">f05c402b2065472ec530cf56300f16ef6591703f</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://www.huntress.com/blog/how-cybercrime-became-2026-business-of-the-year">Huntress Blog</source>
-<description>[Huntress Blog] Organized cybercrime scaled like a business in 2026. See how AI, specialization, and social engineering fueled attacks—and what defenders can do to slow them.</description>
-</item>
-<item>
-<title>AI Agent Governance Needs Human Oversight | Huntress</title>
-<link>https://www.huntress.com/blog/ai-agent-governance-human-oversight</link>
-<guid isPermaLink="false">597b06bce8d8edbb20804700d481d25e05bfa804</guid>
-<pubDate>Mon, 21 Dec 2026 08:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://www.huntress.com/blog/ai-agent-governance-human-oversight">Huntress Blog</source>
-<description>[Huntress Blog] AI agents need clear limits, audit trails, and a human who can intervene. Huntress proposes a practical governance test for small organizations.</description>
-</item>
-<item>
-<title>Critical Keycloak flaw reportedly exploited to hijack accounts</title>
-<link>https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/</link>
-<guid isPermaLink="false">922b219737d5c516d6c1bd8f367eb3f746f8515d</guid>
-<pubDate>Mon, 21 Dec 2026 03:53:54 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/">BleepingComputer</source>
-<description>[BleepingComputer] A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]</description>
-</item>
-<item>
-<title>ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)</title>
-<link>https://isc.sans.edu/diary/rss/33642</link>
-<guid isPermaLink="false">f30dcf5586e9a9b3543293e728faa17a0398de72</guid>
-<pubDate>Mon, 21 Dec 2026 02:05:17 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://isc.sans.edu/diary/rss/33642">SANS Internet Storm Center</source>
-<description>[SANS Internet Storm Center] </description>
-</item>
-<item>
-<title>Senate approves FISA renewal, sending it to Trump</title>
-<link>https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump</link>
-<guid isPermaLink="false">e31a255f46a91cf2596011bfe7b463bcebc94b30</guid>
-<pubDate>Sun, 20 Dec 2026 16:43:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump">The Record</source>
-<description>[The Record] Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.</description>
-</item>
-<item>
-<title>Cyber czar nominee in jeopardy as lawmakers adjourn for the year</title>
-<link>https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns</link>
-<guid isPermaLink="false">9b26e0db57448aeef75db1a228516d860753ac55</guid>
-<pubDate>Sun, 20 Dec 2026 16:22:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns">The Record</source>
-<description>[The Record] Kirsten Davies, the nominee to be the new National Cyber Director, wasn’t taken up by Congress — and it’s unclear whether she will be before Democrats retake the majority in January.</description>
-</item>
-<item>
-<title>Hacker sentenced for Russian-backed attacks on U.S. energy sector</title>
-<link>https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/</link>
-<guid isPermaLink="false">4c1e91f01a2ec8325d70b533ecea0ffe73ed2e96</guid>
-<pubDate>Sun, 20 Dec 2026 15:26:44 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/">BleepingComputer</source>
-<description>[BleepingComputer] A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]</description>
-</item>
-<item>
-<title>Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm</title>
-<link>https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/</link>
-<guid isPermaLink="false">69e1a1c3514f7c9dc8811745a47d944411bfc526</guid>
-<pubDate>Sun, 20 Dec 2026 11:00:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/">SecurityWeek</source>
-<description>[SecurityWeek] CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware</title>
-<link>https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/</link>
-<guid isPermaLink="false">854a0a1dc090c895466d8094ae7ec52732b20519</guid>
-<pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/">BleepingComputer</source>
-<description>[BleepingComputer] Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]</description>
-</item>
-<item>
-<title>Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</title>
-<link>https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/</link>
-<guid isPermaLink="false">f595eb2636fcbbf5e8d75ad4e556109975216daf</guid>
-<pubDate>Sat, 19 Dec 2026 15:26:32 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/">BleepingComputer</source>
-<description>[BleepingComputer] Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]</description>
-</item>
-<item>
-<title>Konami breach impacts up to 2.24 million accounts dating back to 2003</title>
-<link>https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/</link>
-<guid isPermaLink="false">dd53c142f6d7bf422518ab1d44d57ca79ddee16a</guid>
-<pubDate>Sat, 19 Dec 2026 15:17:34 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/">BleepingComputer</source>
-<description>[BleepingComputer] Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]</description>
-</item>
-<item>
-<title>Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks</title>
-<link>https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/</link>
-<guid isPermaLink="false">6f5a942e4a2206945593831f8c936fde8e4841a4</guid>
-<pubDate>Sat, 19 Dec 2026 12:58:06 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/">SecurityWeek</source>
-<description>[SecurityWeek] Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Russian Jailed in US for Role in ICS Hacking Spree</title>
-<link>https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/</link>
-<guid isPermaLink="false">f3bf5a0a817ba46b5d568fa66c908d3e54bab0ee</guid>
-<pubDate>Sat, 19 Dec 2026 12:24:27 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">SecurityWeek</source>
-<description>[SecurityWeek] Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>[!] Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</title>
-<link>https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html</link>
-<guid isPermaLink="false">a325a7c33da245ba81201847069f17c97daa544c</guid>
-<pubDate>Sat, 19 Dec 2026 07:23:54 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html">The Hacker News</source>
-<description>[The Hacker News] A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the</description>
-</item>
-<item>
-<title>Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA</title>
-<link>https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html</link>
-<guid isPermaLink="false">2bccd793874989e351b880acb8e61987e6b9c705</guid>
-<pubDate>Sat, 19 Dec 2026 06:57:04 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html">The Hacker News</source>
-<description>[The Hacker News] Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. "This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations," the social media giant said. The company has described Interests as</description>
-</item>
-<item>
-<title>[!] Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers</title>
-<link>https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html</link>
-<guid isPermaLink="false">fb7a1aeafc6003be2841e449931b0de8c8387aff</guid>
-<pubDate>Sat, 19 Dec 2026 06:49:06 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html">The Hacker News</source>
-<description>[The Hacker News] The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux</description>
-</item>
-<item>
-<title>[!] Quest Diagnostics breach exposes health data of 2.45 million patients</title>
-<link>https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/</link>
-<guid isPermaLink="false">f2bf7c7ca86faf41860a90f91d13913405e4ce6e</guid>
-<pubDate>Fri, 18 Dec 2026 22:41:27 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/">BleepingComputer</source>
-<description>[BleepingComputer] Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]</description>
 </item>
 </channel>
 </rss>
