@@ -3,9 +3,9 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-24 17:46 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-24 20:52 UTC.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 17:46:28 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 20:52:31 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -16,6 +16,15 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats">Dark Reading</source>
 <description>[Dark Reading] </description>
+</item>
+<item>
+<title>[!] Singapore healthcare data breach impacts 1.1 million people</title>
+<link>https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/</link>
+<guid isPermaLink="false">ffab61f442dd4d1c6c64dbc9ecabebb9573e2202</guid>
+<pubDate>Thu, 24 Dec 2026 20:35:45 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/">BleepingComputer</source>
+<description>[BleepingComputer] Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]</description>
 </item>
 <item>
 <title>PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers</title>
@@ -1348,15 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">The Hacker News</source>
 <description>[The Hacker News] Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is</description>
-</item>
-<item>
-<title>Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests</title>
-<link>https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html</link>
-<guid isPermaLink="false">448dec40e642862236421d8337ed11c5778ff681</guid>
-<pubDate>Mon, 21 Dec 2026 12:21:36 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html">The Hacker News</source>
-<description>[The Hacker News] Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from</description>
 </item>
 </channel>
 </rss>

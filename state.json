@@ -1,49 +1,4 @@
 {
- "2dd4c3192c332eabb412d12582873621815816d8": {
-  "title": "Redis suffers security breach exposing customer database backups",
-  "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-  "guid": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-  "date": "2026-12-17T19:24:00+00:00",
-  "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "dc804eb1f524e344b17b612fc84b0d8fbee895cf": {
-  "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-  "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-  "guid": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-  "date": "2026-12-17T18:55:47+00:00",
-  "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
-  "source": "The Hacker News",
-  "category": "Breaking News & Breaches"
- },
- "06bbc34dee48f38c5af4f4031cd3aecc0d56b67c": {
-  "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
-  "link": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-  "guid": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
-  "date": "2026-12-17T19:33:00+00:00",
-  "summary": "The logs showed that the tool had been deployed against a small number of phone numbers in Israel, Finland, China and Yemen, though the researchers believe the server was used for development and testing rather than government surveillance.",
-  "source": "The Record",
-  "category": "Breaking News & Breaches"
- },
- "e95a7c32f9438f18ad1d65caa3fe15c1cd50f71d": {
-  "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-  "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-  "guid": "https://www.securityweek.com/?p=51571",
-  "date": "2026-12-17T18:35:51+00:00",
-  "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-  "source": "SecurityWeek",
-  "category": "Breaking News & Breaches"
- },
- "be4189bbd7504d3ff7dd66a10483cd2abb4afe21": {
-  "title": "Pour one out for our incident response friends",
-  "link": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
-  "guid": "6b22e889e2616f0001e49f84",
-  "date": "2026-12-17T19:00:00+00:00",
-  "summary": "In this newsletter, Joe talks about our new reality of AOF-based attacks, what can we do for our responders, and how to stay sane.",
-  "source": "Cisco Talos",
-  "category": "Threat Intel & Research"
- },
  "9445465d05ba155afda37ad73e51f342cf4548e2": {
   "title": "How Project Hyenas found a missing reference in ksmbd",
   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
@@ -95,15 +50,6 @@
   "guid": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
   "date": "2026-12-18T08:13:51+00:00",
   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "03ae1b5cd9473d939bfcba065cac8595b3eef462": {
-  "title": "Booking.com warns of third-party breach exposing ID verification data",
-  "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-  "guid": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-  "date": "2026-12-17T20:19:23+00:00",
-  "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
   "source": "BleepingComputer",
   "category": "Breaking News & Breaches"
  },
@@ -2155,5 +2101,14 @@
   "summary": "Your incident response plan is written, but what happens when you actually have to use it? Learn incident response best practices and what MSPs can expect during and after an incident.",
   "source": "Huntress Blog",
   "category": "Threat Intel & Research"
+ },
+ "ffab61f442dd4d1c6c64dbc9ecabebb9573e2202": {
+  "title": "Singapore healthcare data breach impacts 1.1 million people",
+  "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+  "guid": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+  "date": "2026-12-24T20:35:45+00:00",
+  "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
  }
 }
