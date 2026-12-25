@@ -3,9 +3,9 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-25 17:48 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-25 20:54 UTC.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 17:48:14 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 20:54:19 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -16,6 +16,15 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats">Dark Reading</source>
 <description>[Dark Reading] </description>
+</item>
+<item>
+<title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
+<link>https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html</link>
+<guid isPermaLink="false">e24ba72ff7ed0afa1aca7aa03834ae886905eb63</guid>
+<pubDate>Fri, 25 Dec 2026 18:28:52 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html">The Hacker News</source>
+<description>[The Hacker News] Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. "The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall," Censys researchers Andrew Northern and</description>
 </item>
 <item>
 <title>Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds</title>
@@ -1348,15 +1357,6 @@
 <category>Red Team &amp; Offensive</category>
 <source url="https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access">Rapid7 Blog</source>
 <description>[Rapid7 Blog] An offline review of an ARTEX operator’s working files shows intrusion run as a pipeline: targets in, credentials out. The techniques are familiar. What changed is how many of them one operator can keep moving at once. The most revealing file in this collection was a progress script that showed how closely the operator was tracking throughput across three virtual machines. It repeatedly checked how many tasks were running, how many findings had arrived in the last hour, how many credentials…</description>
-</item>
-<item>
-<title>How SelectQuote Turned Compliance Into Better Access Control</title>
-<link>https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control</link>
-<guid isPermaLink="false">006278598f52a0c7b9b08cf17a88892caae1c059</guid>
-<pubDate>Mon, 21 Dec 2026 15:27:39 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control">Dark Reading</source>
-<description>[Dark Reading] Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.</description>
 </item>
 </channel>
 </rss>

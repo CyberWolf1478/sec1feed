@@ -1,31 +1,4 @@
 {
- "80944e86e4239b54062761152571d942086e1d1a": {
-  "title": "Side-channel attack could leak 1Password vault data to any site",
-  "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-  "guid": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-  "date": "2026-12-18T19:54:51+00:00",
-  "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "842f889b3c367a9fdb0a67306465c9b92317b73c": {
-  "title": "Italy passes social media bill for young teens, joining wave of countries banning access",
-  "link": "https://therecord.media/italy-social-media-ban-children",
-  "guid": "https://therecord.media/italy-social-media-ban-children",
-  "date": "2026-12-18T18:32:00+00:00",
-  "summary": "Italy's proposed law for social media use by children sets the bar at 13 years or younger. It would join Turkey, Australia, Indonesia and Malaysia in enacting a ban.",
-  "source": "The Record",
-  "category": "Breaking News & Breaches"
- },
- "60eaf6ccf8c83ea71d00ee02db1108901f794776": {
-  "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-  "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-  "guid": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-  "date": "2026-12-18T18:38:26+00:00",
-  "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
-  "source": "Dark Reading",
-  "category": "Breaking News & Breaches"
- },
  "854a0a1dc090c895466d8094ae7ec52732b20519": {
   "title": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware",
   "link": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
@@ -59,15 +32,6 @@
   "guid": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
   "date": "2026-12-18T21:11:31+00:00",
   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "8e65929329f3caa99967bb8a51938cc321787349": {
-  "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-  "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-  "guid": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-  "date": "2026-12-18T20:12:09+00:00",
-  "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
   "source": "BleepingComputer",
   "category": "Breaking News & Breaches"
  },
@@ -1786,5 +1750,14 @@
   "summary": "Here's how we built the logic that lets Kaspersky Vulnerability Management detect Windows and Linux vulnerabilities, and the challenges we ran into.",
   "source": "Securelist (Kaspersky)",
   "category": "Threat Intel & Research"
+ },
+ "e24ba72ff7ed0afa1aca7aa03834ae886905eb63": {
+  "title": "Attacker Abuses University\u2019s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+  "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "guid": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "date": "2026-12-25T18:28:52+00:00",
+  "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and",
+  "source": "The Hacker News",
+  "category": "Breaking News & Breaches"
  }
 }
