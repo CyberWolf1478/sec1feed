@@ -3,9 +3,9 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-25 20:54 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-26 16:51 UTC.</description>
 <language>en</language>
-<lastBuildDate>Fri, 25 Dec 2026 20:54:19 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 16:51:59 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -16,6 +16,69 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats">Dark Reading</source>
 <description>[Dark Reading] </description>
+</item>
+<item>
+<title>Orlando Health confirms AI-powered ARTEX cyberattack</title>
+<link>https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/</link>
+<guid isPermaLink="false">ada30f1d438aafba546d83593d52a9c23026f7d1</guid>
+<pubDate>Sat, 26 Dec 2026 16:49:38 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/">BleepingComputer</source>
+<description>[BleepingComputer] Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]</description>
+</item>
+<item>
+<title>Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals</title>
+<link>https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/</link>
+<guid isPermaLink="false">17a9de14ad22c3380b10688cfbed48977be2a5dc</guid>
+<pubDate>Sat, 26 Dec 2026 15:32:34 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/">BleepingComputer</source>
+<description>[BleepingComputer] Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]</description>
+</item>
+<item>
+<title>Kali Linux 2026.4 released with 5 new tools, GNOME 51</title>
+<link>https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/</link>
+<guid isPermaLink="false">a4d4eb3922960949c16f495aa3f62779cf678882</guid>
+<pubDate>Sat, 26 Dec 2026 14:31:40 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/">BleepingComputer</source>
+<description>[BleepingComputer] Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]</description>
+</item>
+<item>
+<title>Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs</title>
+<link>https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html</link>
+<guid isPermaLink="false">b9394972bca77a483671d6d68f4ade35b7f7270e</guid>
+<pubDate>Sat, 26 Dec 2026 08:47:44 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html">The Hacker News</source>
+<description>[The Hacker News] Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led</description>
+</item>
+<item>
+<title>WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data</title>
+<link>https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html</link>
+<guid isPermaLink="false">90da9cebf1c7fbfa2b897480fa1bf6e94c7992e8</guid>
+<pubDate>Sat, 26 Dec 2026 06:46:11 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html">The Hacker News</source>
+<description>[The Hacker News] Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a</description>
+</item>
+<item>
+<title>INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects</title>
+<link>https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html</link>
+<guid isPermaLink="false">c160a64b505c7ac1893ff3f7e1391574b0c01aed</guid>
+<pubDate>Fri, 25 Dec 2026 22:10:54 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html">The Hacker News</source>
+<description>[The Hacker News] A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance</description>
+</item>
+<item>
+<title>Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California</title>
+<link>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html</link>
+<guid isPermaLink="false">a111cb26393d2a193442dd4b26d8aa5687aefa58</guid>
+<pubDate>Fri, 25 Dec 2026 22:01:41 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html">Schneier on Security</source>
+<description>[Schneier on Security] Scientists are warning that this season’s El Nino will result in more jumbo squid off the Calfornia coast.</description>
 </item>
 <item>
 <title>Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites</title>
@@ -1294,69 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html">The Hacker News</source>
 <description>[The Hacker News] A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at</description>
-</item>
-<item>
-<title>Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages</title>
-<link>https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html</link>
-<guid isPermaLink="false">9559a4de8ecef2636af3f38741be479f55d9514b</guid>
-<pubDate>Mon, 21 Dec 2026 18:09:44 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html">The Hacker News</source>
-<description>[The Hacker News] A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break</description>
-</item>
-<item>
-<title>Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks</title>
-<link>https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html</link>
-<guid isPermaLink="false">31472bf1e9224a6e6fe03686750bb3ab6db49e01</guid>
-<pubDate>Mon, 21 Dec 2026 17:56:57 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html">The Hacker News</source>
-<description>[The Hacker News] A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The</description>
-</item>
-<item>
-<title>AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration</title>
-<link>https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/</link>
-<guid isPermaLink="false">0ef8e13b547fed2dc896ca7e4ab754656b755dad</guid>
-<pubDate>Mon, 21 Dec 2026 16:59:49 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/">SecurityWeek</source>
-<description>[SecurityWeek] Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</title>
-<link>https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/</link>
-<guid isPermaLink="false">3ffaea8ad4457d72da6f52328ca217751be93c6c</guid>
-<pubDate>Mon, 21 Dec 2026 16:48:41 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/">Microsoft Security Blog</source>
-<description>[Microsoft Security Blog] CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure. The post Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks appeared first on Microsoft Security Blog .</description>
-</item>
-<item>
-<title>Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people</title>
-<link>https://therecord.media/quest-cyberattack-data-sec</link>
-<guid isPermaLink="false">facaf60185dfa7f1a864229f7dcf8b4d65a0aca4</guid>
-<pubDate>Mon, 21 Dec 2026 16:15:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/quest-cyberattack-data-sec">The Record</source>
-<description>[The Record] Nearly two-and-a-half million people had sensitive data stolen during a cyberattack on a key system used by Quest Diagnostics to manage medical test results, the company told the Securities and Exchange Commission.</description>
-</item>
-<item>
-<title>LastPass warns of new phishing attacks targeting master passwords</title>
-<link>https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/</link>
-<guid isPermaLink="false">1467247adfd34a9301e5f22e876f0abe07001175</guid>
-<pubDate>Mon, 21 Dec 2026 16:01:21 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/">BleepingComputer</source>
-<description>[BleepingComputer] LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]</description>
-</item>
-<item>
-<title>Inside an ARTEX Operator Workflow: How Automation Scales Credential Theft and Follow-on Access</title>
-<link>https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access</link>
-<guid isPermaLink="false">6b46f35ea31ae3e1d07afafa50f66f1a62282c2f</guid>
-<pubDate>Mon, 21 Dec 2026 15:32:08 +0000</pubDate>
-<category>Red Team &amp; Offensive</category>
-<source url="https://www.rapid7.com/blog/post/inside-an-artex-operator-workflow-how-automation-scales-credential-theft-and-follow-on-access">Rapid7 Blog</source>
-<description>[Rapid7 Blog] An offline review of an ARTEX operator’s working files shows intrusion run as a pipeline: targets in, credentials out. The techniques are familiar. What changed is how many of them one operator can keep moving at once. The most revealing file in this collection was a progress script that showed how closely the operator was tracking throughput across three virtual machines. It repeatedly checked how many tasks were running, how many findings had arrived in the last hour, how many credentials…</description>
 </item>
 </channel>
 </rss>
