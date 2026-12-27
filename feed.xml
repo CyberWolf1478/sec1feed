@@ -3,9 +3,9 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-26 19:43 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-27 17:23 UTC.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 19:43:56 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 17:23:47 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -16,6 +16,33 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats">Dark Reading</source>
 <description>[Dark Reading] </description>
+</item>
+<item>
+<title>[!] Vodafone data breach exposes banking details of some UK customers</title>
+<link>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</link>
+<guid isPermaLink="false">7159ae83f9f0dffced04904f331b51044ec51924</guid>
+<pubDate>Sun, 27 Dec 2026 16:40:59 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/">BleepingComputer</source>
+<description>[BleepingComputer] Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]</description>
+</item>
+<item>
+<title>[!] Rogers warns of data breach impacting internet and TV customers</title>
+<link>https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/</link>
+<guid isPermaLink="false">5b681e89c940f6872b4667a3c2219f7ae772066c</guid>
+<pubDate>Sun, 27 Dec 2026 15:37:46 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/">BleepingComputer</source>
+<description>[BleepingComputer] Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]</description>
+</item>
+<item>
+<title>Wireshark 5.0.1 Released, (Sun, Dec 27th)</title>
+<link>https://isc.sans.edu/diary/rss/33656</link>
+<guid isPermaLink="false">4e6c566bfdcc65071d15da226d997c03f8038635</guid>
+<pubDate>Sun, 27 Dec 2026 09:37:43 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://isc.sans.edu/diary/rss/33656">SANS Internet Storm Center</source>
+<description>[SANS Internet Storm Center] Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.</description>
 </item>
 <item>
 <title>Orlando Health confirms AI-powered ARTEX cyberattack</title>
@@ -1330,33 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains">Dark Reading</source>
 <description>[Dark Reading] The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.</description>
-</item>
-<item>
-<title>AI-powered ARTEX attacks target US chipmakers, federal agencies</title>
-<link>https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/</link>
-<guid isPermaLink="false">58779bbaf7ae3142b9e17bbac2049c0f1af34c14</guid>
-<pubDate>Mon, 21 Dec 2026 19:02:59 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/">BleepingComputer</source>
-<description>[BleepingComputer] An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]</description>
-</item>
-<item>
-<title>Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365</title>
-<link>https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html</link>
-<guid isPermaLink="false">dfc95b7439e7db3d3b284a8d57c49be921bc2c11</guid>
-<pubDate>Mon, 21 Dec 2026 18:53:31 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html">The Hacker News</source>
-<description>[The Hacker News] Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in</description>
-</item>
-<item>
-<title>ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member</title>
-<link>https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html</link>
-<guid isPermaLink="false">9adcd3568737c0bc07484aad6f16656a545cce4f</guid>
-<pubDate>Mon, 21 Dec 2026 18:33:29 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html">The Hacker News</source>
-<description>[The Hacker News] A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen, a threat intelligence specialist who worked at</description>
 </item>
 </channel>
 </rss>

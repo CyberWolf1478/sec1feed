@@ -1,40 +1,4 @@
 {
- "4c1e91f01a2ec8325d70b533ecea0ffe73ed2e96": {
-  "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-  "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-  "guid": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-  "date": "2026-12-20T15:26:44+00:00",
-  "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "69e1a1c3514f7c9dc8811745a47d944411bfc526": {
-  "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-  "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-  "guid": "https://www.securityweek.com/?p=51600",
-  "date": "2026-12-20T11:00:00+00:00",
-  "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek .",
-  "source": "SecurityWeek",
-  "category": "Breaking News & Breaches"
- },
- "e31a255f46a91cf2596011bfe7b463bcebc94b30": {
-  "title": "Senate approves FISA renewal, sending it to Trump",
-  "link": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-  "guid": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
-  "date": "2026-12-20T16:43:00+00:00",
-  "summary": "Lawmakers voted 73-25 to reauthorize Section 702 of the Foreign Intelligence Surveillance Act in a final flurry of legislating before Democrats retake control of Congress next month.",
-  "source": "The Record",
-  "category": "Breaking News & Breaches"
- },
- "9b26e0db57448aeef75db1a228516d860753ac55": {
-  "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
-  "link": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-  "guid": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
-  "date": "2026-12-20T16:22:00+00:00",
-  "summary": "Kirsten Davies, the nominee to be the new National Cyber Director, wasn\u2019t taken up by Congress \u2014 and it\u2019s unclear whether she will be before Democrats retake the majority in January.",
-  "source": "The Record",
-  "category": "Breaking News & Breaches"
- },
  "3ffaea8ad4457d72da6f52328ca217751be93c6c": {
   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
@@ -1714,5 +1678,32 @@
   "summary": "Scientists are warning that this season\u2019s El Nino will result in more jumbo squid off the Calfornia coast.",
   "source": "Schneier on Security",
   "category": "Breaking News & Breaches"
+ },
+ "7159ae83f9f0dffced04904f331b51044ec51924": {
+  "title": "Vodafone data breach exposes banking details of some UK customers",
+  "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+  "guid": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+  "date": "2026-12-27T16:40:59+00:00",
+  "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "5b681e89c940f6872b4667a3c2219f7ae772066c": {
+  "title": "Rogers warns of data breach impacting internet and TV customers",
+  "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+  "guid": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+  "date": "2026-12-27T15:37:46+00:00",
+  "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "4e6c566bfdcc65071d15da226d997c03f8038635": {
+  "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+  "link": "https://isc.sans.edu/diary/rss/33656",
+  "guid": "https://isc.sans.edu/diary/rss/33656",
+  "date": "2026-12-27T09:37:43+00:00",
+  "summary": "Wireshark release 5.0.1 fixes 17 vulnerabilities and 8 bugs.",
+  "source": "SANS Internet Storm Center",
+  "category": "Threat Intel & Research"
  }
 }
