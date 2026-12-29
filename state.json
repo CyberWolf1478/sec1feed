@@ -1,13 +1,4 @@
 {
- "b872206fd0433ccc108068685ecd6aebdc0858c5": {
-  "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-  "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-  "guid": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-  "date": "2026-12-22T19:22:06+00:00",
-  "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-  "source": "Dark Reading",
-  "category": "Breaking News & Breaches"
- },
  "5484c8c796ea25409e49729d89e720a6855ef331": {
   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
@@ -77,15 +68,6 @@
   "guid": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
   "date": "2026-12-22T22:32:06+00:00",
   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "084bd074643d6daed0ff25cb726be716d259c633": {
-  "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-  "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-  "guid": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-  "date": "2026-12-22T21:25:12+00:00",
-  "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
   "source": "BleepingComputer",
   "category": "Breaking News & Breaches"
  },
@@ -251,15 +233,6 @@
   "source": "Dark Reading",
   "category": "Breaking News & Breaches"
  },
- "ffa48b80d66d9f9ab9829e4b698796cac1adbe6f": {
-  "title": "Identity Security 2027: Four Predictions and Recommendations",
-  "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-  "guid": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-  "date": "2026-12-22T21:30:16+00:00",
-  "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation \u2014 my identity security predictions for the New Year.",
-  "source": "Dark Reading",
-  "category": "Breaking News & Breaches"
- },
  "abe94343ad7e1cc03a360e89fd5612ef983e44ac": {
   "title": "Anthropic\u2019s Offer to Fund Biology Research",
   "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
@@ -303,15 +276,6 @@
   "date": "2026-12-23T10:00:34+00:00",
   "summary": "A Kaspersky GERT expert describes the Web3 incident: how valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to millions in losses.",
   "source": "Securelist (Kaspersky)",
-  "category": "Threat Intel & Research"
- },
- "39895be538b58ee7b4c810f00a7268be6bb9106c": {
-  "title": "Global Kerberos SPN in Server 2028: krbdsvc Explained",
-  "link": "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
-  "guid": "https://www.huntress.com/blog/global-kerberos-spn-krbdsvc",
-  "date": "2026-12-22T21:00:00+00:00",
-  "summary": "Windows Server 2028 previews add krbdsvc, a new Kerberos service account. I turned the feature on, forged a ticket, and show what to watch for.",
-  "source": "Huntress Blog",
   "category": "Threat Intel & Research"
  },
  "d747beca02e51efdeeb670ecae04a7a6b3542acb": {
@@ -1584,5 +1548,50 @@
   "summary": "Wondering what attackers target most? Explore key data breach statistics, real cleanup costs, and practical steps you can take to keep your business safe.",
   "source": "Huntress Blog",
   "category": "Threat Intel & Research"
+ },
+ "6b22f9a4914e3558c6134caf95ceccb573a40aef": {
+  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+  "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "guid": "/node/26022",
+  "date": "2026-12-29T12:00:00+00:00",
+  "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These\u2026",
+  "source": "CISA Advisories",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "d93ab8ba10c8b081f9ab2bdbb9ee465eeb79ba90": {
+  "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+  "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+  "guid": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+  "date": "2026-12-29T20:36:45+00:00",
+  "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "26f6f61eeabcf99fdc43da4a95ff3b85985da1c1": {
+  "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+  "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+  "guid": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+  "date": "2026-12-29T19:17:32+00:00",
+  "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "0a99f45f0242cd2ba6c8e710405df24cbf634708": {
+  "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+  "link": "https://therecord.media/wyoming-state-government-cyberattacks",
+  "guid": "https://therecord.media/wyoming-state-government-cyberattacks",
+  "date": "2026-12-29T21:19:00+00:00",
+  "summary": "The director of Wyoming's Department of Enterprise Technology Service said the state had \u201cexperienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.\u201d",
+  "source": "The Record",
+  "category": "Breaking News & Breaches"
+ },
+ "748fd4c2486bd8005354d05c7a7b72f848736b5f": {
+  "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+  "link": "https://therecord.media/playstation-privacy-policy-ai",
+  "guid": "https://therecord.media/playstation-privacy-policy-ai",
+  "date": "2026-12-29T19:45:00+00:00",
+  "summary": "Sony quietly changed its privacy policy in September to state that it can use PlayStation customers\u2019 personal data to train artificial intelligence.",
+  "source": "The Record",
+  "category": "Breaking News & Breaches"
  }
 }

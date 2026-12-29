@@ -3,9 +3,9 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-29 18:51 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-29 21:56 UTC.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 18:51:52 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 21:56:22 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -16,6 +16,42 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats">Dark Reading</source>
 <description>[Dark Reading] </description>
+</item>
+<item>
+<title>Wyoming latest state to declare state of emergency after series of cyber intrusions</title>
+<link>https://therecord.media/wyoming-state-government-cyberattacks</link>
+<guid isPermaLink="false">0a99f45f0242cd2ba6c8e710405df24cbf634708</guid>
+<pubDate>Tue, 29 Dec 2026 21:19:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/wyoming-state-government-cyberattacks">The Record</source>
+<description>[The Record] The director of Wyoming's Department of Enterprise Technology Service said the state had “experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure.”</description>
+</item>
+<item>
+<title>[!] PaperCut patches seven flaws exploited in zero-day attacks</title>
+<link>https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/</link>
+<guid isPermaLink="false">d93ab8ba10c8b081f9ab2bdbb9ee465eeb79ba90</guid>
+<pubDate>Tue, 29 Dec 2026 20:36:45 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/">BleepingComputer</source>
+<description>[BleepingComputer] PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]</description>
+</item>
+<item>
+<title>Sony notifies players their data may be used for AI training, months after changing privacy policy</title>
+<link>https://therecord.media/playstation-privacy-policy-ai</link>
+<guid isPermaLink="false">748fd4c2486bd8005354d05c7a7b72f848736b5f</guid>
+<pubDate>Tue, 29 Dec 2026 19:45:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/playstation-privacy-policy-ai">The Record</source>
+<description>[The Record] Sony quietly changed its privacy policy in September to state that it can use PlayStation customers’ personal data to train artificial intelligence.</description>
+</item>
+<item>
+<title>[!] Hackers exploit critical RCE flaw in ByteDance AI agent</title>
+<link>https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/</link>
+<guid isPermaLink="false">26f6f61eeabcf99fdc43da4a95ff3b85985da1c1</guid>
+<pubDate>Tue, 29 Dec 2026 19:17:32 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/">BleepingComputer</source>
+<description>[BleepingComputer] A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]</description>
 </item>
 <item>
 <title>Google Working to Identify Hacker Who Stole Gemini AI Code</title>
@@ -223,6 +259,15 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html">The Hacker News</source>
 <description>[The Hacker News] The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below -</description>
+</item>
+<item>
+<title>[!] CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="false">6b22f9a4914e3558c6134caf95ceccb573a40aef</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog">CISA Advisories</source>
+<description>[CISA Advisories] CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These…</description>
 </item>
 <item>
 <title>Scan or Attack&amp;#x3f; 51 ToolShell Requests Hit My Honeypot &amp;#x5b;Guest Diary&amp;#x5d;, (Tue, Dec 29th)</title>
@@ -1312,51 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/">BleepingComputer</source>
 <description>[BleepingComputer] Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]</description>
-</item>
-<item>
-<title>AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe</title>
-<link>https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/</link>
-<guid isPermaLink="false">ee54dcf8c4fe741073629675598aea609ba025ec</guid>
-<pubDate>Wed, 23 Dec 2026 13:49:52 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/">SecurityWeek</source>
-<description>[SecurityWeek] The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers</title>
-<link>https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html</link>
-<guid isPermaLink="false">09d44830e4662a342dfc393cf7dd7c4e4f4c4e96</guid>
-<pubDate>Wed, 23 Dec 2026 12:56:04 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html">The Hacker News</source>
-<description>[The Hacker News] A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or</description>
-</item>
-<item>
-<title>548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability</title>
-<link>https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html</link>
-<guid isPermaLink="false">56c3806de4bc408e34940261ec1d605154048845</guid>
-<pubDate>Wed, 23 Dec 2026 12:16:48 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html">The Hacker News</source>
-<description>[The Hacker News] The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released</description>
-</item>
-<item>
-<title>Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach</title>
-<link>https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html</link>
-<guid isPermaLink="false">f8548b41fbc0b125e5d389b26ac6bba8bbad9666</guid>
-<pubDate>Wed, 23 Dec 2026 12:09:21 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html">The Hacker News</source>
-<description>[The Hacker News] Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain</description>
-</item>
-<item>
-<title>Anthropic’s Offer to Fund Biology Research</title>
-<link>https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html</link>
-<guid isPermaLink="false">abe94343ad7e1cc03a360e89fd5612ef983e44ac</guid>
-<pubDate>Wed, 23 Dec 2026 12:01:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html">Schneier on Security</source>
-<description>[Schneier on Security] This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising new biological concepts, mechanisms and technologies to go with them. These are hypotheses: things that Claude is…</description>
 </item>
 </channel>
 </rss>
