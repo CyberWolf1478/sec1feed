@@ -3,9 +3,9 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-28 21:31 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-29 00:18 UTC.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 21:31:13 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 00:18:28 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -16,6 +16,24 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats">Dark Reading</source>
 <description>[Dark Reading] </description>
+</item>
+<item>
+<title>Japan suspends some online services after My Number Portal breach</title>
+<link>https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/</link>
+<guid isPermaLink="false">d98d15f21a0a9bb85919abad62fd3894f0577857</guid>
+<pubDate>Mon, 28 Dec 2026 22:51:08 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/">BleepingComputer</source>
+<description>[BleepingComputer] Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]</description>
+</item>
+<item>
+<title>Blackboard confirms security breach behind global LMS outage</title>
+<link>https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/</link>
+<guid isPermaLink="false">4d67993bdc1e92e40d929c36a44a77a05d134ee6</guid>
+<pubDate>Mon, 28 Dec 2026 21:37:41 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/">BleepingComputer</source>
+<description>[BleepingComputer] Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]</description>
 </item>
 <item>
 <title>[!] HaloPSA urges self-hosted users to go offline amid zero-day attacks</title>
@@ -151,6 +169,15 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/">BleepingComputer</source>
 <description>[BleepingComputer] Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]</description>
+</item>
+<item>
+<title>A Tour of Hacktivism in the United States</title>
+<link>https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states</link>
+<guid isPermaLink="false">21c9f39503bedfb8ce201a12a8e3d149994fb982</guid>
+<pubDate>Mon, 28 Dec 2026 14:30:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states">Dark Reading</source>
+<description>[Dark Reading] Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.</description>
 </item>
 <item>
 <title>Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?</title>
@@ -1330,33 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html">The Hacker News</source>
 <description>[The Hacker News] Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The</description>
-</item>
-<item>
-<title>Game Over: Continue?</title>
-<link>https://www.securityweek.com/game-over-continue/</link>
-<guid isPermaLink="false">9a6c310785a20a68ffc11f179b5d7f2adfff2d97</guid>
-<pubDate>Tue, 22 Dec 2026 14:30:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.securityweek.com/game-over-continue/">SecurityWeek</source>
-<description>[SecurityWeek] Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .</description>
-</item>
-<item>
-<title>Suspected cyberattack disrupts major Russian pharmacy chains</title>
-<link>https://therecord.media/russia-pharmacies-cyberattack-outage</link>
-<guid isPermaLink="false">57db85a035fa33df550dec28ff3638793553a890</guid>
-<pubDate>Tue, 22 Dec 2026 14:15:00 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://therecord.media/russia-pharmacies-cyberattack-outage">The Record</source>
-<description>[The Record] Four major Russian pharmacy chains have suspended operations following a suspected cyberattack, leaving customers in Moscow and St. Petersburg unable to purchase medications at affected stores or place orders online.</description>
-</item>
-<item>
-<title>XSS golfing with AI</title>
-<link>https://portswigger.net/research/xss-golfing-with-ai</link>
-<guid isPermaLink="false">587f7b086002f8b564eb4cbaca97ff1af88faef2</guid>
-<pubDate>Tue, 22 Dec 2026 13:55:03 +0000</pubDate>
-<category>Red Team &amp; Offensive</category>
-<source url="https://portswigger.net/research/xss-golfing-with-ai">PortSwigger Research</source>
-<description>[PortSwigger Research] In this post, I'll show you how I used AI to find new ways to call functions with arguments but without parentheses, then golfed the results down hole by hole. We'll start with a 127 character vector</description>
 </item>
 </channel>
 </rss>

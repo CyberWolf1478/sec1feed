@@ -1,22 +1,4 @@
 {
- "0453a29beff9f6c394611dca1047a616c9241f8b": {
-  "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-  "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-  "guid": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-  "date": "2026-12-21T21:48:37+00:00",
-  "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
-  "source": "Dark Reading",
-  "category": "Breaking News & Breaches"
- },
- "facbbba59ef0e3febc713e75a0297f0d30728c5f": {
-  "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
-  "link": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
-  "guid": "https://unit42.paloaltonetworks.com/?p=192372",
-  "date": "2026-12-21T22:15:05+00:00",
-  "summary": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42 .",
-  "source": "Unit 42",
-  "category": "Threat Intel & Research"
- },
  "73a337aa08c2bcc8a9a79dfbdc606a23044e7f48": {
   "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
   "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
@@ -25,15 +7,6 @@
   "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog .",
   "source": "Microsoft Security Blog",
   "category": "Vulnerabilities & Advisories"
- },
- "595e0c4c4c867dee3a1790a71e7420cb005b524a": {
-  "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-  "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-  "guid": "https://krebsonsecurity.com/?p=74848",
-  "date": "2026-12-21T23:05:56+00:00",
-  "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today, where he was accused of plotting to kill one of the French suspects and a security researcher at Google.",
-  "source": "Krebs on Security",
-  "category": "Breaking News & Breaches"
  },
  "b40b89471608640505aeefa37fe612b471f833fd": {
   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
@@ -86,15 +59,6 @@
   "guid": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
   "date": "2026-12-22T09:01:11+00:00",
   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
- "3b27e6fce4fea9467cfae71b057885779465a8a9": {
-  "title": "Yazio data breach exposes personal data of 26.5 million users",
-  "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-  "guid": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-  "date": "2026-12-21T23:00:16+00:00",
-  "summary": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
   "source": "BleepingComputer",
   "category": "Breaking News & Breaches"
  },
@@ -287,15 +251,6 @@
   "source": "SecurityWeek",
   "category": "Breaking News & Breaches"
  },
- "cf3c713a18ac3a2c38f93abfb30d52bf171802f1": {
-  "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
-  "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-  "guid": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-  "date": "2026-12-21T23:18:38+00:00",
-  "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
-  "source": "Dark Reading",
-  "category": "Breaking News & Breaches"
- },
  "95d00e6606e807f44b8bb2a4546f4333dc053172": {
   "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices&#x3f;, (Tue, Dec 22nd)",
   "link": "https://isc.sans.edu/diary/rss/33648",
@@ -348,26 +303,6 @@
   "date": "2026-12-22T12:00:00+00:00",
   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on\u2026",
   "source": "CISA Advisories",
-  "category": "Vulnerabilities & Advisories"
- },
- "3fcaab53756abed47b226f327dfcd66aa08eac1b": {
-  "title": "CISA KEV adds CVE-2026-138442: ServiceNow ServiceNow AI Platform",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-  "guid": "kev-CVE-2026-138442",
-  "date": "2026-12-22T00:00:00+00:00",
-  "summary": "ServiceNow ServiceNow AI Platform: ServiceNow AI Platform Unsafe Reflection Vulnerability. ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (\u201cunsafe reflection\u201d) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see\u2026",
-  "force_hot": true,
-  "source": "CISA Known Exploited Vulnerabilities",
-  "category": "Vulnerabilities & Advisories"
- },
- "e52607e2a288852d5a7ec8617ecdba1fb7c32c06": {
-  "title": "CISA KEV adds CVE-2026-145459: Apple iOS and iPadOS",
-  "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
-  "guid": "kev-CVE-2026-145459",
-  "date": "2026-12-22T00:00:00+00:00",
-  "summary": "Apple iOS and iPadOS: Apple iOS and iPadOS SQL Injection Vulnerability. Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product\u2026",
-  "force_hot": true,
-  "source": "CISA Known Exploited Vulnerabilities",
   "category": "Vulnerabilities & Advisories"
  },
  "2011bb0ebc6def17185aec2638d1c3555ac01a5d": {
@@ -1636,5 +1571,32 @@
   "summary": "Public exploit code lets an unauthenticated attacker take full control of a self-hosted HaloPSA server, then use the credentials it stores to reach the MSP's clients. On-premises customers should take HaloPSA offline now.",
   "source": "Huntress Blog",
   "category": "Threat Intel & Research"
+ },
+ "d98d15f21a0a9bb85919abad62fd3894f0577857": {
+  "title": "Japan suspends some online services after My Number Portal breach",
+  "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+  "guid": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+  "date": "2026-12-28T22:51:08+00:00",
+  "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "4d67993bdc1e92e40d929c36a44a77a05d134ee6": {
+  "title": "Blackboard confirms security breach behind global LMS outage",
+  "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+  "guid": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+  "date": "2026-12-28T21:37:41+00:00",
+  "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
+ },
+ "21c9f39503bedfb8ce201a12a8e3d149994fb982": {
+  "title": "A Tour of Hacktivism in the United States",
+  "link": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+  "guid": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+  "date": "2026-12-28T14:30:00+00:00",
+  "summary": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+  "source": "Dark Reading",
+  "category": "Breaking News & Breaches"
  }
 }
