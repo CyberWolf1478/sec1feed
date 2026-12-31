@@ -3,9 +3,9 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://CyberWolf1478.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-31 18:48 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-31 21:33 UTC.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 18:48:03 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 21:33:38 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://CyberWolf1478.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
@@ -16,6 +16,24 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats">Dark Reading</source>
 <description>[Dark Reading] </description>
+</item>
+<item>
+<title>Virginia declares state of emergency over escalating AI cyberattacks</title>
+<link>https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/</link>
+<guid isPermaLink="false">11193879d5025729270a6fed55d647fbcb178a78</guid>
+<pubDate>Thu, 31 Dec 2026 20:56:54 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/">BleepingComputer</source>
+<description>[BleepingComputer] Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]</description>
+</item>
+<item>
+<title>Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash</title>
+<link>https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/</link>
+<guid isPermaLink="false">54e50407c27dbf4bb5fd3ad11e67f7509950bd65</guid>
+<pubDate>Thu, 31 Dec 2026 20:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/">Microsoft Security Blog</source>
+<description>[Microsoft Security Blog] AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .</description>
 </item>
 <item>
 <title>Dutch Court Bans Meta Smart Glasses</title>
@@ -1339,24 +1357,6 @@
 <category>Vulnerabilities &amp; Advisories</category>
 <source url="https://nvd.nist.gov/vuln/detail/CVE-2026-155261">CISA Known Exploited Vulnerabilities</source>
 <description>[CISA Known Exploited Vulnerabilities] Rocket Software Rocket Terminal Emulator: Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability. Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts. Required action: Apply mitigations in accordance with vendor instructions, ensuring…</description>
-</item>
-<item>
-<title>Public "Halo2Shell" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers</title>
-<link>https://www.huntress.com/blog/halo2shell-halopsa</link>
-<guid isPermaLink="false">4f55a5869a0faa3952a301ea494d25a8ad22defc</guid>
-<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://www.huntress.com/blog/halo2shell-halopsa">Huntress Blog</source>
-<description>[Huntress Blog] Public exploit code lets an unauthenticated attacker take full control of a self-hosted HaloPSA server, then use the credentials it stores to reach the MSP's clients. On-premises customers should take HaloPSA offline now.</description>
-</item>
-<item>
-<title>[!] Vodafone data breach exposes banking details of some UK customers</title>
-<link>https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/</link>
-<guid isPermaLink="false">7159ae83f9f0dffced04904f331b51044ec51924</guid>
-<pubDate>Sun, 27 Dec 2026 16:40:59 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/">BleepingComputer</source>
-<description>[BleepingComputer] Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]</description>
 </item>
 </channel>
 </rss>

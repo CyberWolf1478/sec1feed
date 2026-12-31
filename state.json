@@ -8,15 +8,6 @@
   "source": "Dark Reading",
   "category": "Breaking News & Breaches"
  },
- "ffab61f442dd4d1c6c64dbc9ecabebb9573e2202": {
-  "title": "Singapore healthcare data breach impacts 1.1 million people",
-  "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-  "guid": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-  "date": "2026-12-24T20:35:45+00:00",
-  "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-  "source": "BleepingComputer",
-  "category": "Breaking News & Breaches"
- },
  "4a3ad37d1c0fc8acb40df817f67dd89734330934": {
   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -1553,5 +1544,23 @@
   "summary": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42 .",
   "source": "Unit 42",
   "category": "Threat Intel & Research"
+ },
+ "54e50407c27dbf4bb5fd3ad11e67f7509950bd65": {
+  "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+  "guid": "https://www.microsoft.com/en-us/security/blog/?p=151681",
+  "date": "2026-12-31T20:00:00+00:00",
+  "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
+  "source": "Microsoft Security Blog",
+  "category": "Vulnerabilities & Advisories"
+ },
+ "11193879d5025729270a6fed55d647fbcb178a78": {
+  "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+  "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+  "guid": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+  "date": "2026-12-31T20:56:54+00:00",
+  "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+  "source": "BleepingComputer",
+  "category": "Breaking News & Breaches"
  }
 }
